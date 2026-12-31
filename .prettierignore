@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+coverage
+pnpm-lock.yaml
+playwright-report
+test-results
+tests/golden
+apps/portal/public
+next-env.d.ts

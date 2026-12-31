@@ -1,0 +1,4 @@
+# Host-level redirects for the static portal (Cloudflare Pages / Netlify syntax).
+# Next.js static export cannot configure redirects in next.config.ts.
+# Format: /games/old-slug/ /games/new-slug/ 301
+# Add one permanent entry here whenever a published slug changes. Slugs are immutable unless a redirect is added.

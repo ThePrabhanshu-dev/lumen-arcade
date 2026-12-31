@@ -1,0 +1,159 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #08111f;
+}
+
+.orbit-garden {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  min-height: 320px;
+  overflow: hidden;
+  color: #fffaf0;
+  touch-action: none;
+  user-select: none;
+  background: radial-gradient(circle at 50% 35%, #173455, #08111f 65%);
+}
+
+.orbit-garden canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.orbit-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.orbit-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: max(2rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right))
+    max(2rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left));
+  text-align: center;
+  background: radial-gradient(circle at 50% 40%, rgb(19 52 85 / 86%), rgb(8 17 31 / 96%) 72%);
+  backdrop-filter: blur(8px);
+}
+
+.orbit-overlay--soft {
+  background: rgb(8 17 31 / 82%);
+}
+
+.orbit-kicker {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffc857;
+}
+
+.orbit-overlay h1,
+.orbit-overlay h2 {
+  max-width: 15ch;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.5rem, 8vw, 4.8rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.orbit-overlay h2 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+}
+
+.orbit-lead {
+  max-width: 36ch;
+  margin: 0.2rem 0 0;
+  font-size: clamp(0.95rem, 2.4vw, 1.1rem);
+  line-height: 1.5;
+  color: #d6e3f0;
+}
+
+.orbit-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 42rem;
+  margin: 0.35rem 0 0.4rem;
+}
+
+.orbit-controls span {
+  padding: 0.42rem 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: #b9c7d9;
+  background: rgb(255 250 240 / 7%);
+  border: 1px solid rgb(255 250 240 / 16%);
+  border-radius: 999px;
+}
+
+.orbit-play {
+  min-height: 3.2rem;
+  padding: 0.8rem 1.6rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #08111f;
+  cursor: pointer;
+  background: #ffc857;
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 8px 0 #b37b10;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.orbit-play:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 0 #b37b10;
+}
+
+.orbit-play:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 #b37b10;
+}
+
+.orbit-play:focus-visible {
+  outline: 3px solid #36d6c4;
+  outline-offset: 4px;
+}
+
+.orbit-play:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.orbit-best {
+  margin: 0.3rem 0 0;
+  font-size: 0.8rem;
+  color: #9fb4ca;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-play {
+    transition: none;
+  }
+}

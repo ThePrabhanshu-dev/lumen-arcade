@@ -1,0 +1,38 @@
+/* Lumen Arcade design tokens. The portal maps these into Tailwind v4 theme variables. */
+:root {
+  color-scheme: light dark;
+
+  --lumen-ink: #101a2c;
+  --lumen-ink-soft: #34425a;
+  --lumen-paper: #f5f0e6;
+  --lumen-paper-raised: #fffaf0;
+  --lumen-line: #d8cdbb;
+  --lumen-sun: #f5a524;
+  --lumen-sun-strong: #bd6a08;
+  --lumen-mint: #168f83;
+  --lumen-coral: #e45b4e;
+  --lumen-sky: #2a64d4;
+  --lumen-display: georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --lumen-sans:
+    'Avenir Next', 'Segoe UI', system-ui, -apple-system, blinkmacsystemfont, 'Helvetica Neue',
+    sans-serif;
+  --lumen-mono: 'SFMono-Regular', 'Cascadia Code', 'Roboto Mono', consolas, monospace;
+  --lumen-radius-card: 1.5rem;
+  --lumen-shadow-card: 0 1px 0 rgb(16 26 44 / 8%), 0 20px 50px -30px rgb(16 26 44 / 35%);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --lumen-ink: #f6f0e4;
+  --lumen-ink-soft: #b9c3d2;
+  --lumen-paper: #0c1524;
+  --lumen-paper-raised: #132036;
+  --lumen-line: #2a3a54;
+  --lumen-sun: #ffc857;
+  --lumen-sun-strong: #ffd67f;
+  --lumen-mint: #55d6c2;
+  --lumen-coral: #ff7c6b;
+  --lumen-sky: #82aaff;
+  --lumen-shadow-card: 0 1px 0 rgb(255 255 255 / 5%), 0 24px 55px -30px rgb(0 0 0 / 80%);
+}

@@ -1,0 +1,86 @@
+title: Prism Tide
+gameId: prism-tide
+pitch: Tap glowing pearl rings that drift through a living tidal shader before the tide turns or your three bubbles run out.
+playerVerb: Tap
+coreLoop: Watch up to three drifting rings, tap each bright pearl before it slides away, chain hits inside three seconds for a combo, and avoid tapping empty water.
+controls:
+  keyboard: No movement keys are required. Use the HUD Pause and Sound buttons from the keyboard. The game is designed for pointer or touch tapping.
+  pointer: Click a glowing pearl ring. Clicking empty water costs one bubble.
+  touch: Tap a glowing pearl ring with one finger.
+  gamepad: Not supported. The game uses direct pointing at moving targets.
+winCondition: There is no final win. A run ends at thirty seconds, or earlier after three empty taps, and the score is compared with the local best.
+failConditions:
+  - Tap empty water three times. Each miss removes one bubble.
+  - The thirty second tide timer reaches zero.
+scoring: A pearl hit is worth 100 points times the combo. The combo rises by one per hit up to nine and resets after 2.8 seconds without a hit or after an empty tap.
+difficultyCurve:
+  - level: 1
+    second: 0
+    change: Three large slow pearls drift across the middle of the water.
+  - level: 2
+    second: 4
+    change: Pearls bounce off the inner bounds and continue drifting at the same speed.
+  - level: 3
+    second: 8
+    change: The player must track three separate paths without tapping empty water.
+  - level: 4
+    second: 12
+    change: New pearls appear wherever a hit opens a slot, so the next target can be across the screen.
+  - level: 5
+    second: 16
+    change: A full combo is only possible with taps every two seconds or faster.
+  - level: 6
+    second: 19
+    change: Fast direction changes at the playfield bounds make wide pearls harder to track.
+  - level: 7
+    second: 22
+    change: Two bubbles left makes each empty tap more costly.
+  - level: 8
+    second: 25
+    change: The player must choose between a safe hit and a high-value combo continuation.
+  - level: 9
+    second: 28
+    change: Every pearl counts as the final two seconds approach.
+  - level: 10
+    second: 30
+    change: The tide turns, the run ends, and the final score is shown with a one-tap replay.
+sessionLengthSeconds: 30
+firstMinuteHook: Three glowing targets are tappable immediately when the run starts, so the core tap verb happens within five seconds.
+uniqueMechanic: All visuals are drawn by one hand-written GLSL ES 3.00 fragment shader, with the moving pearl targets packed directly into a vec4 uniform array.
+theme: Bioluminescent tidal water, coral and mint light ribbons, deep teal night.
+renderer:
+  primary: webgl2
+  reason: A single fullscreen fragment shader can draw the whole scene and all three drift targets in one draw call, with no three.js runtime cost.
+  fallback: If WebGL2 is unavailable, ShaderCanvas shows an accessible message in place of the playfield and the run cannot start.
+shaders:
+  - name: fullscreen_vertex
+    file: src/shaders/fullscreen.vert
+    glslVersion: 300 es
+    purpose: Generates one oversized fullscreen triangle from gl_VertexID; no vertex buffers are required.
+    uniforms: []
+  - name: prism_tide
+    file: src/shaders/prism-tide.frag
+    glslVersion: 300 es
+    purpose: Draws the tidal colour field, animated caustic ribbons, up to five pearl target slots, hit flash, tone mapping, and vignette.
+    uniforms:
+      - u_time
+      - u_aspect
+      - u_targets
+      - u_flash
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 1
+  maxShaderPasses: 1
+accessibility:
+  - Pause and sound controls are always visible in the HUD and work from a keyboard.
+  - All menu and overlay actions use native buttons.
+  - Taps are accepted against a target radius slightly larger than the drawn ring.
+  - Hit and miss feedback is revealed by the HUD score, bubbles, and a live region, not by colour alone.
+  - With prefers-reduced-motion, shader time is frozen and the hit flash is disabled.
+  - The game pauses automatically when the tab is hidden, the window loses focus, or the device rotates.
+  - A run lasts thirty seconds and replays in one tap.
+originalAssets:
+  - All shader code is original and stored in src/shaders.
+  - No textures, models, audio files, or fonts are loaded.
+  - Thumbnail art is generated in-repository from an original SVG composition.
+ads: false

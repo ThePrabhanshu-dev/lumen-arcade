@@ -1,0 +1,17 @@
+Orbit Garden — asset provenance
+
+Code licence: MIT (see repository LICENSE).
+Catalog thumbnail renditions in apps/portal/public/thumbs/orbit-garden.{avif,webp,jpg} are generated in-repository from scripts/generate-thumbnails.mjs and are original work of Lumen Arcade, released under CC0-1.0.
+
+Runtime assets:
+- Sphere, cylinder, torus, and octahedron geometry: generated procedurally by three.js. Original, no third-party file.
+- Materials, colours, lighting: authored in src/Game.tsx. Original.
+- Fonts: none bundled or loaded. System fonts only.
+- Audio: procedural Web Audio tones; no recordings or samples.
+- Text and game design: original.
+
+Third-party runtime libraries are used under their own licences and are not redistributed as game assets:
+- three.js — MIT
+- React, React DOM — MIT
+- @react-three/fiber — MIT
+- @react-three/drei — MIT (installed for shared catalog compatibility; not imported at runtime)

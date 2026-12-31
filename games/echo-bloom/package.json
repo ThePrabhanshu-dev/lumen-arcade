@@ -1,0 +1,20 @@
+{
+  "name": "@lumen/game-echo-bloom",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4183",
+    "build": "vite build",
+    "preview": "vite preview --port 4183",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@lumen/arcade-react": "workspace:*",
+    "@lumen/game-core": "workspace:*",
+    "@lumen/shader-kit": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

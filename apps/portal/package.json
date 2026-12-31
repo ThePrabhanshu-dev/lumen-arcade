@@ -1,0 +1,19 @@
+{
+  "name": "@lumen/portal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "npx serve out --listen 3000 --no-clipboard",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@lumen/catalog": "workspace:*",
+    "@lumen/ui": "workspace:*",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  }
+}

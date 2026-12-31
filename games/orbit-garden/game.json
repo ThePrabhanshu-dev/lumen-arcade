@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "01MB61VYW4VMV5PAF97PPDAMCN",
+  "slug": "orbit-garden",
+  "title": "Orbit Garden",
+  "subtitle": "Gather light before the garden dims",
+  "summary": "Steer a glowing orb around a floating garden, gather golden seeds for a rising combo, and dodge coral thorns before the forty-five second timer runs out.",
+  "category": "arcade",
+  "tags": ["reflex", "timing", "garden", "geometry", "short-session", "score-chase"],
+  "genre": "arcade",
+  "mechanics": ["collect-and-avoid", "timed-combo", "pointer-drag"],
+  "renderer": "r3f",
+  "webgl2Required": true,
+  "fallback": "Shows a clear in-game message that WebGL2 is needed and keeps the menu unavailable.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": true,
+    "text": "Drag anywhere or use WASD, arrow keys, or the left stick to steer. Gather golden seeds and avoid coral thorns."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 1,
+  "gpuBudget": { "maxRenderScale": 2, "targetDrawCalls": 10, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/orbit-garden.avif",
+    "webp": "/thumbs/orbit-garden.webp",
+    "jpeg": "/thumbs/orbit-garden.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "A glowing orb inside a teal ring surrounded by golden seeds and coral thorns on navy water"
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-20T10:00:00+05:30",
+  "publishAt": "2026-12-29T08:00:00+05:30",
+  "status": "published",
+  "featured": true,
+  "originalityHash": "23300a1a8a04a96f0e77c9181461dd2c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 340859, "totalGzipBytes": 340859 },
+    "shaderCompileMs": 0,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "local",
+    "buildHash": "2cfe74fd653f"
+  }
+}

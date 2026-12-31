@@ -1,0 +1,15 @@
+Prism Tide — asset provenance
+
+Code licence: MIT (see repository LICENSE).
+Catalog thumbnail renditions in apps/portal/public/thumbs/prism-tide.{avif,webp,jpg} are generated in-repository from scripts/generate-thumbnails.mjs and are original work of Lumen Arcade, released under CC0-1.0.
+
+Runtime assets:
+- src/shaders/fullscreen.vert and src/shaders/prism-tide.frag: original GLSL ES 3.00, written for this project. MIT.
+- Noise, palette, SDF, and ACES tone-mapping formulas: standard public-domain graphics techniques reimplemented in this repository. No copied shader file.
+- Audio: procedural Web Audio tones; no recordings or samples.
+- Fonts: none bundled or loaded. System fonts only.
+- Text and game design: original.
+
+Third-party runtime libraries are used under their own licences:
+- React, React DOM — MIT
+- @lumen/arcade-react, @lumen/game-core, @lumen/shader-kit (workspace packages) — MIT

@@ -1,0 +1,52 @@
+# Lowercase trademarked franchise, company, and character names that must not appear in game text.
+# This is a guardrail, not legal advice. Add new terms through a reviewed pull request.
+mario
+luigi
+peach
+bowser
+zelda
+link
+ganondorf
+pokemon
+pikachu
+sonic the hedgehog
+tails
+knuckles
+tetris
+pac-man
+pacman
+ms. pac-man
+minecraft
+creeper
+fortnite
+roblox
+among us
+angry birds
+candy crush
+flappy bird
+wordle
+hogwarts
+star wars
+jedi
+sith
+marvel
+avengers
+spider-man
+batman
+superman
+disney
+mickey mouse
+nintendo
+sega
+playstation
+xbox
+call of duty
+grand theft auto
+pubg
+free fire
+clash of clans
+clash royale
+league of legends
+dota
+overwatch
+valorant

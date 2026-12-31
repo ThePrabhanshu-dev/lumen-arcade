@@ -1,0 +1,72 @@
+title: Orbit Garden
+gameId: orbit-garden
+pitch: Grow a small glowing orb by gathering golden seeds on a floating circular garden while coral thorns try to crowd you out.
+playerVerb: Gather
+coreLoop: Read the garden, steer toward the nearest golden seed, chain quick gathers for a rising combo, and slide around coral thorns before the forty-five second light fades.
+controls:
+  keyboard: Drag the glowing orb with WASD or the arrow keys. A connected gamepad left stick also steers.
+  pointer: Press and drag anywhere on the garden to pull the orb toward the pointer.
+  touch: Touch and drag anywhere on the garden. The orb follows your finger.
+  gamepad: Left stick steers. No buttons are required.
+winCondition: There is no final win state. The goal of a run is to beat your personal best before the timer ends.
+failConditions:
+  - The light timer reaches zero.
+  - The orb touches thorns three times. Each contact removes one life and grants a short invulnerability window.
+scoring: Each golden seed is worth 100 points times the current combo. A combo rises by one per seed up to nine and resets after 3.4 seconds without a gather or after a thorn touch.
+difficultyCurve:
+  - level: 1
+    second: 0
+    change: Two easy seeds start within two units of the player and two thorns start at the far side.
+  - level: 2
+    second: 5
+    change: New seeds arrive every 1.5 seconds while fewer than five are on the garden.
+  - level: 3
+    second: 10
+    change: A third thorn drifts in at the far edge.
+  - level: 4
+    second: 15
+    change: The player must leave the safe centre to chase seeds in the outer ring.
+  - level: 5
+    second: 21
+    change: Three thorns are active and the safe lanes between them narrow.
+  - level: 6
+    second: 27
+    change: Four thorns are active, the maximum for a run.
+  - level: 7
+    second: 32
+    change: Seeds continue to refill quickly, rewarding a committed route through the thorns.
+  - level: 8
+    second: 37
+    change: With most of the garden occupied, a missed thorn dodge costs a life and the combo.
+  - level: 9
+    second: 41
+    change: The last four seconds demand a choice between a safe finish and one more risky gather.
+  - level: 10
+    second: 45
+    change: The timer ends the run and the final score is compared with the local best.
+sessionLengthSeconds: 45
+firstMinuteHook: The first seed can be reached within one second of starting, and a second sits close by so the player performs the core gather verb well inside fifteen seconds.
+uniqueMechanic: Seed gathering builds a timed combo while a shrinking garden of static thorn hazards turns every route choice into a risk-and-reward decision.
+theme: Floating night garden, warm lantern light, teal ring against deep navy.
+renderer:
+  primary: r3f
+  reason: A small number of instanced meshes and built-in standard materials are easier to read and maintain in React Three Fiber. No custom GLSL program is needed.
+  fallback: If WebGL2 is unavailable, the game shows a clear message in the play area and does not start a run.
+shaders: []
+gpuBudget:
+  maxRenderScale: 2
+  targetDrawCalls: 10
+  maxShaderPasses: 0
+accessibility:
+  - Pause and sound controls are always visible in the HUD and work from a keyboard.
+  - Native buttons start, pause, resume, and restart the game.
+  - Thorns and seeds differ in shape as well as colour.
+  - Hit feedback also changes the HUD lives count and is announced by a polite live region.
+  - Invulnerability signalling is capped at 1.5 flashes per second, below the three-per-second limit.
+  - Menu buttons and overlays do not depend on animation, and transitions are removed under prefers-reduced-motion.
+  - The game pauses automatically when the tab is hidden, the window loses focus, or the device rotates.
+originalAssets:
+  - Procedural three.js geometry only: spheres, cylinders, torus rings, octahedra.
+  - No external models, textures, audio files, or fonts are loaded.
+  - Thumbnail art is generated in-repository from an original SVG composition.
+ads: false

@@ -1,0 +1,14 @@
+schemaVersion: 1
+entries:
+  - slug: orbit-garden
+    status: published
+    publishAt: '2026-12-29T08:00:00+05:30'
+    note: 'Reference 3D game. Published from the initial catalog.'
+  - slug: prism-tide
+    status: published
+    publishAt: '2026-12-30T08:00:00+05:30'
+    note: 'Reference raw WebGL2 game. Published from the initial catalog.'
+  - slug: echo-bloom
+    status: published
+    publishAt: '2026-12-31T08:00:00+05:30'
+    note: 'Reference hybrid game. Published from the initial catalog.'

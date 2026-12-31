@@ -1,0 +1,142 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  color: #f5f0e6;
+  background: #0c1524;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.55;
+  background:
+    radial-gradient(ellipse 50rem 30rem at 10% 0, rgb(245 165 36 / 16%), transparent 60%), #0c1524;
+}
+
+a {
+  color: #ffc857;
+}
+
+.admin-shell {
+  width: min(72rem, calc(100% - 2rem));
+  margin-inline: auto;
+  padding-block: 2rem 4rem;
+}
+
+.admin-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-block-end: 1.25rem;
+  margin-block-end: 2rem;
+  border-block-end: 1px solid #26364e;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.7rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.admin-kicker {
+  margin: 0 0 0.3rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #ffc857;
+}
+
+.admin-card {
+  padding: 1.4rem;
+  margin-block-end: 1rem;
+  background: #132036;
+  border: 1px solid #26364e;
+  border-radius: 1.2rem;
+}
+
+.admin-card h2 {
+  margin: 0 0 0.9rem;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 0.7rem 0.6rem;
+  text-align: left;
+  border-block-end: 1px solid #26364e;
+}
+
+.admin-table th {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9fb2ca;
+}
+
+.admin-muted {
+  color: #9fb2ca;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-width: 28rem;
+}
+
+.admin-form input {
+  min-height: 2.9rem;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  color: #f5f0e6;
+  background: #0c1524;
+  border: 1px solid #3a4d69;
+  border-radius: 0.7rem;
+}
+
+.admin-button {
+  min-height: 2.9rem;
+  padding: 0.6rem 1rem;
+  font: inherit;
+  font-weight: 750;
+  color: #101a2c;
+  cursor: pointer;
+  background: #ffc857;
+  border: 0;
+  border-radius: 999px;
+}
+
+.admin-error {
+  padding: 0.7rem 0.9rem;
+  font-size: 0.88rem;
+  color: #ffd4cf;
+  background: rgb(228 91 78 / 18%);
+  border: 1px solid rgb(255 124 107 / 50%);
+  border-radius: 0.7rem;
+}
+
+.admin-pill {
+  display: inline-flex;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  background: #263b59;
+  border-radius: 999px;
+}

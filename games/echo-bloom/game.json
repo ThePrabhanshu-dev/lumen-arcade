@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "01MB61VYWDJMZSEDT9S2NDSRYX",
+  "slug": "echo-bloom",
+  "title": "Echo Bloom",
+  "subtitle": "Watch the petals, then sing them back",
+  "summary": "Watch four glowing petals light in order, then echo the growing pattern with taps or keys 1 to 4. A responsive React board sits over a raw WebGL2 kaleidoscope.",
+  "category": "puzzle",
+  "tags": ["memory", "pattern", "garden", "color", "relaxing", "short-session"],
+  "genre": "memory-sequence",
+  "mechanics": ["sequence-memory", "growing-pattern", "keyboard-and-tap"],
+  "renderer": "webgl2",
+  "webgl2Required": true,
+  "fallback": "Shows a clear WebGL2 message behind the board. The run needs the shader canvas and does not start without it.",
+  "shaders": [
+    {
+      "name": "fullscreen_vertex",
+      "file": "src/shaders/fullscreen.vert",
+      "glslVersion": "300 es",
+      "uniforms": []
+    },
+    {
+      "name": "echo_bloom",
+      "file": "src/shaders/echo-bloom.frag",
+      "glslVersion": "300 es",
+      "uniforms": ["u_time", "u_aspect", "u_energy", "u_pad"]
+    }
+  ],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Watch the petals light, then tap the pads or press 1, 2, 3, and 4 to echo the order. Use the HUD buttons to pause, resume, or mute."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 1,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 2, "maxShaderPasses": 1 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/echo-bloom.avif",
+    "webp": "/thumbs/echo-bloom.webp",
+    "jpeg": "/thumbs/echo-bloom.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Four luminous geometric flowers in orange, mint, iris, and rose floating on an indigo bloom"
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-22T10:00:00+05:30",
+  "publishAt": "2026-12-31T08:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "363803daab84bfad1e71e909046141ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 103931, "totalGzipBytes": 103931 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "local",
+    "buildHash": "f365b752e92f"
+  }
+}

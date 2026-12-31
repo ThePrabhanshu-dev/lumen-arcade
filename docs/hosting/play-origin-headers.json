@@ -1,0 +1,28 @@
+{
+  "description": "Required response headers for the isolated play origin (play.lumenarcade.example). Configure these on the CDN/static host in front of the S3/R2 bucket; scripts/play-server.mjs applies the same policy locally.",
+  "origin": "https://play.lumenarcade.example",
+  "routePattern": "/<slug>/<engineVersion>/<buildHash>/*",
+  "headers": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors https://lumenarcade.example; upgrade-insecure-requests",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()"
+  },
+  "cache": {
+    "immutableAssets": {
+      "match": "/<slug>/<engineVersion>/<buildHash>/assets/*",
+      "Cache-Control": "public, max-age=31536000, immutable"
+    },
+    "htmlAndManifests": {
+      "match": "/<slug>/<engineVersion>/<buildHash>/index.html and /<slug>/latest.json",
+      "Cache-Control": "public, max-age=0, must-revalidate"
+    }
+  },
+  "crossOriginIsolation": {
+    "enabled": false,
+    "reason": "No current game uses SharedArrayBuffer. Enable COOP/COEP per game only when required, because it affects embedded resources."
+  },
+  "brotli": true,
+  "httpProtocols": ["h2", "h3"]
+}

@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '03:00'
+      timezone: Asia/Kolkata
+    open-pull-requests-limit: 5
+    groups:
+      react-and-next:
+        patterns:
+          - react
+          - react-dom
+          - next
+          - eslint-config-next
+      three:
+        patterns:
+          - three
+          - '@types/three'
+          - '@react-three/*'
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

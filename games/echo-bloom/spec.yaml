@@ -1,0 +1,86 @@
+title: Echo Bloom
+gameId: echo-bloom
+pitch: Watch four petals light in a growing pattern, then echo the same order on a React game board floating over a living kaleidoscope shader.
+playerVerb: Remember and repeat
+coreLoop: Watch the sequence show one petal at a time, echo it with taps or keys 1 to 4, earn points for the whole sequence, and watch the next round add one more echo.
+controls:
+  keyboard: Press 1, 2, 3, or 4 to echo the Sun, Mint, Iris, and Rose petals. Use the HUD for pause and sound.
+  pointer: Click the four petal pads in the order shown.
+  touch: Tap the four petal pads in the order shown.
+  gamepad: Not supported in this release. The pads have large touch targets and number-key shortcuts.
+winCondition: There is no final win. Points accumulate for each completed sequence, and the run continues until time runs out or three lives are lost.
+failConditions:
+  - Echo the wrong petal three times. Each mistake costs one life.
+  - The forty-five second bloom timer reaches zero.
+scoring: Completing a sequence of two petals awards 200 points. Every later sequence adds one petal and awards 100 points per petal in that sequence.
+difficultyCurve:
+  - level: 1
+    second: 0
+    change: The first sequence has two petals and shows at a gentle hold-and-gap rhythm.
+  - level: 2
+    second: 5
+    change: The second sequence contains three petals after a correct echo of the first.
+  - level: 3
+    second: 10
+    change: A four-petal sequence requires holding four positions in mind.
+  - level: 4
+    second: 15
+    change: The fifth sequence repeats no extra hint; only light and sound mark each petal.
+  - level: 5
+    second: 20
+    change: A six-petal sequence has at least one repeated pad and lasts over four seconds to show.
+  - level: 6
+    second: 24
+    change: The player must keep the start of a seven-petal sequence while watching its end.
+  - level: 7
+    second: 28
+    change: One wrong tap at this point leaves two lives and resets the show from its first petal.
+  - level: 8
+    second: 33
+    change: Long sequences use most of the remaining time, so accuracy matters more than speed.
+  - level: 9
+    second: 38
+    change: With one life left, a single mistake ends the run.
+  - level: 10
+    second: 45
+    change: The timer closes the run and shows the final score against the local best.
+sessionLengthSeconds: 45
+firstMinuteHook: The player can echo the first two-petal sequence inside ten seconds of pressing Start, so the remember-and-repeat verb arrives quickly.
+uniqueMechanic: A memory pattern game whose playfield is plain React DOM buttons, while a separate raw WebGL2 shader reacts to the lit pad behind them.
+theme: Indigo night garden of four luminous geometric flowers, sun orange, mint, iris, and rose.
+renderer:
+  primary: webgl2
+  reason: A hybrid build keeps gameplay and HUD in accessible React DOM while one raw WebGL2 shader paints the reactive background.
+  fallback: ShaderCanvas shows a WebGL2 message behind the React board; the pads still render, but the run requires the shader canvas to be available.
+shaders:
+  - name: fullscreen_vertex
+    file: src/shaders/fullscreen.vert
+    glslVersion: 300 es
+    purpose: Generates a fullscreen triangle from gl_VertexID.
+    uniforms: []
+  - name: echo_bloom
+    file: src/shaders/echo-bloom.frag
+    glslVersion: 300 es
+    purpose: Draws slow petal rings and four corner flowers; brightens the active flower and lifts global energy when the board accepts input.
+    uniforms:
+      - u_time
+      - u_aspect
+      - u_energy
+      - u_pad
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 2
+  maxShaderPasses: 1
+accessibility:
+  - Pads are native buttons with petal names, numeral keys, distinct shapes, and colour so they do not rely on colour alone.
+  - Pause and sound controls are always visible in the HUD and work with a keyboard.
+  - Pad presses, mistakes, and round wins are announced through a polite live region.
+  - Each petal has a different pitch, giving an audio cue as well as a visual one.
+  - The visual prompt states what to do during show and input phases.
+  - With prefers-reduced-motion, shader time is frozen and pad transitions are removed.
+  - The game pauses automatically when the tab is hidden, the window loses focus, or the device rotates.
+originalAssets:
+  - All shader code, pad glyphs, and CSS art are original and stored in this workspace.
+  - No textures, models, audio files, or fonts are loaded.
+  - Thumbnail art is generated in-repository from an original SVG composition.
+ads: false
