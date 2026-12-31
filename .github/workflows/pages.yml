@@ -44,9 +44,9 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: /lumen-arcade
           NEXT_PUBLIC_SITE_URL: https://theprabhanshu-dev.github.io/lumen-arcade
-          # Set the repository variable LUMEN_PLAY_ORIGIN when a separate play host exists.
-          # Without it, the live portal loads but the game iframe targets the placeholder origin.
-          NEXT_PUBLIC_PLAY_ORIGIN: ${{ vars.LUMEN_PLAY_ORIGIN || 'https://play.lumenarcade.example' }}
+          # Separate play origin: raw.githack serves the built bundles from lumen-arcade-play.
+          NEXT_PUBLIC_PLAY_ORIGIN: ${{ vars.LUMEN_PLAY_ORIGIN || 'https://rawcdn.githack.com' }}
+          NEXT_PUBLIC_PLAY_BASE_URL: ${{ vars.LUMEN_PLAY_BASE_URL || 'https://rawcdn.githack.com/ThePrabhanshu-dev/lumen-arcade-play/main' }}
         run: pnpm --filter @lumen/portal build
 
       - name: Upload Pages artifact
