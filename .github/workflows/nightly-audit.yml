@@ -1,0 +1,51 @@
+name: Nightly audit
+
+on:
+  schedule:
+    - cron: '15 20 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: nightly-audit
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Reproducible checks and dependency audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.31.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install glslangValidator
+        run: sudo apt-get update && sudo apt-get install -y glslang-tools
+
+      - name: Install dependencies from the frozen lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: Dependency audit
+        run: pnpm audit --audit-level high
+
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Catalog, originality, and shader gates
+        run: |
+          pnpm catalog:validate
+          pnpm catalog:originality
+          pnpm shaders
+
+      - name: Dry-run daily selection
+        run: pnpm pipeline:daily --dry-run

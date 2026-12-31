@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Lint, test, shaders, and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.31.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install glslangValidator
+        run: sudo apt-get update && sudo apt-get install -y glslang-tools
+
+      - name: Install dependencies from the frozen lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint TypeScript and TSX
+        run: pnpm lint
+
+      - name: Stylelint CSS
+        run: pnpm stylelint
+
+      - name: Prettier check
+        run: pnpm format:check
+
+      - name: Typecheck every workspace
+        run: pnpm typecheck
+
+      - name: Unit and component tests with coverage
+        run: pnpm test
+
+      - name: Validate catalog manifests and specs
+        run: pnpm catalog:validate
+
+      - name: Originality and blocklist gate
+        run: pnpm catalog:originality
+
+      - name: Validate shaders with glslangValidator
+        run: pnpm shaders
+
+      - name: Generate catalog index and JSON Schemas
+        run: pnpm catalog:index
+
+      - name: Build games, portal static export, and admin
+        run: pnpm build
+
+      - name: Audit game bundle budgets
+        run: pnpm audit:bundles
+
+      - name: Audit portal page JavaScript
+        run: pnpm audit:portal
+
+      - name: Stage publish Prism Tide with the staging adapter
+        run: pnpm stage:publish -- --slug=prism-tide --root=artifacts/staging
+
+      - name: Upload catalog artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-artifacts
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 14
+
+  e2e:
+    name: Playwright and axe smoke tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.31.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies from the frozen lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Playwright browsers
+        run: pnpm exec playwright install --with-deps chromium firefox webkit
+
+      - name: Run portal end-to-end tests
+        run: pnpm e2e

@@ -1,0 +1,66 @@
+name: Preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    name: Build static preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.31.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies from the frozen lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the static portal
+        run: pnpm --filter @lumen/portal build
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: portal-preview-${{ github.event.pull_request.number }}
+          path: apps/portal/out/
+          retention-days: 7
+
+      - name: Deploy preview to the hosting provider
+        if: ${{ vars.PREVIEW_DEPLOY_ENABLED == 'true' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: npx --yes vercel@latest deploy --token "$VERCEL_TOKEN" --yes apps/portal/out
+
+      - name: Note preview status on the pull request
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const deployed = process.env.PREVIEW_DEPLOY_ENABLED === 'true';
+            const body = deployed
+              ? 'Static preview deployed. Check the Vercel deployment for this commit.'
+              : 'Static preview artifact uploaded. Set repository variable PREVIEW_DEPLOY_ENABLED=true and secret VERCEL_TOKEN to add a hosted preview URL.';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+        env:
+          PREVIEW_DEPLOY_ENABLED: ${{ vars.PREVIEW_DEPLOY_ENABLED }}
