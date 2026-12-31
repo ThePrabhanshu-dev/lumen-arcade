@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   ...(basePath ? { basePath } : {}),
   reactStrictMode: true,
   transpilePackages: ['@lumen/ui', '@lumen/catalog'],
+  // Playwright smoke tests use 127.0.0.1; allow Next dev assets from that loopback host.
+  allowedDevOrigins: ['127.0.0.1'],
   images: {
     loader: 'custom',
     loaderFile: './src/lib/image-loader.ts',
