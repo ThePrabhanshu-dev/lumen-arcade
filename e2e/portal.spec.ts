@@ -6,6 +6,8 @@ test.describe('Lumen Arcade portal', () => {
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Play something');
     await expect(page.getByRole('link', { name: 'Open Orbit Garden' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Mobile games.' })).toBeVisible();
+    await expect(page.locator('#mobile-games .game-card')).toHaveCount(3);
 
     await page.goto('/games/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Every game');

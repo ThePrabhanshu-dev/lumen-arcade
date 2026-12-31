@@ -7,10 +7,11 @@ import {
   formatDate,
   getGame,
   getPublishedGames,
+  isMobilePlayable,
   playUrlFor,
   rendererLabel,
 } from '../../../lib/games';
-import { PLAY_ORIGIN, SITE_NAME, SITE_URL, absoluteUrl } from '../../../lib/site';
+import { PLAY_BASE_URL, PLAY_ORIGIN, SITE_NAME, SITE_URL, absoluteUrl } from '../../../lib/site';
 
 interface GamePageProps {
   params: Promise<{ slug: string }>;
@@ -76,7 +77,8 @@ export default async function GamePage({ params }: GamePageProps) {
   if (!game) notFound();
 
   const path = `/games/${game.slug}/`;
-  const playUrl = playUrlFor(game, PLAY_ORIGIN);
+  const playUrl = playUrlFor(game, PLAY_BASE_URL);
+  const mobileReady = isMobilePlayable(game);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
@@ -186,6 +188,10 @@ export default async function GamePage({ params }: GamePageProps) {
               <dd>{game.webgl2Required ? 'Required' : 'Optional'}</dd>
               <dt>If WebGL2 is off</dt>
               <dd>{game.fallback}</dd>
+              <dt>Phone play</dt>
+              <dd>
+                {mobileReady ? 'Mobile-ready · touch controls' : 'Desktop or gamepad recommended'}
+              </dd>
               <dt>Code licence</dt>
               <dd>{game.license.spdx}</dd>
             </dl>

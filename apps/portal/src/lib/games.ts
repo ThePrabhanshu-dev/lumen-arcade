@@ -6,7 +6,7 @@ import { cache } from 'react';
 import { isPublished, type GameManifest } from '@lumen/catalog';
 import { loadManifests } from '@lumen/catalog/node';
 
-import { PLAY_ENGINE_VERSION, PLAY_ORIGIN } from './site';
+import { PLAY_BASE_URL, PLAY_ENGINE_VERSION } from './site';
 
 function resolveGamesRoot(): string {
   const candidates = [
@@ -32,10 +32,15 @@ export async function getGame(slug: string): Promise<GameManifest | undefined> {
   return (await getPublishedGames()).find((game) => game.slug === slug);
 }
 
-export function playUrlFor(game: GameManifest, playOrigin: string = PLAY_ORIGIN): string {
+export function playUrlFor(game: GameManifest, playBaseUrl: string = PLAY_BASE_URL): string {
   const buildHash = game.audit.buildHash ?? 'dev';
   const entry = game.entry.replace(/^\/+/, '');
-  return `${playOrigin.replace(/\/$/, '')}/${game.slug}/${PLAY_ENGINE_VERSION}/${buildHash}/${entry}`;
+  return `${playBaseUrl.replace(/\/$/, '')}/${game.slug}/${PLAY_ENGINE_VERSION}/${buildHash}/${entry}`;
+}
+
+/** Games that declare touch controls and a small portrait-friendly viewport. */
+export function isMobilePlayable(game: GameManifest): boolean {
+  return game.controls.touch && game.orientation !== 'landscape' && game.minViewport.width <= 420;
 }
 
 export function formatDate(iso: string): string {

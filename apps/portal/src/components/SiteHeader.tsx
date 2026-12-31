@@ -10,6 +10,7 @@ import { ThemeToggle } from './ThemeToggle';
 const NAV = [
   { href: '/games/', label: 'All games' },
   { href: '/new/', label: 'New' },
+  { href: '/#mobile-games', label: 'Mobile' },
   { href: '/search/', label: 'Search' },
   { href: '/about/', label: 'About' },
 ];

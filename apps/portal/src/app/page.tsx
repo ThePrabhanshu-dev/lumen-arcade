@@ -4,7 +4,7 @@ import { CATEGORIES, type Category } from '@lumen/catalog';
 
 import { GameCard } from '../components/GameCard';
 import { Thumbnail } from '../components/Thumbnail';
-import { formatDate, getPublishedGames, rendererLabel } from '../lib/games';
+import { formatDate, getPublishedGames, isMobilePlayable, rendererLabel } from '../lib/games';
 
 export const dynamic = 'force-static';
 
@@ -12,6 +12,7 @@ export default async function HomePage() {
   const games = await getPublishedGames();
   const featured = games.find((game) => game.featured) ?? games[0];
   const latest = games.slice(0, 3);
+  const mobileGames = games.filter(isMobilePlayable);
   const counts = new Map<Category, number>();
   for (const game of games) counts.set(game.category, (counts.get(game.category) ?? 0) + 1);
   const activeCategories = CATEGORIES.filter((category) => counts.has(category));
@@ -98,6 +99,26 @@ export default async function HomePage() {
           </Link>
         </p>
       </section>
+
+      {mobileGames.length > 0 ? (
+        <section id="mobile-games" className="shell section" aria-labelledby="mobile-title">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">Play on your phone</p>
+              <h2 id="mobile-title">Mobile games.</h2>
+            </div>
+            <p>
+              Touch controls, a screen that fits small phones, and no app store install. Open a game
+              and press Play on the small screen.
+            </p>
+          </div>
+          <div className="game-grid">
+            {mobileGames.map((game) => (
+              <GameCard key={game.id} game={game} />
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       {activeCategories.length > 0 ? (
         <section className="shell section" aria-labelledby="categories-title">

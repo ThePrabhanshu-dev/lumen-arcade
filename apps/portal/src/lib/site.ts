@@ -5,6 +5,11 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://lumenarcad
 export const PLAY_ORIGIN = (
   process.env.NEXT_PUBLIC_PLAY_ORIGIN ?? 'https://play.lumenarcade.example'
 ).replace(/\/$/, '');
+// Play files can live under a path prefix on the play origin (for example a CDN mirror).
+export const PLAY_BASE_URL = (process.env.NEXT_PUBLIC_PLAY_BASE_URL ?? PLAY_ORIGIN).replace(
+  /\/$/,
+  '',
+);
 export const SITE_NAME = 'Lumen Arcade';
 export const SITE_DESCRIPTION =
   'Lumen Arcade is a free browser game portal for original WebGL2 and three.js games. No install, no account, one new game every day at 08:00 India time.';

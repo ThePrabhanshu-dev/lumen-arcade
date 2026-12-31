@@ -15,6 +15,8 @@ All notable changes use Conventional Commits and are listed newest first.
 - **ci:** run pipeline tests in `pnpm test`, run a staging publish in CI, allow CI on any pushed branch, and add an `inject-failure` input to the daily workflow.
 - **feat(portal):** support a build-time base path and metadata base path so the static export works on GitHub Pages project sites.
 - **ci:** add `.github/workflows/pages.yml` to build and deploy the portal to GitHub Pages, and allow manual CI dispatch.
+- **feat(portal):** add a Mobile games section, mobile-readiness notes on game pages, and a separate play base URL for mirrored game bundles.
+- **feat(hosting):** publish built games to `ThePrabhanshu-dev/lumen-arcade-play` and serve them from `https://rawcdn.githack.com` through `LUMEN_PLAY_ORIGIN` and `LUMEN_PLAY_BASE_URL`.
 - **docs:** record architecture decisions, runbooks, and known gaps.
 
 ## 2026-12-30

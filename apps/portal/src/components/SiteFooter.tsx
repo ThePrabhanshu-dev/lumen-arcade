@@ -17,6 +17,7 @@ export function SiteFooter() {
           <h2>Explore</h2>
           <Link href="/games/">All games</Link>
           <Link href="/new/">New releases</Link>
+          <Link href="/#mobile-games">Mobile games</Link>
           <Link href="/search/">Search</Link>
         </nav>
         <nav aria-label="Legal and safety">

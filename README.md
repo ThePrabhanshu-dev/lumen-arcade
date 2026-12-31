@@ -14,7 +14,7 @@ corepack pnpm build                          # games, static portal, headers, ad
 
 ## Live portal
 
-The public portal is deployed to GitHub Pages at **https://theprabhanshu-dev.github.io/lumen-arcade/** by `.github/workflows/pages.yml`. The project-site build uses `NEXT_PUBLIC_BASE_PATH=/lumen-arcade`. The play origin is separate from the portal origin by design; until a play host is configured, the Pages site uses the placeholder `https://play.lumenarcade.example`, so games do not load there. Set repository variable `LUMEN_PLAY_ORIGIN` to a real play origin and re-run the workflow to make games playable on that site.
+The public portal is deployed to GitHub Pages at **https://theprabhanshu-dev.github.io/lumen-arcade/** by `.github/workflows/pages.yml`. The project-site build uses `NEXT_PUBLIC_BASE_PATH=/lumen-arcade`. Games are served from a separate origin: built bundles are published to `ThePrabhanshu-dev/lumen-arcade-play` by its `build-play.yml` workflow and mirrored at `https://rawcdn.githack.com/ThePrabhanshu-dev/lumen-arcade-play/main/`. Repository variables `LUMEN_PLAY_ORIGIN` (`https://rawcdn.githack.com`) and `LUMEN_PLAY_BASE_URL` wire the portal to that play host. The homepage also has a **Mobile games** section for touch-friendly, small-screen titles.
 
 To play the reference games inside the local portal, build the games once, start the local play origin in a second terminal, then start the portal dev server:
 
