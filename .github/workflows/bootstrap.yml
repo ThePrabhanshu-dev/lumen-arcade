@@ -5,7 +5,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   import:
@@ -16,26 +15,16 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-
       - name: Download and verify the source archive
         run: |
           curl -fsSL --retry 5 --retry-delay 5 "https://filebin.net/lumen-arcade-import-7c4e9b2a/lumen-src.tar.gz" -o /tmp/lumen-src.tar.gz
           echo "9362ff6220abd6d4c726689ecc33b4196b9bdf05bb63d4e9c3dfe3a7abff5827  /tmp/lumen-src.tar.gz" | sha256sum -c -
-
-      - name: Import, commit, and push the monorepo
+      - name: Import and push application source
         run: |
           tar -xzf /tmp/lumen-src.tar.gz -C .
-          rm -f .github/workflows/bootstrap.yml
+          find .github/workflows -type f ! -name bootstrap.yml -delete
           git config user.name "Prabhanshu Dev"
           git config user.email "93070211+ThePrabhanshu-dev@users.noreply.github.com"
           git add -A
-          git commit -m "chore: import Lumen Arcade monorepo" -m "Add the static portal, three reference games, shared packages, the staging publish adapter with rollback tests, GitHub Pages deployment, and CI workflows." -m "🤖 Generated with Freebuff\nCo-Authored-By: Freebuff <noreply@freebuff.com>"
+          git commit -m "chore: import Lumen Arcade monorepo" -m "Add the static portal, three reference games, shared packages, the staging publish adapter with rollback tests, and documentation." -m "Generated with Freebuff"
           git push origin HEAD:main
-
-      - name: Start CI and GitHub Pages workflows
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          sleep 8
-          gh workflow run ci.yml --ref main
-          gh workflow run pages.yml --ref main
