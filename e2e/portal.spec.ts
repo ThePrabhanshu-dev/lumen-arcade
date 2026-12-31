@@ -40,6 +40,7 @@ test.describe('Lumen Arcade portal', () => {
 
   test('search filters in the browser and shows an empty state', async ({ page }) => {
     await page.goto('/search/');
+    await expect(page.locator('.search-client[data-hydrated="true"]')).toBeVisible();
     const input = page.getByLabel('Search the catalog');
     await input.fill('memory');
     await expect(page.locator('.search-result')).toHaveCount(1);

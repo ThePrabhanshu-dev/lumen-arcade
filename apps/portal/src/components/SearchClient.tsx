@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 
 export interface SearchGame {
   slug: string;
@@ -18,8 +18,19 @@ export interface SearchGame {
 
 export function SearchClient({ games }: { games: SearchGame[] }) {
   const [query, setQuery] = useState('');
+  const rootRef = useRef<HTMLDivElement>(null);
   const inputId = useId();
   const hintId = useId();
+
+  // Lets end-to-end tests wait for client hydration before typing into the controlled input.
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+    root.dataset.hydrated = 'true';
+    return () => {
+      delete root.dataset.hydrated;
+    };
+  }, []);
 
   const filtered = useMemo(() => {
     const terms = query
@@ -36,7 +47,7 @@ export function SearchClient({ games }: { games: SearchGame[] }) {
   }, [games, query]);
 
   return (
-    <div className="search-client">
+    <div ref={rootRef} className="search-client">
       <div className="search-box">
         <label htmlFor={inputId}>Search the catalog</label>
         <div className="search-box__row">
