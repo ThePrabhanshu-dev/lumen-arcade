@@ -706,8 +706,8 @@
         );
       }
       stage.innerHTML = `<div class="mancala-wrap">
-        <div class="mancala-row mancala-row-top">${top.join('')}</div>
-        <div class="mancala-row mancala-row-bottom">${bottom.join('')}</div>
+        <div class="mancala-row mancala-row-top" style="grid-template-columns:repeat(${pits},minmax(0,1fr))">${top.join('')}</div>
+        <div class="mancala-row mancala-row-bottom" style="grid-template-columns:repeat(${pits},minmax(0,1fr))">${bottom.join('')}</div>
         <p class="hint">${state.turn === 'ai' ? 'Computer is sowing…' : 'Tap one of your pits in the bottom row.'}</p>
         <p class="mini">You ${playerScore()} · Computer ${aiScore()} · Captured by you: ${state.capturedPlayer}</p>
         <p class="mini">${esc(state.last)}</p>
@@ -1464,7 +1464,7 @@
       };
 
       const shoot = () => {
-        if (!pointerDown || !aim || moving || shots <= 0) return;
+        if (!aim || moving || shots <= 0) return;
         const dx = aim.x - striker.x;
         const dy = aim.y - striker.y;
         const len = Math.hypot(dx, dy);
@@ -1496,7 +1496,9 @@
         aim = pointerPos(event);
         render();
       };
-      const onUp = () => shoot();
+      const onUp = () => {
+        if (pointerDown) shoot();
+      };
 
       const step = (dt) => {
         const steps = 3;
@@ -1650,7 +1652,23 @@
           window.removeEventListener('pointerup', onUp);
         },
         onKey(event) {
-          if (event.code === 'Space' && !moving && aim) shoot();
+          if (moving || shots <= 0) return;
+          if (event.code === 'Space') {
+            if (!aim) aim = { x: striker.x, y: striker.y - 160 };
+            shoot();
+            return;
+          }
+          const keys = {
+            ArrowLeft: [-18, 0],
+            ArrowRight: [18, 0],
+            ArrowUp: [0, -18],
+            ArrowDown: [0, 18],
+          };
+          const delta = keys[event.code];
+          if (!delta) return;
+          const base = aim || { x: striker.x, y: striker.y - 160 };
+          aim = { x: clamp(base.x + delta[0], 0, W), y: clamp(base.y + delta[1], 0, W) };
+          render();
         },
       };
     }
@@ -1727,7 +1745,7 @@
       };
 
       const shoot = () => {
-        if (!pointerDown || !aim || moving || shots <= 0) return;
+        if (!aim || moving || shots <= 0) return;
         const dx = aim.x - home.x;
         const dy = aim.y - home.y;
         const len = Math.hypot(dx, dy);
@@ -1759,7 +1777,9 @@
         aim = pointerPos(event);
         render();
       };
-      const onUp = () => shoot();
+      const onUp = () => {
+        if (pointerDown) shoot();
+      };
 
       const collide = (a, b, ma, mb) => {
         const dx = b.x - a.x;
@@ -1912,7 +1932,23 @@
           window.removeEventListener('pointerup', onUp);
         },
         onKey(event) {
-          if (event.code === 'Space' && !moving && aim) shoot();
+          if (moving || shots <= 0) return;
+          if (event.code === 'Space') {
+            if (!aim) aim = { x: home.x, y: home.y - 260 };
+            shoot();
+            return;
+          }
+          const keys = {
+            ArrowLeft: [-18, 0],
+            ArrowRight: [18, 0],
+            ArrowUp: [0, -18],
+            ArrowDown: [0, 18],
+          };
+          const delta = keys[event.code];
+          if (!delta) return;
+          const base = aim || { x: home.x, y: home.y - 260 };
+          aim = { x: clamp(base.x + delta[0], 0, W), y: clamp(base.y + delta[1], 0, W) };
+          render();
         },
       };
     }
@@ -1988,7 +2024,7 @@
       };
 
       const release = () => {
-        if (!pointerDown || !aim || shots <= 0) return;
+        if (!aim || shots <= 0) return;
         const dx = aim.x - launch.x;
         const dy = aim.y - launch.y;
         const len = Math.hypot(dx, dy);
@@ -2023,13 +2059,15 @@
           afterThrow();
           render();
         } else {
+          const flight = 0.8;
           projectiles.push({
             x: launch.x,
-            y: launch.y - 10,
-            vx: dx * 0.16,
-            vy: dy * 0.16 - 7,
+            y: launch.y,
+            vx: dx / flight,
+            vy: dy / flight - 80 * flight,
             r: 15,
             landing: aim,
+            age: 0,
           });
           message = 'The ball is in the air…';
           aim = null;
@@ -2049,11 +2087,14 @@
         aim = pointerPos(event);
         render();
       };
-      const onUp = () => release();
+      const onUp = () => {
+        if (pointerDown) release();
+      };
 
       const step = (dt) => {
         for (const ball of projectiles) {
-          ball.vy += 24 * dt;
+          ball.age += dt;
+          ball.vy += 160 * dt;
           ball.x += ball.vx * dt;
           ball.y += ball.vy * dt;
           for (const target of targets) {
@@ -2067,7 +2108,7 @@
           }
         }
         projectiles = projectiles.filter(
-          (ball) => ball.y < W + 80 && ball.x > -120 && ball.x < W + 120,
+          (ball) => ball.age < 1.4 && ball.y < W + 80 && ball.x > -120 && ball.x < W + 120,
         );
         if (projectiles.length === 0 && pointerDown === false) {
           const ended = afterThrow();
@@ -2167,7 +2208,23 @@
           window.removeEventListener('pointerup', onUp);
         },
         onKey(event) {
-          if (event.code === 'Space' && !pointerDown && shots > 0) release();
+          if (shots <= 0 || projectiles.length > 0) return;
+          if (event.code === 'Space') {
+            if (!aim) aim = style === 'ring' ? { x: 300, y: 250 } : { x: 320, y: 410 };
+            release();
+            return;
+          }
+          const keys = {
+            ArrowLeft: [-18, 0],
+            ArrowRight: [18, 0],
+            ArrowUp: [0, -18],
+            ArrowDown: [0, 18],
+          };
+          const delta = keys[event.code];
+          if (!delta) return;
+          const base = aim || (style === 'ring' ? { x: 300, y: 250 } : { x: 320, y: 410 });
+          aim = { x: clamp(base.x + delta[0], 0, W), y: clamp(base.y + delta[1], 0, W) };
+          render();
         },
       };
     }
@@ -2375,12 +2432,16 @@
       handler = () => {
         window.removeEventListener('pointerup', onUp);
         window.removeEventListener('pointercancel', onUp);
+        handler = null;
       };
       draw();
     };
 
     return {
       reset,
+      cleanup() {
+        if (handler) handler();
+      },
       tick(dt) {
         for (const defender of state.defenders) {
           defender.x += defender.dir * defender.speed * dt;
@@ -3288,12 +3349,16 @@
         canvas.removeEventListener('pointermove', onMove);
         window.removeEventListener('pointerup', onUp);
         window.removeEventListener('pointercancel', onUp);
+        handler = null;
       };
       draw();
     };
 
     return {
       reset,
+      cleanup() {
+        if (handler) handler();
+      },
       tick(dt) {
         if (state.invulnerable > 0) state.invulnerable -= dt;
         if (keys.has('ArrowLeft')) state.targetX = clamp(state.targetX - 260 * dt, 64, W - 64);
@@ -3534,7 +3599,7 @@
         state.target = target;
         state.prompt = target.letter;
         state.promptSmall = 'Pick the word that begins with this letter.';
-        state.options = shuffle([target, ...others]);
+        state.options = shuffle([target, ...others]).map((w) => w.word);
         state.answer = target.word;
       } else if (mode === 'meaning') {
         const target = pick(words);

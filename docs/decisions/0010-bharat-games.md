@@ -53,5 +53,7 @@ reproduction of every regional version. The catalog and README files say this pl
   hash and requires a new play-origin upload for those games.
 - These games use HTML5 Canvas 2D and DOM controls, not WebGL2. The schema still requires a
   renderer value, so they declare `canvas2d` with `webgl2Required: false` and no shaders.
-- Each new game has a generator check and browser smoke runs, but not a dedicated per-game
-  Playwright gameplay suite. That gap is tracked in `KNOWN_GAPS.md`.
+- Each new game has a generator check and a deep Chromium Playwright gameplay check in
+  `e2e/desi-games.spec.ts`. The suite plays every game through its engine main action to a
+  game-over or round-complete overlay. Firefox and WebKit deep runs remain open and are tracked
+  in `KNOWN_GAPS.md`.
