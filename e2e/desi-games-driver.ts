@@ -1,4 +1,4 @@
-import { expect, type Page } from '@playwright/test';
+import { expect, type Locator, type Page } from '@playwright/test';
 
 import type { DesiEngine, DesiGame } from '../scripts/lib/desi-catalog';
 import { DESI_CONTENT } from '../scripts/lib/desi-content';
@@ -37,13 +37,109 @@ function seededSequence(seed: number) {
   };
 }
 
-export async function startGame(page: Page, slug: string) {
+const touchPages = new WeakSet<Page>();
+
+type CdpSession = {
+  send(method: string, params?: Record<string, unknown>): Promise<unknown>;
+};
+
+const touchSessions = new WeakMap<Page, CdpSession>();
+
+async function touchSession(page: Page): Promise<CdpSession> {
+  let session = touchSessions.get(page);
+  if (!session) {
+    session = (await page.context().newCDPSession(page)) as CdpSession;
+    touchSessions.set(page, session);
+  }
+  return session;
+}
+
+function delay(ms: number) {
+  return new Promise<void>((resolve) => setTimeout(resolve, ms));
+}
+
+async function tap(page: Page, locator: Locator) {
+  if (touchPages.has(page)) await locator.tap();
+  else await locator.click();
+}
+
+type TouchPoint = { x: number; y: number };
+
+function touchPoint(point: TouchPoint) {
+  return { x: point.x, y: point.y, id: 1, radiusX: 2, radiusY: 2, force: 1 };
+}
+
+async function touchStart(page: Page, point: TouchPoint) {
+  const session = await touchSession(page);
+  await session.send('Input.dispatchTouchEvent', {
+    type: 'touchStart',
+    touchPoints: [touchPoint(point)],
+  });
+  await delay(20);
+}
+
+async function touchMove(page: Page, point: TouchPoint) {
+  const session = await touchSession(page);
+  await session.send('Input.dispatchTouchEvent', {
+    type: 'touchMove',
+    touchPoints: [touchPoint(point)],
+  });
+  await delay(10);
+}
+
+async function touchEnd(page: Page) {
+  const session = await touchSession(page);
+  await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await delay(20);
+}
+
+async function touchDrag(page: Page, start: TouchPoint, end: TouchPoint) {
+  await touchStart(page, start);
+  for (let step = 1; step <= 6; step += 1) {
+    await touchMove(page, {
+      x: start.x + ((end.x - start.x) * step) / 6,
+      y: start.y + ((end.y - start.y) * step) / 6,
+    });
+  }
+  await touchEnd(page);
+}
+
+async function touchHoldCanvas(
+  page: Page,
+  width: number,
+  height: number,
+  x: number,
+  y: number,
+  ms: number,
+) {
+  const point = await canvasPoint(page, width, height, x, y);
+  await touchStart(page, point);
+  await advance(page, ms);
+  await touchEnd(page);
+}
+
+async function tapCanvasPoint(page: Page, width: number, height: number, x: number, y: number) {
+  const point = await canvasPoint(page, width, height, x, y);
+  if (touchPages.has(page)) await page.touchscreen.tap(point.x, point.y);
+  else await page.mouse.click(point.x, point.y);
+}
+
+async function start(page: Page, slug: string, touch: boolean) {
+  if (touch) touchPages.add(page);
   await page.goto(gameUrl(slug));
-  const start = page.getByRole('button', { name: 'Start game' });
-  await expect(start).toBeVisible();
+  const startButton = page.getByRole('button', { name: 'Start game' });
+  await expect(startButton).toBeVisible();
   await page.clock.pauseAt((await page.evaluate(() => Date.now())) + 5000);
-  await start.click();
+  await tap(page, startButton);
   await expect(page.locator('#overlay')).toHaveClass(/hidden/);
+}
+
+export async function startGame(page: Page, slug: string) {
+  await start(page, slug, false);
+}
+
+export async function startTouchGame(page: Page, slug: string) {
+  await start(page, slug, true);
 }
 
 export async function isFinished(page: Page) {
@@ -88,6 +184,10 @@ async function dragCanvas(
 ) {
   const start = await canvasPoint(page, width, height, from.x, from.y);
   const end = await canvasPoint(page, width, height, to.x, to.y);
+  if (touchPages.has(page)) {
+    await touchDrag(page, start, end);
+    return;
+  }
   await page.mouse.move(start.x, start.y);
   await page.mouse.down();
   await page.mouse.move(end.x, end.y, { steps: 4 });
@@ -96,6 +196,10 @@ async function dragCanvas(
 
 async function moveCanvasPointer(page: Page, width: number, height: number, x: number, y: number) {
   const point = await canvasPoint(page, width, height, x, y);
+  if (touchPages.has(page)) {
+    await page.touchscreen.tap(point.x, point.y);
+    return;
+  }
   await page.mouse.move(point.x + 2, point.y + 2);
   await page.mouse.move(point.x, point.y, { steps: 3 });
 }
@@ -146,7 +250,7 @@ async function playTigerGoats(page: Page) {
     const board = await readTigerBoard(page);
     const spot = findTigerCaptureSpot(board) ?? board.findIndex((value) => value === 'empty');
     if (spot < 0) throw new Error('No empty point is available for a goat.');
-    await page.locator(`[data-point="${spot}"]`).click();
+    await tap(page, page.locator(`[data-point="${spot}"]`));
     await advance(page, 600);
   }
   await expectFinish(page);
@@ -164,7 +268,7 @@ async function playMancala(page: Page) {
       await advance(page, 500);
       continue;
     }
-    await pit.click();
+    await tap(page, pit);
     moves += 1;
     if (moves === 1) expect(await readScore(page)).toBeGreaterThan(0);
     await advance(page, 650);
@@ -182,7 +286,9 @@ async function playRollRace(page: Page) {
     if (await isFinished(page)) break;
     if (turn === 0) {
       await expect(page.locator('#rollBtn')).toBeEnabled();
-      await page.locator('#rollBtn').click();
+      await tap(page, page.locator('#rollBtn'));
+    } else if (touchPages.has(page)) {
+      if (await page.locator('#rollBtn').isEnabled()) await tap(page, page.locator('#rollBtn'));
     } else {
       await page.keyboard.press('Space');
     }
@@ -281,7 +387,7 @@ async function playMorris(page: Page) {
     if (hint.includes('Mill!')) {
       const target = board.findIndex((value, index) => morrisCanRemove(board, index, 2));
       if (target < 0) throw new Error('No computer piece can be removed.');
-      await page.locator(`[data-mpoint="${target}"]`).click();
+      await tap(page, page.locator(`[data-mpoint="${target}"]`));
       await advance(page, 600);
       continue;
     }
@@ -291,7 +397,7 @@ async function playMorris(page: Page) {
         .filter((index) => index >= 0);
       if (empties.length === 0) throw new Error('No empty point to place a piece.');
       const choice = empties.find((index) => !morrisFormsMill(board, index, 1)) ?? empties[0]!;
-      await page.locator(`[data-mpoint="${choice}"]`).click();
+      await tap(page, page.locator(`[data-mpoint="${choice}"]`));
       if (!placed) {
         placed = true;
         expect(await readScore(page)).toBeGreaterThan(0);
@@ -315,8 +421,8 @@ async function playMorris(page: Page) {
         continue;
       }
       const [from, to] = moves[0]!;
-      await page.locator(`[data-mpoint="${from}"]`).click();
-      await page.locator(`[data-mpoint="${to}"]`).click();
+      await tap(page, page.locator(`[data-mpoint="${from}"]`));
+      await tap(page, page.locator(`[data-mpoint="${to}"]`));
       await advance(page, 600);
       continue;
     }
@@ -383,8 +489,12 @@ async function playFlick(page: Page, game: DesiGame) {
       { x: 255, y: 360 },
       { x: 385, y: 360 },
     ];
-    await page.keyboard.press('ArrowLeft');
-    await page.keyboard.press('Space');
+    if (touchPages.has(page)) {
+      await dragCanvas(page, 640, 640, { x: 320, y: 560 }, pegs[0]!);
+    } else {
+      await page.keyboard.press('ArrowLeft');
+      await page.keyboard.press('Space');
+    }
     expect(await readScore(page)).toBeGreaterThan(0);
     await expect(page.locator('#flickHint')).toContainText(
       `Throws left: ${Number(game.params.shots ?? 5) - 1}.`,
@@ -418,9 +528,13 @@ async function playFlick(page: Page, game: DesiGame) {
 
 async function playRaid(page: Page) {
   await advance(page, 50);
-  await page.keyboard.down('Space');
-  await advance(page, 1000);
-  await page.keyboard.up('Space');
+  if (touchPages.has(page)) {
+    await touchHoldCanvas(page, 640, 560, 320, 500, 1000);
+  } else {
+    await page.keyboard.down('Space');
+    await advance(page, 1000);
+    await page.keyboard.up('Space');
+  }
   await advance(page, 2200);
   expect(await readScore(page)).toBeGreaterThan(0);
   await advance(page, 44000);
@@ -429,7 +543,11 @@ async function playRaid(page: Page) {
 
 async function playChase(page: Page) {
   await advance(page, 50);
-  await page.keyboard.press('ArrowRight');
+  if (touchPages.has(page)) {
+    await tapCanvasPoint(page, 640, 520, 480, 260);
+  } else {
+    await page.keyboard.press('ArrowRight');
+  }
   await advance(page, 60);
   await expect(page.locator('#hint')).toContainText('Switched lane');
   await advance(page, 41000);
@@ -438,15 +556,15 @@ async function playChase(page: Page) {
 
 async function playLagori(page: Page) {
   await advance(page, 350);
-  await page.locator('#lagoriBtn').click();
+  await tap(page, page.locator('#lagoriBtn'));
   await expect(page.locator('.stone-btn')).toHaveCount(7);
   for (let i = 0; i < 7; i += 1) {
-    await page.locator(`[data-stone="${i}"]`).click();
+    await tap(page, page.locator(`[data-stone="${i}"]`));
   }
   expect(await readScore(page)).toBeGreaterThan(0);
   for (let miss = 0; miss < 3; miss += 1) {
     if (await isFinished(page)) break;
-    await page.locator('#lagoriBtn').click();
+    await tap(page, page.locator('#lagoriBtn'));
   }
   await expectFinish(page);
 }
@@ -454,24 +572,24 @@ async function playLagori(page: Page) {
 async function playGilli(page: Page) {
   for (let hit = 0; hit < 5; hit += 1) {
     if (await isFinished(page)) break;
-    await page.locator('#gilliBtn').click();
+    await tap(page, page.locator('#gilliBtn'));
   }
   await expectFinish(page);
   expect(await readScore(page)).toBeGreaterThan(0);
 }
 
 async function playHop(page: Page) {
-  await page.locator('.hop-sq.is-target').click();
+  await tap(page, page.locator('.hop-sq.is-target'));
   expect(await readScore(page)).toBeGreaterThan(0);
   for (let wrong = 0; wrong < 3; wrong += 1) {
     if (await isFinished(page)) break;
-    await page.locator('.hop-sq:not(.is-target)').first().click();
+    await tap(page, page.locator('.hop-sq:not(.is-target)').first());
   }
   await expectFinish(page);
 }
 
 async function playSpin(page: Page) {
-  await page.locator('#whipBtn').click();
+  await tap(page, page.locator('#whipBtn'));
   expect(await readScore(page)).toBeGreaterThan(0);
   await advance(page, 12000);
   await expectFinish(page);
@@ -481,7 +599,7 @@ async function playTug(page: Page) {
   for (let pull = 0; pull < 8; pull += 1) {
     if (await isFinished(page)) break;
     const side = pull % 2 === 0 ? '#pullLeft' : '#pullRight';
-    await page.locator(side).click();
+    await tap(page, page.locator(side));
   }
   expect(await readScore(page)).toBeGreaterThan(0);
   await advance(page, 41000);
@@ -489,9 +607,13 @@ async function playTug(page: Page) {
 }
 
 async function playKite(page: Page) {
-  await page.keyboard.down('ArrowRight');
-  await advance(page, 300);
-  await page.keyboard.up('ArrowRight');
+  if (touchPages.has(page)) {
+    await touchHoldCanvas(page, 640, 560, 320, 280, 300);
+  } else {
+    await page.keyboard.down('ArrowRight');
+    await advance(page, 300);
+    await page.keyboard.up('ArrowRight');
+  }
   await advance(page, 300);
   expect(await readScore(page)).toBeGreaterThan(0);
   await advance(page, 45000);
@@ -505,11 +627,11 @@ async function playChairs(page: Page) {
     await advance(page, 50);
   }
   await expect(page.locator('.music-ring')).toContainText('FREEZE');
-  await page.locator('#freezeBtn').click();
+  await tap(page, page.locator('#freezeBtn'));
   expect(await readScore(page)).toBeGreaterThan(0);
   for (let early = 0; early < 3; early += 1) {
     if (await isFinished(page)) break;
-    await page.locator('#freezeBtn').click();
+    await tap(page, page.locator('#freezeBtn'));
   }
   await expectFinish(page);
 }
@@ -517,7 +639,7 @@ async function playChairs(page: Page) {
 async function playSprint(page: Page) {
   for (let step = 0; step < 30; step += 1) {
     if (await isFinished(page)) break;
-    await page.locator(step % 2 === 0 ? '#sprintLeft' : '#sprintRight').click();
+    await tap(page, page.locator(step % 2 === 0 ? '#sprintLeft' : '#sprintRight'));
   }
   expect(await readScore(page)).toBeGreaterThan(0);
   await advance(page, 24000);
@@ -570,7 +692,7 @@ async function playWord(page: Page, game: DesiGame) {
   const texts = (await page.locator('.choice-btn').allTextContents()).map((text) => text.trim());
   const index = texts.indexOf(answer);
   if (index < 0) throw new Error(`Correct option ${answer} is not shown for ${game.slug}.`);
-  await page.locator(`[data-choice="${index}"]`).click();
+  await tap(page, page.locator(`[data-choice="${index}"]`));
   expect(await readScore(page)).toBeGreaterThan(0);
   for (let wrong = 0; wrong < 3; wrong += 1) {
     if (await isFinished(page)) break;
@@ -580,7 +702,7 @@ async function playWord(page: Page, game: DesiGame) {
     );
     const wrongIndex = choices.findIndex((choice) => choice !== currentAnswer);
     if (wrongIndex < 0) throw new Error(`No wrong option found for ${game.slug}.`);
-    await page.locator(`[data-choice="${wrongIndex}"]`).click();
+    await tap(page, page.locator(`[data-choice="${wrongIndex}"]`));
   }
   await expectFinish(page);
 }
@@ -595,15 +717,15 @@ async function playQuiz(page: Page, game: DesiGame) {
     if (!question) throw new Error(`Question not found in content for ${slug}: ${text}`);
     return question.answer;
   };
-  await page.locator(`[data-quiz="${await answerFor(game.slug)}"]`).click();
+  await tap(page, page.locator(`[data-quiz="${await answerFor(game.slug)}"]`));
   expect(await readScore(page)).toBeGreaterThan(0);
-  await page.locator('#nextQuestion').click();
+  await tap(page, page.locator('#nextQuestion'));
   for (let wrong = 0; wrong < 3; wrong += 1) {
     if (await isFinished(page)) break;
     const answer = await answerFor(game.slug);
     const choice = answer === 0 ? 1 : 0;
-    await page.locator(`[data-quiz="${choice}"]`).click();
-    await page.locator('#nextQuestion').click();
+    await tap(page, page.locator(`[data-quiz="${choice}"]`));
+    await tap(page, page.locator('#nextQuestion'));
   }
   await expectFinish(page);
 }
@@ -642,7 +764,7 @@ async function playFestival(page: Page, game: DesiGame) {
             .locator(`[data-pattern="${cell}"] span`)
             .evaluate((node) => getComputedStyle(node).backgroundColor);
           if (current === targets[cell]) break;
-          await page.locator(`[data-pattern="${cell}"]`).click();
+          await tap(page, page.locator(`[data-pattern="${cell}"]`));
           const preview = await previewColors();
           if (
             preview.length !== targets.length ||
@@ -666,11 +788,11 @@ async function playFestival(page: Page, game: DesiGame) {
       if (left >= 82) break;
       await advance(page, 50);
     }
-    await page.locator('#beatBtn').click();
+    await tap(page, page.locator('#beatBtn'));
     expect(await readScore(page)).toBeGreaterThan(0);
     for (let early = 0; early < 3; early += 1) {
       if (await isFinished(page)) break;
-      await page.locator('#beatBtn').click();
+      await tap(page, page.locator('#beatBtn'));
     }
     await expectFinish(page);
     return;
@@ -682,11 +804,11 @@ async function playFestival(page: Page, game: DesiGame) {
     if (left >= 45 && left <= 55) break;
     await advance(page, 30);
   }
-  await page.locator('#potBtn').click();
+  await tap(page, page.locator('#potBtn'));
   expect(await readScore(page)).toBeGreaterThan(0);
   for (let miss = 0; miss < 4; miss += 1) {
     if (await isFinished(page)) break;
-    await page.locator('#potBtn').click();
+    await tap(page, page.locator('#potBtn'));
   }
   await expectFinish(page);
 }
@@ -706,7 +828,7 @@ async function playMemory(page: Page) {
     const remaining = Array.from({ length: total }, (_, i) => i).filter((i) => !matched.has(i));
     if (remaining.length === 0) break;
     const first = remaining[0]!;
-    await page.locator(`[data-card="${first}"]`).click();
+    await tap(page, page.locator(`[data-card="${first}"]`));
     const firstLabel = await cardLabel(page, first);
     known.set(first, firstLabel);
     let second = remaining.slice(1).find((index) => known.get(index) === firstLabel);
@@ -716,7 +838,7 @@ async function playMemory(page: Page) {
         remaining.find((index) => index !== first);
     }
     if (second === undefined) throw new Error('No second card is available.');
-    await page.locator(`[data-card="${second}"]`).click();
+    await tap(page, page.locator(`[data-card="${second}"]`));
     const secondLabel = await cardLabel(page, second);
     known.set(second, secondLabel);
     if (firstLabel === secondLabel) {
@@ -768,9 +890,9 @@ async function playNumbers(page: Page) {
     );
     const index = options.indexOf(String(answer));
     if (index < 0) throw new Error(`Answer ${answer} is not an option for: ${prompt}`);
-    await page.locator(`[data-num="${index}"]`).click();
+    await tap(page, page.locator(`[data-num="${index}"]`));
     expect(await readScore(page)).toBeGreaterThanOrEqual((question + 1) * 100);
-    await page.locator('#nextNum').click();
+    await tap(page, page.locator('#nextNum'));
   }
   await expectFinish(page);
   expect(await readScore(page)).toBeGreaterThan(0);

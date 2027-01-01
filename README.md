@@ -68,7 +68,7 @@ games/
 scripts/                  Gates: validate, originality, shaders, bundle audit, portal audit, headers, daily dry-run
   build-desi-games.ts     Generates Bharat Games bundles, manifests, specs, and thumbnails
   lib/desi-*.ts|js        Bharat Games catalog, content, shared runtime, pixel-art thumbnails, HTML shell
-e2e/                      Playwright portal smoke, axe checks, deferred iframe test, deep Bharat Games gameplay checks, and Bharat Games accessibility checks
+e2e/                      Playwright portal smoke, axe checks, deferred iframe test, deep Bharat Games gameplay checks, phone-viewport touch gameplay checks, and Bharat Games accessibility checks
 docs/decisions/           Architecture decision records
 docs/runbooks/            Rollback, takedown, incident, publishing
 .github/workflows/        ci, preview, daily-publish, nightly-audit, dependency-review
@@ -90,7 +90,7 @@ corepack pnpm build:desi     # rebuilds 108 Bharat Games dist/ bundles from comm
 corepack pnpm build
 corepack pnpm audit:bundles
 corepack pnpm audit:portal
-corepack pnpm e2e           # needs Playwright browsers; starts the local play origin and builds desi dist/ bundles
+corepack pnpm e2e           # needs Playwright browsers; starts the local play origin and builds desi dist/ bundles, including the mobile-chromium touch project
 corepack pnpm pipeline:daily --dry-run
 corepack pnpm test:pipeline      # staging adapter and rollback tests
 corepack pnpm stage:publish -- --slug=prism-tide --root=artifacts/staging

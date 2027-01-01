@@ -56,6 +56,9 @@ reproduction of every regional version. The catalog and README files say this pl
 - Each new game has a generator check and a deep Playwright gameplay check in
   `e2e/desi-games.spec.ts`. The suite plays every game through its engine main action to a
   game-over or round-complete overlay in Chromium, Firefox, and WebKit.
+- `e2e/desi-games-mobile.spec.ts` runs under the `mobile-chromium` project with a Pixel 7
+  profile. It plays all 108 games with touch taps and touch drags through each engine main action
+  to a game-over or round-complete overlay.
 - `e2e/desi-games-a11y.spec.ts` runs axe and keyboard-only checks. It sweeps all 108 games in
   Chromium and checks one game per engine in every browser. Game pages have text size
   (100/115/130%) and high-contrast colourblind-safe DOM palette controls stored in local storage,

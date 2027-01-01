@@ -4,6 +4,8 @@ All notable changes use Conventional Commits and are listed newest first.
 
 ## 2027-01-01
 
+- **test(games):** add phone-viewport touch gameplay checks for all 108 Bharat Games in `e2e/desi-games-mobile.spec.ts`. The `mobile-chromium` project uses a Pixel 7 profile and plays every game through its engine main action to a game-over or round-complete overlay with touch taps and touch drags.
+
 - **test(games):** run the deep Bharat Games gameplay suite in Firefox and WebKit as well as Chromium.
 - **feat(games):** add persisted text size (100/115/130%) and high-contrast colourblind-safe DOM theme controls to Bharat Games, focus-managed dialogs, Escape to resume from pause, and M to mute.
 - **test(games):** add `e2e/desi-games-a11y.spec.ts` with axe and keyboard-only checks for all 108 games in Chromium and one game per engine in every browser.
