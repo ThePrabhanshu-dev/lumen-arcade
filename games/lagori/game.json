@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1VGN6XRWKSNBQE55VK1AT7RX4E",
+  "slug": "lagori",
+  "title": "Lagori",
+  "subtitle": "Knock the stack, then rebuild it",
+  "summary": "The Karnataka street game of seven stones, also called satoliya. Hit the stack with the ball, then tap all seven stones to rebuild before time runs out.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "action", "timing", "reflex"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "lagori"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Throw when the moving power bar is in the gold zone. If the stack falls, tap the seven stones quickly to rebuild it before the timer ends."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/lagori.avif",
+    "webp": "/thumbs/lagori.webp",
+    "jpeg": "/thumbs/lagori.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Lagori game card with lagori artwork, Karnataka colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:12:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "763f2b8a82848f7726b7cf090461d1ae",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49841, "totalGzipBytes": 49841 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "542ef4855cff"
+  }
+}

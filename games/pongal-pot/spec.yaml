@@ -1,0 +1,107 @@
+title: Pongal Pot
+gameId: pongal-pot
+pitch: 'Pongal Pot (Tamil Nadu) — Hit the sweet spot and let the pot boil over.
+  A Pongal timing game. Stop the moving needle in the gold zone to bring the pot
+  to a perfect boil. Theme items: flowers against wind. Register: pot.'
+playerVerb: 'Pongal Pot: Hit the sweet spot and let the pot boil over. Players
+  hit the sweet spot and let the pot boil over in a festival arcade game built
+  for phones and computers.'
+coreLoop: 'A Pongal timing game. Stop the moving needle in the gold zone to
+  bring the pot to a perfect boil. How Pongal Pot plays: Press Space or tap Stop
+  when the moving needle is in the gold zone. Hit the sweet spot for bonus
+  points. Five rounds. Theme items: flowers against wind. Register: pot.'
+controls:
+  keyboard: 'Pongal Pot keyboard controls: Press Space or tap Stop when the moving
+    needle is in the gold zone. Hit the sweet spot for bonus points. Five
+    rounds.'
+  pointer: 'Pongal Pot pointer controls: Hit the sweet spot and let the pot boil
+    over. Click, drag, or tap the active area.'
+  touch: 'Pongal Pot touch controls: Hit the sweet spot and let the pot boil over.
+    Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Pongal Pot.
+winCondition: 'Pongal Pot from Tamil Nadu: score as many points as possible
+  before the timer ends, without losing all lives. Theme items: flowers against
+  wind. Register: pot.'
+failConditions:
+  - Pongal Pot ends when its lives run out or its timer reaches zero.
+  - 'Pongal Pot: Hit the sweet spot and let the pot boil over; a wrong move
+    costs a life or a turn where the rules allow.'
+  - Restart resets Pongal Pot (pot) in under two seconds.
+scoring: Pongal Pot points grow with each good move or correct answer. A Pongal
+  timing game. Stop the moving needle in the gold zone to bring the pot to a
+  perfect boil. The local best for Pongal Pot is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 4
+    change: 'Pongal Pot · pot · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 7
+    change: 'Pongal Pot · pot · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 11
+    change: 'Pongal Pot · pot · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 14
+    change: 'Pongal Pot · pot · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 18
+    change: 'Pongal Pot · pot · step 5: The player must balance speed with accuracy
+      to keep the score moving.'
+  - level: 6
+    second: 21
+    change: 'Pongal Pot · pot · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 25
+    change: 'Pongal Pot · pot · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 28
+    change: 'Pongal Pot · pot · step 8: Only a careful plan keeps the score climbing
+      at this stage.'
+  - level: 9
+    second: 32
+    change: 'Pongal Pot · pot · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 35
+    change: 'Pongal Pot · pot · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 35
+firstMinuteHook: 'Pongal Pot opens with “Hit the sweet spot and let the pot boil
+  over”. Press Space or tap Stop when the moving needle is in the gold zone. Hit
+  the sweet spot for bonus points. Five rounds. Theme items: flowers against
+  wind. Register: pot.'
+uniqueMechanic: 'Pongal Pot is a festival arcade game in Tamil Nadu using pot
+  rules (Default rules and controls.). Theme items: flowers against wind.
+  Register: pot.'
+theme: 'Pongal Pot: Tamil Nadu; pot motif; Hit the sweet spot and let the pot
+  boil over; casual; tags indian, festival, timing, reflex, short-session,
+  one-button.'
+renderer:
+  primary: canvas2d
+  reason: Pongal Pot uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Pongal Pot uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Pongal Pot has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Pongal
+    Pot.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Pongal Pot.
+originalAssets:
+  - All code, text, and vector art for Pongal Pot are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

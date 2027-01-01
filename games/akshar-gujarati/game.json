@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "13ETAA9HXDERX5ARNYQ7RKSYBF",
+  "slug": "akshar-gujarati",
+  "title": "Akshar Gujarati",
+  "subtitle": "Gujarati letters and first words",
+  "summary": "A Gujarati letter game. Pick the word that starts with the letter shown.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/akshar-gujarati.avif",
+    "webp": "/thumbs/akshar-gujarati.webp",
+    "jpeg": "/thumbs/akshar-gujarati.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Akshar Gujarati game card with word artwork, Gujarat colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "62353fcaa3e06c7f37274d0b0403c68c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "7c78ee2b4db3"
+  }
+}

@@ -1,0 +1,112 @@
+title: Puli Meka
+gameId: puli-meka
+pitch: 'Puli Meka (Andhra Pradesh & Telangana) — Goats against tigers in the
+  Telugu country. The Andhra and Telangana favourite, rebuilt for touch and
+  keyboard. Three tigers hunt while your goats place, surround, and trap. Rules:
+  tigers=3, goats=15, need=5 in Andhra Pradesh & Telangana.'
+playerVerb: 'Puli Meka: Goats against tigers in the Telugu country. Players
+  goats against tigers in the telugu country in a tiger-and-goat board game
+  built for phones and computers.'
+coreLoop: 'The Andhra and Telangana favourite, rebuilt for touch and keyboard.
+  Three tigers hunt while your goats place, surround, and trap. How Puli Meka
+  plays: Tap an empty point to place a goat. After all goats are placed, tap a
+  goat and then a neighbouring empty point. Tigers move after you and can jump
+  over a goat. Lose five goats and the tigers win; trap the tigers to win.
+  Rules: tigers=3, goats=15, need=5 in Andhra Pradesh & Telangana.'
+controls:
+  keyboard: 'Puli Meka keyboard controls: Tap an empty point to place a goat.
+    After all goats are placed, tap a goat and then a neighbouring empty point.
+    Tigers move after you and can jump over a goat. Lose five goats and the
+    tigers win; trap the tigers to win.'
+  pointer: 'Puli Meka pointer controls: Goats against tigers in the Telugu
+    country. Click, drag, or tap the active area.'
+  touch: 'Puli Meka touch controls: Goats against tigers in the Telugu country.
+    Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Puli Meka.
+winCondition: 'Puli Meka from Andhra Pradesh & Telangana: trap every tiger
+  before five goats are captured. Rules: tigers=3, goats=15, need=5 in Andhra
+  Pradesh & Telangana.'
+failConditions:
+  - Puli Meka ends when its lives run out or its timer reaches zero.
+  - 'Puli Meka: Goats against tigers in the Telugu country; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Puli Meka (three-tigers) in under two seconds.
+scoring: Puli Meka points grow with each good move or correct answer. The Andhra
+  and Telangana favourite, rebuilt for touch and keyboard. Three tigers hunt
+  while your goats place, surround, and trap. The local best for Puli Meka is
+  kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 21
+    change: 'Puli Meka · three-tigers · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 42
+    change: 'Puli Meka · three-tigers · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 63
+    change: 'Puli Meka · three-tigers · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 84
+    change: 'Puli Meka · three-tigers · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 105
+    change: 'Puli Meka · three-tigers · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 126
+    change: 'Puli Meka · three-tigers · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 147
+    change: 'Puli Meka · three-tigers · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 168
+    change: 'Puli Meka · three-tigers · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 189
+    change: 'Puli Meka · three-tigers · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 210
+    change: 'Puli Meka · three-tigers · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 210
+firstMinuteHook: 'Puli Meka opens with “Goats against tigers in the Telugu
+  country”. Tap an empty point to place a goat. After all goats are placed, tap
+  a goat and then a neighbouring empty point. Tigers move after you and can jump
+  over a goat. Lose five goats and the tigers win; trap the tigers to win.
+  Rules: tigers=3, goats=15, need=5 in Andhra Pradesh & Telangana.'
+uniqueMechanic: 'Puli Meka is a tiger-and-goat board game in Andhra Pradesh &
+  Telangana using three-tigers rules (tigers=3, goats=15, need=5). Rules:
+  tigers=3, goats=15, need=5 in Andhra Pradesh & Telangana.'
+theme: 'Puli Meka: Andhra Pradesh & Telangana; tiger motif; Goats against tigers
+  in the Telugu country; strategy; tags indian, traditional, board, strategy,
+  challenging, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Puli Meka uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Puli Meka uses native buttons for its main actions and works with a keyboard.
+  - The HUD in Puli Meka has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Puli
+    Meka.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Puli Meka.
+originalAssets:
+  - All code, text, and vector art for Puli Meka are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

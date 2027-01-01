@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0HCP90YCZ6797V29TAVP1N5ZQA",
+  "slug": "quiz-geography",
+  "title": "Geography of India",
+  "subtitle": "Deserts, peaks, lakes, and plateaus",
+  "summary": "A geography quiz across India. Six questions on deserts, mangroves, mountains, lakes, and plateaus.",
+  "category": "puzzle",
+  "tags": ["indian", "quiz", "memory", "short-session", "single-player", "challenging"],
+  "genre": "bharat-games",
+  "mechanics": ["quiz", "geography"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the right answer. You have three lives and a short timer. A short fact appears after each answer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/quiz-geography.avif",
+    "webp": "/thumbs/quiz-geography.webp",
+    "jpeg": "/thumbs/quiz-geography.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Geography of India game card with quiz artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T14:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "721f1a1a9b9e26d78e606f0f0435fc8c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49854, "totalGzipBytes": 49854 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "53263c575146"
+  }
+}

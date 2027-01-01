@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "31NWDZ22W022R7HW6B147M52H8",
+  "slug": "paisa-paisa",
+  "title": "Paisa Paisa",
+  "subtitle": "Count the change at a desi shop",
+  "summary": "A money maths game. Work out how much change you get from a rupee note and pick the right answer.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "casual", "challenging"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "change"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Solve the question and tap the right answer. You have three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/paisa-paisa.avif",
+    "webp": "/thumbs/paisa-paisa.webp",
+    "jpeg": "/thumbs/paisa-paisa.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Paisa Paisa game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76310cda83e06d2f46e1eb0b0479f0ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49844, "totalGzipBytes": 49844 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "f86fc689feae"
+  }
+}

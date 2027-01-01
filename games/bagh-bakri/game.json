@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "30823H3NR0FW6BX54X3HDFE5SV",
+  "slug": "bagh-bakri",
+  "title": "Bagh Bakri",
+  "subtitle": "Four tigers, twenty goats, one clever board",
+  "summary": "A Bengali tiger-and-goat board game. Four tigers start in the corners and try to take five goats while twenty goats close every path.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "challenging", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["tiger-goats", "four-tigers"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap an empty point to place a goat. After all goats are placed, tap a goat and then a neighbouring empty point. Tigers move after you and can jump over a goat. Lose five goats and the tigers win; trap the tigers to win."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 4,
+  "estimatedSessionMinutes": 5,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/bagh-bakri.avif",
+    "webp": "/thumbs/bagh-bakri.webp",
+    "jpeg": "/thumbs/bagh-bakri.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bagh Bakri game card with tiger artwork, West Bengal colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 7, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T21:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "3773ab9a9282a37f2f2b8e096403949e",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "44adec3f92c9"
+  }
+}

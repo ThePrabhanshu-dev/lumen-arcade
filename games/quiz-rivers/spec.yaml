@@ -1,0 +1,110 @@
+title: Rivers of India
+gameId: quiz-rivers
+pitch: 'Rivers of India (India) — Ganga, Narmada, Kaveri, and more. A quiz on
+  the rivers of India. Six questions on sources, states, and traditional names.
+  Sample question: Which river rises from the Gangotri glacier? Answer: Ganga.
+  The Bhagirathi, a source stream of the Ganga, rises at Gangotri.'
+playerVerb: 'Rivers of India: Ganga, Narmada, Kaveri, and more. Players ganga,
+  narmada, kaveri, and more in a India quiz game built for phones and
+  computers.'
+coreLoop: 'A quiz on the rivers of India. Six questions on sources, states, and
+  traditional names. How Rivers of India plays: Tap the right answer. You have
+  three lives and a short timer. A short fact appears after each answer. Sample
+  question: Which river rises from the Gangotri glacier? Answer: Ganga. The
+  Bhagirathi, a source stream of the Ganga, rises at Gangotri.'
+controls:
+  keyboard: 'Rivers of India keyboard controls: Tap the right answer. You have
+    three lives and a short timer. A short fact appears after each answer.'
+  pointer: 'Rivers of India pointer controls: Ganga, Narmada, Kaveri, and more.
+    Click, drag, or tap the active area.'
+  touch: 'Rivers of India touch controls: Ganga, Narmada, Kaveri, and more. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Rivers of India.
+winCondition: 'Rivers of India from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Sample question: Which
+  river rises from the Gangotri glacier? Answer: Ganga. The Bhagirathi, a source
+  stream of the Ganga, rises at Gangotri.'
+failConditions:
+  - Rivers of India ends when its lives run out or its timer reaches zero.
+  - 'Rivers of India: Ganga, Narmada, Kaveri, and more; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Rivers of India (rivers) in under two seconds.
+scoring: Rivers of India points grow with each good move or correct answer. A
+  quiz on the rivers of India. Six questions on sources, states, and traditional
+  names. The local best for Rivers of India is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Rivers of India · rivers · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Rivers of India · rivers · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Rivers of India · rivers · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Rivers of India · rivers · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Rivers of India · rivers · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Rivers of India · rivers · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Rivers of India · rivers · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Rivers of India · rivers · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Rivers of India · rivers · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Rivers of India · rivers · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Rivers of India opens with “Ganga, Narmada, Kaveri, and more”.
+  Tap the right answer. You have three lives and a short timer. A short fact
+  appears after each answer. Sample question: Which river rises from the
+  Gangotri glacier? Answer: Ganga. The Bhagirathi, a source stream of the Ganga,
+  rises at Gangotri.'
+uniqueMechanic: 'Rivers of India is a India quiz game in India using rivers
+  rules (Default rules and controls.). Sample question: Which river rises from
+  the Gangotri glacier? Answer: Ganga. The Bhagirathi, a source stream of the
+  Ganga, rises at Gangotri.'
+theme: 'Rivers of India: India; quiz motif; Ganga, Narmada, Kaveri, and more;
+  puzzle; tags indian, quiz, memory, short-session, single-player, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Rivers of India uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Rivers of India uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Rivers of India has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Rivers
+    of India.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Rivers of India.
+originalAssets:
+  - All code, text, and vector art for Rivers of India are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

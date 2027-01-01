@@ -1,0 +1,108 @@
+title: Snakes and Ladders
+gameId: snakes-and-ladders
+pitch: 'Snakes and Ladders (India) — The Indian classic, straight from the
+  source. The familiar game with Indian roots. Roll the die, ride the ladders,
+  dodge the snakes, and beat the computer to the final square. Rules: size=8 in
+  India.'
+playerVerb: 'Snakes and Ladders: The Indian classic, straight from the source.
+  Players the indian classic, straight from the source in a ladder-and-snake
+  board game built for phones and computers.'
+coreLoop: 'The familiar game with Indian roots. Roll the die, ride the ladders,
+  dodge the snakes, and beat the computer to the final square. How Snakes and
+  Ladders plays: Press Roll or Space to roll the die. Ladders lift your token
+  and snakes drop it. The first token to reach the final square wins. Rules:
+  size=8 in India.'
+controls:
+  keyboard: 'Snakes and Ladders keyboard controls: Press Roll or Space to roll the
+    die. Ladders lift your token and snakes drop it. The first token to reach
+    the final square wins.'
+  pointer: 'Snakes and Ladders pointer controls: The Indian classic, straight from
+    the source. Click, drag, or tap the active area.'
+  touch: 'Snakes and Ladders touch controls: The Indian classic, straight from the
+    source. Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Snakes and Ladders.
+winCondition: 'Snakes and Ladders from India: reach the final square before the
+  computer token. Rules: size=8 in India.'
+failConditions:
+  - Snakes and Ladders ends when its lives run out or its timer reaches zero.
+  - 'Snakes and Ladders: The Indian classic, straight from the source; a wrong
+    move costs a life or a turn where the rules allow.'
+  - Restart resets Snakes and Ladders (eight-by-eight) in under two seconds.
+scoring: Snakes and Ladders points grow with each good move or correct answer.
+  The familiar game with Indian roots. Roll the die, ride the ladders, dodge the
+  snakes, and beat the computer to the final square. The local best for Snakes
+  and Ladders is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 30
+    change: 'Snakes and Ladders · eight-by-eight · step 1: The opening gives a clear
+      first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 60
+    change: 'Snakes and Ladders · eight-by-eight · step 2: A second choice appears
+      and the player starts to plan one step ahead.'
+  - level: 3
+    second: 90
+    change: 'Snakes and Ladders · eight-by-eight · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 120
+    change: 'Snakes and Ladders · eight-by-eight · step 4: The board or the field
+      becomes busier, so the best move is less obvious.'
+  - level: 5
+    second: 150
+    change: 'Snakes and Ladders · eight-by-eight · step 5: The player must balance
+      speed with accuracy to keep the score moving.'
+  - level: 6
+    second: 180
+    change: 'Snakes and Ladders · eight-by-eight · step 6: The middle stage asks for
+      a clean run and punishes rushed inputs.'
+  - level: 7
+    second: 210
+    change: 'Snakes and Ladders · eight-by-eight · step 7: The pressure grows and
+      the game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 240
+    change: 'Snakes and Ladders · eight-by-eight · step 8: Only a careful plan keeps
+      the score climbing at this stage.'
+  - level: 9
+    second: 270
+    change: 'Snakes and Ladders · eight-by-eight · step 9: One mistake can end a
+      good run, so focus matters more than speed.'
+  - level: 10
+    second: 300
+    change: 'Snakes and Ladders · eight-by-eight · step 10: The final stage closes
+      the session and compares the score with the local best.'
+sessionLengthSeconds: 300
+firstMinuteHook: 'Snakes and Ladders opens with “The Indian classic, straight
+  from the source”. Press Roll or Space to roll the die. Ladders lift your token
+  and snakes drop it. The first token to reach the final square wins. Rules:
+  size=8 in India.'
+uniqueMechanic: 'Snakes and Ladders is a ladder-and-snake board game in India
+  using eight-by-eight rules (size=8). Rules: size=8 in India.'
+theme: 'Snakes and Ladders: India; snakes motif; The Indian classic, straight
+  from the source; casual; tags indian, traditional, board, relaxing,
+  short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Snakes and Ladders uses HTML5 Canvas 2D and DOM controls, so it opens
+    fast without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Snakes and Ladders uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Snakes and Ladders has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Snakes
+    and Ladders.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Snakes and Ladders.
+originalAssets:
+  - All code, text, and vector art for Snakes and Ladders are original and live
+    in this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

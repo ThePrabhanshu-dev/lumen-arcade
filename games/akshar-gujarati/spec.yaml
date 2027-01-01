@@ -1,0 +1,110 @@
+title: Akshar Gujarati
+gameId: akshar-gujarati
+pitch: Akshar Gujarati (Gujarat) — Gujarati letters and first words. A Gujarati
+  letter game. Pick the word that starts with the letter shown. Gujarati words
+  include અનાનસ (ananas, pineapple), આંબો (aambo, mango tree), ઇમળી (imali,
+  tamarind), એલચી (elchi, cardamom), કમળ (kamal, lotus).
+playerVerb: 'Akshar Gujarati: Gujarati letters and first words. Players gujarati
+  letters and first words in a word and letter game built for phones and
+  computers.'
+coreLoop: 'A Gujarati letter game. Pick the word that starts with the letter
+  shown. How Akshar Gujarati plays: Look at the big letter. Tap the word that
+  begins with that letter. Three lives and a short timer. Gujarati words include
+  અનાનસ (ananas, pineapple), આંબો (aambo, mango tree), ઇમળી (imali, tamarind),
+  એલચી (elchi, cardamom), કમળ (kamal, lotus).'
+controls:
+  keyboard: 'Akshar Gujarati keyboard controls: Look at the big letter. Tap the
+    word that begins with that letter. Three lives and a short timer.'
+  pointer: 'Akshar Gujarati pointer controls: Gujarati letters and first words.
+    Click, drag, or tap the active area.'
+  touch: 'Akshar Gujarati touch controls: Gujarati letters and first words. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Akshar Gujarati.
+winCondition: 'Akshar Gujarati from Gujarat: answer as many questions as
+  possible before the timer ends, without losing three lives. Gujarati words
+  include અનાનસ (ananas, pineapple), આંબો (aambo, mango tree), ઇમળી (imali,
+  tamarind), એલચી (elchi, cardamom), કમળ (kamal, lotus).'
+failConditions:
+  - Akshar Gujarati ends when its lives run out or its timer reaches zero.
+  - 'Akshar Gujarati: Gujarati letters and first words; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Akshar Gujarati (language) in under two seconds.
+scoring: Akshar Gujarati points grow with each good move or correct answer. A
+  Gujarati letter game. Pick the word that starts with the letter shown. The
+  local best for Akshar Gujarati is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Akshar Gujarati · language · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Akshar Gujarati · language · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Akshar Gujarati · language · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Akshar Gujarati · language · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Akshar Gujarati · language · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Akshar Gujarati · language · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Akshar Gujarati · language · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Akshar Gujarati · language · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Akshar Gujarati · language · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Akshar Gujarati · language · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Akshar Gujarati opens with “Gujarati letters and first words”.
+  Look at the big letter. Tap the word that begins with that letter. Three lives
+  and a short timer. Gujarati words include અનાનસ (ananas, pineapple), આંબો
+  (aambo, mango tree), ઇમળી (imali, tamarind), એલચી (elchi, cardamom), કમળ
+  (kamal, lotus).
+uniqueMechanic: Akshar Gujarati is a word and letter game in Gujarat using
+  language rules (lang=gu). Gujarati words include અનાનસ (ananas, pineapple),
+  આંબો (aambo, mango tree), ઇમળી (imali, tamarind), એલચી (elchi, cardamom), કમળ
+  (kamal, lotus).
+theme: 'Akshar Gujarati: Gujarat; word motif; Gujarati letters and first words;
+  word; tags indian, traditional, word, memory, short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Akshar Gujarati uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Akshar Gujarati uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Akshar Gujarati has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Akshar
+    Gujarati.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Akshar Gujarati.
+originalAssets:
+  - All code, text, and vector art for Akshar Gujarati are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1DWYRYVQNXQDCHS7A8N3G48PAD",
+  "slug": "memory-languages",
+  "title": "Language Pairs",
+  "subtitle": "Match the letters of Indian languages",
+  "summary": "A memory-pairs game with letters from six Indian languages: Hindi, Tamil, Telugu, Kannada, Malayalam, and Bengali.",
+  "category": "puzzle",
+  "tags": ["indian", "word", "memory", "pattern", "relaxing", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "languages"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-languages.avif",
+    "webp": "/thumbs/memory-languages.webp",
+    "jpeg": "/thumbs/memory-languages.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Language Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "5239abd89a801afd86e4791955c898ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "7e1a6b826add"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "4J1X1ZYSC51VWH12A57CZHP8KK",
+  "slug": "quiz-national-symbols",
+  "title": "National Symbols",
+  "subtitle": "Peacock, lotus, tiger, and more",
+  "summary": "A quiz on India’s national symbols. Six questions on the bird, animal, flower, fruit, tree, and aquatic animal.",
+  "category": "puzzle",
+  "tags": ["indian", "quiz", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["quiz", "national-symbols"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the right answer. You have three lives and a short timer. A short fact appears after each answer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/quiz-national-symbols.avif",
+    "webp": "/thumbs/quiz-national-symbols.webp",
+    "jpeg": "/thumbs/quiz-national-symbols.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "National Symbols game card with quiz artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T14:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "72112b8a90e43cc72ef1cc0b8441e4c4",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "b3b379005089"
+  }
+}

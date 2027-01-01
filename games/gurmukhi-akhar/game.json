@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0R7943Q2F85PEYBKPTNY6TFNPM",
+  "slug": "gurmukhi-akhar",
+  "title": "Gurmukhi Akhar",
+  "subtitle": "Punjabi letters in Gurmukhi",
+  "summary": "A Punjabi letter game in Gurmukhi script. Match the letter to the right word.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/gurmukhi-akhar.avif",
+    "webp": "/thumbs/gurmukhi-akhar.webp",
+    "jpeg": "/thumbs/gurmukhi-akhar.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Gurmukhi Akhar game card with word artwork, Punjab colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76718a5ab1c008dfd2f3cc1d7460d4bc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "afe8a16d5007"
+  }
+}

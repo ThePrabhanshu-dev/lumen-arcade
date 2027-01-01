@@ -1,0 +1,108 @@
+title: Aksharam Malayalam
+gameId: aksharam-malayalam
+pitch: Aksharam Malayalam (Kerala) — Malayalam letters and words. A Malayalam
+  letter game from Kerala. Pick the word that begins with the letter shown.
+  Malayalam words include അമ്മ (amma, mother), ആന (aana, elephant), ഇല (ila,
+  leaf), ഈച്ച (eechcha, housefly), ഉപ്പ് (uppu, salt).
+playerVerb: 'Aksharam Malayalam: Malayalam letters and words. Players malayalam
+  letters and words in a word and letter game built for phones and computers.'
+coreLoop: 'A Malayalam letter game from Kerala. Pick the word that begins with
+  the letter shown. How Aksharam Malayalam plays: Look at the big letter. Tap
+  the word that begins with that letter. Three lives and a short timer.
+  Malayalam words include അമ്മ (amma, mother), ആന (aana, elephant), ഇല (ila,
+  leaf), ഈച്ച (eechcha, housefly), ഉപ്പ് (uppu, salt).'
+controls:
+  keyboard: 'Aksharam Malayalam keyboard controls: Look at the big letter. Tap the
+    word that begins with that letter. Three lives and a short timer.'
+  pointer: 'Aksharam Malayalam pointer controls: Malayalam letters and words.
+    Click, drag, or tap the active area.'
+  touch: 'Aksharam Malayalam touch controls: Malayalam letters and words. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Aksharam Malayalam.
+winCondition: 'Aksharam Malayalam from Kerala: answer as many questions as
+  possible before the timer ends, without losing three lives. Malayalam words
+  include അമ്മ (amma, mother), ആന (aana, elephant), ഇല (ila, leaf), ഈച്ച
+  (eechcha, housefly), ഉപ്പ് (uppu, salt).'
+failConditions:
+  - Aksharam Malayalam ends when its lives run out or its timer reaches zero.
+  - 'Aksharam Malayalam: Malayalam letters and words; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Aksharam Malayalam (language) in under two seconds.
+scoring: Aksharam Malayalam points grow with each good move or correct answer. A
+  Malayalam letter game from Kerala. Pick the word that begins with the letter
+  shown. The local best for Aksharam Malayalam is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Aksharam Malayalam · language · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Aksharam Malayalam · language · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Aksharam Malayalam · language · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Aksharam Malayalam · language · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Aksharam Malayalam · language · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Aksharam Malayalam · language · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Aksharam Malayalam · language · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Aksharam Malayalam · language · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Aksharam Malayalam · language · step 9: One mistake can end a good run,
+      so focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Aksharam Malayalam · language · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Aksharam Malayalam opens with “Malayalam letters and words”.
+  Look at the big letter. Tap the word that begins with that letter. Three lives
+  and a short timer. Malayalam words include അമ്മ (amma, mother), ആന (aana,
+  elephant), ഇല (ila, leaf), ഈച്ച (eechcha, housefly), ഉപ്പ് (uppu, salt).
+uniqueMechanic: Aksharam Malayalam is a word and letter game in Kerala using
+  language rules (lang=ml). Malayalam words include അമ്മ (amma, mother), ആന
+  (aana, elephant), ഇല (ila, leaf), ഈച്ച (eechcha, housefly), ഉപ്പ് (uppu,
+  salt).
+theme: 'Aksharam Malayalam: Kerala; word motif; Malayalam letters and words;
+  word; tags indian, traditional, word, memory, short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Aksharam Malayalam uses HTML5 Canvas 2D and DOM controls, so it opens
+    fast without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Aksharam Malayalam uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Aksharam Malayalam has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Aksharam
+    Malayalam.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Aksharam Malayalam.
+originalAssets:
+  - All code, text, and vector art for Aksharam Malayalam are original and live
+    in this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

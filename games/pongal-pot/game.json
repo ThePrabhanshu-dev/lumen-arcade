@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "3JJ19PXD5QCJ5S8GTV1VZXGVWQ",
+  "slug": "pongal-pot",
+  "title": "Pongal Pot",
+  "subtitle": "Hit the sweet spot and let the pot boil over",
+  "summary": "A Pongal timing game. Stop the moving needle in the gold zone to bring the pot to a perfect boil.",
+  "category": "casual",
+  "tags": ["indian", "festival", "timing", "reflex", "short-session", "one-button"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "pot"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Stop when the moving needle is in the gold zone. Hit the sweet spot for bonus points. Five rounds."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/pongal-pot.avif",
+    "webp": "/thumbs/pongal-pot.webp",
+    "jpeg": "/thumbs/pongal-pot.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Pongal Pot game card with pot artwork, Tamil Nadu colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:24:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "7e790cd89380397746f3d9194444d4ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "82018d68c20a"
+  }
+}

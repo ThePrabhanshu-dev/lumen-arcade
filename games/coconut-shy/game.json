@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "3X9PYGEYKXPCF4SBQHQ5A8PZG0",
+  "slug": "coconut-shy",
+  "title": "Coconut Shy",
+  "subtitle": "Knock down the fairground stack",
+  "summary": "A church-fair and village-mela favourite. Throw the ball at the stacked coconuts and topple as many as you can.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "festival", "physics", "pointer", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["flick", "aim"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Drag from the launch point toward a target and release to throw. Hit or land on a target to score. You have a limited number of throws."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/coconut-shy.avif",
+    "webp": "/thumbs/coconut-shy.webp",
+    "jpeg": "/thumbs/coconut-shy.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Coconut Shy game card with coconut artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "267523d892809f47a6e1c4190460c4ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "0470941529c7"
+  }
+}

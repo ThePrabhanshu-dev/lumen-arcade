@@ -4,7 +4,28 @@ import { CATEGORIES, type Category } from '@lumen/catalog';
 
 import { GameCard } from '../components/GameCard';
 import { Thumbnail } from '../components/Thumbnail';
-import { formatDate, getPublishedGames, isMobilePlayable, rendererLabel } from '../lib/games';
+import {
+  formatDate,
+  getPublishedGames,
+  isBharatGame,
+  isMobilePlayable,
+  rendererLabel,
+} from '../lib/games';
+
+const SHOWCASE_INDIAN_SLUGS = [
+  'aadu-puli-attam',
+  'pallanguzhi',
+  'moksha-patam',
+  'pachisi',
+  'carrom',
+  'kancha',
+  'kabaddi-raid',
+  'gilli-danda',
+  'antakshari',
+  'quiz-monuments',
+  'pookalam-onam',
+  'memory-festivals',
+];
 
 export const dynamic = 'force-static';
 
@@ -13,6 +34,10 @@ export default async function HomePage() {
   const featured = games.find((game) => game.featured) ?? games[0];
   const latest = games.slice(0, 3);
   const mobileGames = games.filter(isMobilePlayable);
+  const bharatGames = games.filter(isBharatGame);
+  const showcaseIndian = SHOWCASE_INDIAN_SLUGS.map((slug) =>
+    bharatGames.find((game) => game.slug === slug),
+  ).filter((game): game is NonNullable<typeof game> => Boolean(game));
   const counts = new Map<Category, number>();
   for (const game of games) counts.set(game.category, (counts.get(game.category) ?? 0) + 1);
   const activeCategories = CATEGORIES.filter((category) => counts.has(category));
@@ -22,7 +47,7 @@ export default async function HomePage() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="shell hero__grid">
           <div className="hero__copy">
-            <p className="eyebrow">Original browser games · WebGL2 and three.js</p>
+            <p className="eyebrow">Original browser games · WebGL2, three.js and HTML5 Canvas</p>
             <h1 id="hero-title">
               Play something <em>bright.</em>
             </h1>
@@ -113,10 +138,41 @@ export default async function HomePage() {
             </p>
           </div>
           <div className="game-grid">
-            {mobileGames.map((game) => (
+            {mobileGames.slice(0, 12).map((game) => (
               <GameCard key={game.id} game={game} />
             ))}
           </div>
+          <p className="mt-8 text-right">
+            <Link href="/games/" className="text-link">
+              See all {mobileGames.length} mobile-ready games →
+            </Link>
+          </p>
+        </section>
+      ) : null}
+
+      {showcaseIndian.length > 0 ? (
+        <section id="indian-games" className="shell section" aria-labelledby="indian-title">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">Bharat Games · {bharatGames.length} titles</p>
+              <h2 id="indian-title">Games from every corner of India.</h2>
+            </div>
+            <p>
+              Traditional board games, street games, word games, quizzes, festival arcade games and
+              memory games. Each one is a compact digital adaptation with original art, made for a
+              phone or a computer.
+            </p>
+          </div>
+          <div className="game-grid">
+            {showcaseIndian.map((game) => (
+              <GameCard key={game.id} game={game} />
+            ))}
+          </div>
+          <p className="mt-8 text-right">
+            <Link href="/games/" className="text-link">
+              See all {bharatGames.length} Indian games →
+            </Link>
+          </p>
         </section>
       ) : null}
 
@@ -162,8 +218,8 @@ export default async function HomePage() {
             <span className="principle__number">02</span>
             <h3>Made for the open web</h3>
             <p>
-              Every game is an original WebGL2 or three.js build. No ports of commercial titles, no
-              copied characters, no store install.
+              Every game is an original WebGL2, three.js, or HTML5 Canvas build. No ports of
+              commercial titles, no copied characters, no store install.
             </p>
           </article>
           <article className="principle">

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5450DA1061DFGZTFGVN558Z4V9",
+  "slug": "memory-flowers",
+  "title": "Flower Pairs",
+  "subtitle": "Match the flowers of India",
+  "summary": "A memory game with six flowers: lotus, marigold, jasmine, hibiscus, orchid, and sunflower.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "flowers"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-flowers.avif",
+    "webp": "/thumbs/memory-flowers.webp",
+    "jpeg": "/thumbs/memory-flowers.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Flower Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "32292b8a9b56467507d1ef1d4464cd6c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a99047519581"
+  }
+}

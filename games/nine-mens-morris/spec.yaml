@@ -1,0 +1,118 @@
+title: Nine Men’s Morris
+gameId: nine-mens-morris
+pitch: 'Nine Men’s Morris (India & the world) — The world-famous mill game. The
+  international name for the mill game played in India as Navakankari. Place,
+  move, form mills, and trap the computer. The international nine-piece mill
+  classic, played against a simple computer rival. Rules: pieces=9 in India &
+  the world.'
+playerVerb: 'Nine Men’s Morris: The world-famous mill game. Players the
+  world-famous mill game in a mill-and-piece board game built for phones and
+  computers.'
+coreLoop: 'The international name for the mill game played in India as
+  Navakankari. Place, move, form mills, and trap the computer. How Nine Men’s
+  Morris plays: Place your pieces, then move them along a line to a neighbouring
+  empty point. Three of your pieces in a line form a mill: remove one enemy
+  piece. Leave your opponent with fewer than three pieces or no legal move to
+  win. The international nine-piece mill classic, played against a simple
+  computer rival. Rules: pieces=9 in India & the world.'
+controls:
+  keyboard: 'Nine Men’s Morris keyboard controls: Place your pieces, then move
+    them along a line to a neighbouring empty point. Three of your pieces in a
+    line form a mill: remove one enemy piece. Leave your opponent with fewer
+    than three pieces or no legal move to win.'
+  pointer: 'Nine Men’s Morris pointer controls: The world-famous mill game. Click,
+    drag, or tap the active area.'
+  touch: 'Nine Men’s Morris touch controls: The world-famous mill game. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Nine Men’s Morris.
+winCondition: 'Nine Men’s Morris from India & the world: take the computer down
+  to two pieces or leave it with no legal move. The international nine-piece
+  mill classic, played against a simple computer rival. Rules: pieces=9 in India
+  & the world.'
+failConditions:
+  - Nine Men’s Morris ends when its lives run out or its timer reaches zero.
+  - 'Nine Men’s Morris: The world-famous mill game; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Nine Men’s Morris (nine-pieces) in under two seconds.
+scoring: Nine Men’s Morris points grow with each good move or correct answer.
+  The international name for the mill game played in India as Navakankari.
+  Place, move, form mills, and trap the computer. The local best for Nine Men’s
+  Morris is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 24
+    change: 'Nine Men’s Morris · nine-pieces · step 1: The opening gives a clear
+      first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 48
+    change: 'Nine Men’s Morris · nine-pieces · step 2: A second choice appears and
+      the player starts to plan one step ahead.'
+  - level: 3
+    second: 72
+    change: 'Nine Men’s Morris · nine-pieces · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 96
+    change: 'Nine Men’s Morris · nine-pieces · step 4: The board or the field
+      becomes busier, so the best move is less obvious.'
+  - level: 5
+    second: 120
+    change: 'Nine Men’s Morris · nine-pieces · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 144
+    change: 'Nine Men’s Morris · nine-pieces · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 168
+    change: 'Nine Men’s Morris · nine-pieces · step 7: The pressure grows and the
+      game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 192
+    change: 'Nine Men’s Morris · nine-pieces · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 216
+    change: 'Nine Men’s Morris · nine-pieces · step 9: One mistake can end a good
+      run, so focus matters more than speed.'
+  - level: 10
+    second: 240
+    change: 'Nine Men’s Morris · nine-pieces · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 240
+firstMinuteHook: 'Nine Men’s Morris opens with “The world-famous mill game”.
+  Place your pieces, then move them along a line to a neighbouring empty point.
+  Three of your pieces in a line form a mill: remove one enemy piece. Leave your
+  opponent with fewer than three pieces or no legal move to win. The
+  international nine-piece mill classic, played against a simple computer rival.
+  Rules: pieces=9 in India & the world.'
+uniqueMechanic: 'Nine Men’s Morris is a mill-and-piece board game in India & the
+  world using nine-pieces rules (pieces=9). The international nine-piece mill
+  classic, played against a simple computer rival. Rules: pieces=9 in India &
+  the world.'
+theme: 'Nine Men’s Morris: India & the world; morris motif; The world-famous
+  mill game; strategy; tags indian, traditional, board, strategy, challenging,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Nine Men’s Morris uses HTML5 Canvas 2D and DOM controls, so it opens
+    fast without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Nine Men’s Morris uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Nine Men’s Morris has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Nine
+    Men’s Morris.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Nine Men’s Morris.
+originalAssets:
+  - All code, text, and vector art for Nine Men’s Morris are original and live
+    in this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

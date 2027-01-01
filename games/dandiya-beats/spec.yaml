@@ -1,0 +1,107 @@
+title: Dandiya Beats
+gameId: dandiya-beats
+pitch: 'Dandiya Beats (Gujarat) — Tap the dandiya sticks on the beat. A Dandiya
+  rhythm game. Tap when the moving beat marker reaches the gold line and build a
+  combo. Theme items: flowers against wind. Register: rhythm.'
+playerVerb: 'Dandiya Beats: Tap the dandiya sticks on the beat. Players tap the
+  dandiya sticks on the beat in a festival arcade game built for phones and
+  computers.'
+coreLoop: 'A Dandiya rhythm game. Tap when the moving beat marker reaches the
+  gold line and build a combo. How Dandiya Beats plays: Press Space or tap Hit
+  when a beat marker reaches the gold line. Perfect hits build a combo. Three
+  misses end the run. Theme items: flowers against wind. Register: rhythm.'
+controls:
+  keyboard: 'Dandiya Beats keyboard controls: Press Space or tap Hit when a beat
+    marker reaches the gold line. Perfect hits build a combo. Three misses end
+    the run.'
+  pointer: 'Dandiya Beats pointer controls: Tap the dandiya sticks on the beat.
+    Click, drag, or tap the active area.'
+  touch: 'Dandiya Beats touch controls: Tap the dandiya sticks on the beat. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Dandiya Beats.
+winCondition: 'Dandiya Beats from Gujarat: score as many points as possible
+  before the timer ends, without losing all lives. Theme items: flowers against
+  wind. Register: rhythm.'
+failConditions:
+  - Dandiya Beats ends when its lives run out or its timer reaches zero.
+  - 'Dandiya Beats: Tap the dandiya sticks on the beat; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Dandiya Beats (rhythm) in under two seconds.
+scoring: Dandiya Beats points grow with each good move or correct answer. A
+  Dandiya rhythm game. Tap when the moving beat marker reaches the gold line and
+  build a combo. The local best for Dandiya Beats is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 5
+    change: 'Dandiya Beats · rhythm · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 9
+    change: 'Dandiya Beats · rhythm · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 14
+    change: 'Dandiya Beats · rhythm · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 18
+    change: 'Dandiya Beats · rhythm · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 23
+    change: 'Dandiya Beats · rhythm · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 27
+    change: 'Dandiya Beats · rhythm · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 32
+    change: 'Dandiya Beats · rhythm · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 36
+    change: 'Dandiya Beats · rhythm · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 41
+    change: 'Dandiya Beats · rhythm · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 45
+    change: 'Dandiya Beats · rhythm · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 45
+firstMinuteHook: 'Dandiya Beats opens with “Tap the dandiya sticks on the beat”.
+  Press Space or tap Hit when a beat marker reaches the gold line. Perfect hits
+  build a combo. Three misses end the run. Theme items: flowers against wind.
+  Register: rhythm.'
+uniqueMechanic: 'Dandiya Beats is a festival arcade game in Gujarat using rhythm
+  rules (Default rules and controls.). Theme items: flowers against wind.
+  Register: rhythm.'
+theme: 'Dandiya Beats: Gujarat; rhythm motif; Tap the dandiya sticks on the
+  beat; arcade; tags indian, festival, timing, reflex, score-chase,
+  short-session.'
+renderer:
+  primary: canvas2d
+  reason: Dandiya Beats uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Dandiya Beats uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Dandiya Beats has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Dandiya
+    Beats.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Dandiya Beats.
+originalAssets:
+  - All code, text, and vector art for Dandiya Beats are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

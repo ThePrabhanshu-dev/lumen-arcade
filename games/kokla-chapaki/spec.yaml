@@ -1,0 +1,106 @@
+title: Kokla Chapaki
+gameId: kokla-chapaki
+pitch: 'Kokla Chapaki (Punjab) — The Punjabi chain-tag game. A Punjabi
+  playground chain-tag game. Dodge the chaser, switch lanes, and keep the chain
+  from catching you. Rules: chaser=2 in Punjab.'
+playerVerb: 'Kokla Chapaki: The Punjabi chain-tag game. Players the punjabi
+  chain-tag game in a street and playground game built for phones and
+  computers.'
+coreLoop: 'A Punjabi playground chain-tag game. Dodge the chaser, switch lanes,
+  and keep the chain from catching you. How Kokla Chapaki plays: Use the left
+  and right arrow keys, or tap the left and right sides of the field, to switch
+  lanes. Avoid the chaser and stay on the field. You have three lives. Rules:
+  chaser=2 in Punjab.'
+controls:
+  keyboard: 'Kokla Chapaki keyboard controls: Use the left and right arrow keys,
+    or tap the left and right sides of the field, to switch lanes. Avoid the
+    chaser and stay on the field. You have three lives.'
+  pointer: 'Kokla Chapaki pointer controls: The Punjabi chain-tag game. Click,
+    drag, or tap the active area.'
+  touch: 'Kokla Chapaki touch controls: The Punjabi chain-tag game. Large targets
+    fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Kokla Chapaki.
+winCondition: 'Kokla Chapaki from Punjab: score as many points as possible
+  before the timer ends, without losing all lives. Rules: chaser=2 in Punjab.'
+failConditions:
+  - Kokla Chapaki ends when its lives run out or its timer reaches zero.
+  - 'Kokla Chapaki: The Punjabi chain-tag game; a wrong move costs a life or a
+    turn where the rules allow.'
+  - Restart resets Kokla Chapaki (chase) in under two seconds.
+scoring: Kokla Chapaki points grow with each good move or correct answer. A
+  Punjabi playground chain-tag game. Dodge the chaser, switch lanes, and keep
+  the chain from catching you. The local best for Kokla Chapaki is kept on this
+  device.
+difficultyCurve:
+  - level: 1
+    second: 4
+    change: 'Kokla Chapaki · chase · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 8
+    change: 'Kokla Chapaki · chase · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 12
+    change: 'Kokla Chapaki · chase · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 16
+    change: 'Kokla Chapaki · chase · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 20
+    change: 'Kokla Chapaki · chase · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 24
+    change: 'Kokla Chapaki · chase · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 28
+    change: 'Kokla Chapaki · chase · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 32
+    change: 'Kokla Chapaki · chase · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 36
+    change: 'Kokla Chapaki · chase · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 40
+    change: 'Kokla Chapaki · chase · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 40
+firstMinuteHook: 'Kokla Chapaki opens with “The Punjabi chain-tag game”. Use the
+  left and right arrow keys, or tap the left and right sides of the field, to
+  switch lanes. Avoid the chaser and stay on the field. You have three lives.
+  Rules: chaser=2 in Punjab.'
+uniqueMechanic: 'Kokla Chapaki is a street and playground game in Punjab using
+  chase rules (chaser=2). Rules: chaser=2 in Punjab.'
+theme: 'Kokla Chapaki: Punjab; chase motif; The Punjabi chain-tag game; action;
+  tags indian, traditional, street, action, reflex, score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Kokla Chapaki uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Kokla Chapaki uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Kokla Chapaki has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Kokla
+    Chapaki.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Kokla Chapaki.
+originalAssets:
+  - All code, text, and vector art for Kokla Chapaki are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

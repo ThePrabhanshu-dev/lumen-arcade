@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "62YCE6MB6HC0Z2C92J8ETQ095T",
+  "slug": "vaikuntapali",
+  "title": "Vaikuntapali",
+  "subtitle": "A Telugu board of ladders and snakes",
+  "summary": "A digital Vaikuntapali board from the Telugu tradition. Every roll can lift you up a ladder or drop you down a snake.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "board", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["snakes", "eight-by-eight"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Roll or Space to roll the die. Ladders lift your token and snakes drop it. The first token to reach the final square wins."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/vaikuntapali.avif",
+    "webp": "/thumbs/vaikuntapali.webp",
+    "jpeg": "/thumbs/vaikuntapali.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Vaikuntapali game card with snakes artwork, Andhra Pradesh & Telangana colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "7635070a920289ed46f17d014410d5ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49847, "totalGzipBytes": 49847 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "5f723e7a0745"
+  }
+}

@@ -1,0 +1,7 @@
+All code, copy, and vector artwork for Lagori are original to Lumen Arcade and generated from source in this repository.
+
+Thumbnail: original SVG composition rendered to AVIF, WebP, and JPEG.
+Game art: procedural HTML5 Canvas 2D and CSS shapes.
+Text: original descriptions and questions. Short factual quiz notes are written for this project.
+No third-party images, fonts, audio recordings, or trademarks are used.
+Licence: MIT.

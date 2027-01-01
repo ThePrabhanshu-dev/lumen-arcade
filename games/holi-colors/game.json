@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "26N2HEQ0E5SKMTY7HTGYMQT0WG",
+  "slug": "holi-colors",
+  "title": "Holi Colors",
+  "subtitle": "Catch the right colours of Holi",
+  "summary": "A Holi arcade game. Catch bright gulal and water balloons while avoiding the dark mud splashes.",
+  "category": "arcade",
+  "tags": ["indian", "festival", "color", "reflex", "pointer", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "catch"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Move the tray with your finger, mouse, or arrow keys. Catch bright colours and avoid dark splashes. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/holi-colors.avif",
+    "webp": "/thumbs/holi-colors.webp",
+    "jpeg": "/thumbs/holi-colors.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Holi Colors game card with catch artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "723d20c28a8482ed44b7ef0b572041ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "c367e5f4ad89"
+  }
+}

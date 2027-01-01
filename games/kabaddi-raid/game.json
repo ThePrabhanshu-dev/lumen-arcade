@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "4XDNP6WCF7BF8KFV9H3BSCMJX8",
+  "slug": "kabaddi-raid",
+  "title": "Kabaddi Raid",
+  "subtitle": "Hold your breath, raid, and return",
+  "summary": "A one-player Kabaddi raid. Hold to chant and cross into the rival half, grab glowing raid points, dodge defenders, and return to your line to bank the score.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "action", "timing", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "raid"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Hold anywhere on the field or hold Space to raid forward. Drag or use arrow keys to move sideways. Collect glowing points, dodge defenders, and release to retreat. Return to the bottom line to bank your raid."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 3,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/kabaddi-raid.avif",
+    "webp": "/thumbs/kabaddi-raid.webp",
+    "jpeg": "/thumbs/kabaddi-raid.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Kabaddi Raid game card with kabaddi artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:24:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76351bc8830c886d4db7cd0f1465c1e4",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "ba0be806993b"
+  }
+}

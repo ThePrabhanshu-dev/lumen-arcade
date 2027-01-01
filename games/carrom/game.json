@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "69SJJF51DZG2EY658P7B7H670S",
+  "slug": "carrom",
+  "title": "Carrom",
+  "subtitle": "Flick the striker, pocket the coins",
+  "summary": "The Indian tabletop favourite in a pocket-sized physics game. Aim the striker, break the coin cluster, and pocket as many coins as you can.",
+  "category": "arcade",
+  "tags": ["indian", "traditional", "board", "physics", "pointer", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["flick", "carrom"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Drag from the striker toward your target and release to shoot. Pocket coins and avoid pocketing the striker. You have a fixed number of shots."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 3,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/carrom.avif",
+    "webp": "/thumbs/carrom.webp",
+    "jpeg": "/thumbs/carrom.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Carrom game card with carrom artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T19:00:00+05:30",
+  "status": "published",
+  "featured": true,
+  "originalityHash": "76316fdb8e84ae7756f5d119c421f5ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49842, "totalGzipBytes": 49842 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "cb22c9442e10"
+  }
+}

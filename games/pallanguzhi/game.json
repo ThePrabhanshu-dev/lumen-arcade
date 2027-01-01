@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0C5QQB71BX50NHK9R3VXCSTJ8D",
+  "slug": "pallanguzhi",
+  "title": "Pallanguzhi",
+  "subtitle": "Sow, capture, and fill your row",
+  "summary": "The Tamil Nadu pit-and-seed game. Pick up stones from a pit, sow them one by one, and capture the opposite pit by landing on an empty one.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "pattern", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["mancala", "seven-pits"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a pit in your bottom row to sow its stones around the board. If the last stone lands in one of your empty pits, you capture the stones opposite. Finish with more stones than the computer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 3,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/pallanguzhi.avif",
+    "webp": "/thumbs/pallanguzhi.webp",
+    "jpeg": "/thumbs/pallanguzhi.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Pallanguzhi game card with mancala artwork, Tamil Nadu colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T21:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "36313a5a9a44206d06f3eb190440d0ae",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49844, "totalGzipBytes": 49844 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "087b4670364c"
+  }
+}

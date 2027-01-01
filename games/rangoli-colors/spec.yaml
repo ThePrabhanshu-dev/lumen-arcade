@@ -1,0 +1,107 @@
+title: Rangoli Colors
+gameId: rangoli-colors
+pitch: 'Rangoli Colors (India) — Complete the rangoli pattern. A colour-matching
+  rangoli game. Tap the dots to change their colours and copy the pattern shown
+  above. Three patterns, one timer. Theme items: flowers against wind. Register:
+  pattern.'
+playerVerb: 'Rangoli Colors: Complete the rangoli pattern. Players complete the
+  rangoli pattern in a festival arcade game built for phones and computers.'
+coreLoop: 'A colour-matching rangoli game. Tap the dots to change their colours
+  and copy the pattern shown above. Three patterns, one timer. How Rangoli
+  Colors plays: Tap a dot to change its colour. Match the pattern shown in the
+  small preview. Complete three patterns before the timer ends. Theme items:
+  flowers against wind. Register: pattern.'
+controls:
+  keyboard: 'Rangoli Colors keyboard controls: Tap a dot to change its colour.
+    Match the pattern shown in the small preview. Complete three patterns before
+    the timer ends.'
+  pointer: 'Rangoli Colors pointer controls: Complete the rangoli pattern. Click,
+    drag, or tap the active area.'
+  touch: 'Rangoli Colors touch controls: Complete the rangoli pattern. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Rangoli Colors.
+winCondition: 'Rangoli Colors from India: score as many points as possible
+  before the timer ends, without losing all lives. Theme items: flowers against
+  wind. Register: pattern.'
+failConditions:
+  - Rangoli Colors ends when its lives run out or its timer reaches zero.
+  - 'Rangoli Colors: Complete the rangoli pattern; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Rangoli Colors (pattern) in under two seconds.
+scoring: Rangoli Colors points grow with each good move or correct answer. A
+  colour-matching rangoli game. Tap the dots to change their colours and copy
+  the pattern shown above. Three patterns, one timer. The local best for Rangoli
+  Colors is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Rangoli Colors · pattern · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Rangoli Colors · pattern · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Rangoli Colors · pattern · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Rangoli Colors · pattern · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Rangoli Colors · pattern · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Rangoli Colors · pattern · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Rangoli Colors · pattern · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Rangoli Colors · pattern · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Rangoli Colors · pattern · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Rangoli Colors · pattern · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: 'Rangoli Colors opens with “Complete the rangoli pattern”. Tap
+  a dot to change its colour. Match the pattern shown in the small preview.
+  Complete three patterns before the timer ends. Theme items: flowers against
+  wind. Register: pattern.'
+uniqueMechanic: 'Rangoli Colors is a festival arcade game in India using pattern
+  rules (grid=4). Theme items: flowers against wind. Register: pattern.'
+theme: 'Rangoli Colors: India; pattern motif; Complete the rangoli pattern;
+  puzzle; tags indian, festival, pattern, color, relaxing, short-session.'
+renderer:
+  primary: canvas2d
+  reason: Rangoli Colors uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Rangoli Colors uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Rangoli Colors has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Rangoli
+    Colors.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Rangoli Colors.
+originalAssets:
+  - All code, text, and vector art for Rangoli Colors are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

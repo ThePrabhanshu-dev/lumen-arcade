@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "3YYWKKYHTPJ6NCQMP67YP85V3Y",
+  "slug": "memory-dances",
+  "title": "Dance Pairs",
+  "subtitle": "Match the classical dances",
+  "summary": "A memory game with six Indian dances: Bharatanatyam, Kathak, Kathakali, Odissi, Kuchipudi, and Garba.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "dances"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-dances.avif",
+    "webp": "/thumbs/memory-dances.webp",
+    "jpeg": "/thumbs/memory-dances.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Dance Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "1631abda9ed45e7f07e7488905408cec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "d0af72db43a3"
+  }
+}

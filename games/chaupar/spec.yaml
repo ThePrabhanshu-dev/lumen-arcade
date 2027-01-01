@@ -1,0 +1,103 @@
+title: Chaupar
+gameId: chaupar
+pitch: 'Chaupar (Rajasthan) — A royal race on the cross board. The Rajasthani
+  cousin of Pachisi, played on a cross board with cowrie-style moves. Race the
+  computer around the full track. Rules: track=32 in Rajasthan.'
+playerVerb: 'Chaupar: A royal race on the cross board. Players a royal race on
+  the cross board in a cross-track race game built for phones and computers.'
+coreLoop: 'The Rajasthani cousin of Pachisi, played on a cross board with
+  cowrie-style moves. Race the computer around the full track. How Chaupar
+  plays: Press Roll or Space to roll the die. Move around the cross track, send
+  a rival back by landing on it, and reach home first. Rules: track=32 in
+  Rajasthan.'
+controls:
+  keyboard: 'Chaupar keyboard controls: Press Roll or Space to roll the die. Move
+    around the cross track, send a rival back by landing on it, and reach home
+    first.'
+  pointer: 'Chaupar pointer controls: A royal race on the cross board. Click,
+    drag, or tap the active area.'
+  touch: 'Chaupar touch controls: A royal race on the cross board. Large targets
+    fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Chaupar.
+winCondition: 'Chaupar from Rajasthan: reach home before the computer token and
+  send it back by landing on it. Rules: track=32 in Rajasthan.'
+failConditions:
+  - Chaupar ends when its lives run out or its timer reaches zero.
+  - 'Chaupar: A royal race on the cross board; a wrong move costs a life or a
+    turn where the rules allow.'
+  - Restart resets Chaupar (chaupar) in under two seconds.
+scoring: Chaupar points grow with each good move or correct answer. The
+  Rajasthani cousin of Pachisi, played on a cross board with cowrie-style moves.
+  Race the computer around the full track. The local best for Chaupar is kept on
+  this device.
+difficultyCurve:
+  - level: 1
+    second: 18
+    change: 'Chaupar · chaupar · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 36
+    change: 'Chaupar · chaupar · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 54
+    change: 'Chaupar · chaupar · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 72
+    change: 'Chaupar · chaupar · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 90
+    change: 'Chaupar · chaupar · step 5: The player must balance speed with accuracy
+      to keep the score moving.'
+  - level: 6
+    second: 108
+    change: 'Chaupar · chaupar · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 126
+    change: 'Chaupar · chaupar · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 144
+    change: 'Chaupar · chaupar · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 162
+    change: 'Chaupar · chaupar · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 180
+    change: 'Chaupar · chaupar · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 180
+firstMinuteHook: 'Chaupar opens with “A royal race on the cross board”. Press
+  Roll or Space to roll the die. Move around the cross track, send a rival back
+  by landing on it, and reach home first. Rules: track=32 in Rajasthan.'
+uniqueMechanic: 'Chaupar is a cross-track race game in Rajasthan using chaupar
+  rules (track=32). Rules: track=32 in Rajasthan.'
+theme: 'Chaupar: Rajasthan; race motif; A royal race on the cross board;
+  strategy; tags indian, traditional, board, strategy, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Chaupar uses HTML5 Canvas 2D and DOM controls, so it opens fast without
+    a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Chaupar uses native buttons for its main actions and works with a keyboard.
+  - The HUD in Chaupar has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Chaupar.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Chaupar.
+originalAssets:
+  - All code, text, and vector art for Chaupar are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

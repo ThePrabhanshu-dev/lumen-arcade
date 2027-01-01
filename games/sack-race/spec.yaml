@@ -1,0 +1,104 @@
+title: Bori Daud
+gameId: sack-race
+pitch: 'Bori Daud (India) — Hop to the finish in a sack. The school-sports sack
+  race. Alternate left and right taps to hop down the track and beat the rival
+  runner to the line. Rules: rival=0.82 in India.'
+playerVerb: 'Bori Daud: Hop to the finish in a sack. Players hop to the finish
+  in a sack in a street and playground game built for phones and computers.'
+coreLoop: 'The school-sports sack race. Alternate left and right taps to hop
+  down the track and beat the rival runner to the line. How Bori Daud plays: Tap
+  the left and right buttons in turn, or alternate the left and right arrow
+  keys, to hop forward. Reach the finish line before the rival. First to two
+  races wins. Rules: rival=0.82 in India.'
+controls:
+  keyboard: 'Bori Daud keyboard controls: Tap the left and right buttons in turn,
+    or alternate the left and right arrow keys, to hop forward. Reach the finish
+    line before the rival. First to two races wins.'
+  pointer: 'Bori Daud pointer controls: Hop to the finish in a sack. Click, drag,
+    or tap the active area.'
+  touch: 'Bori Daud touch controls: Hop to the finish in a sack. Large targets fit
+    a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Bori Daud.
+winCondition: 'Bori Daud from India: score as many points as possible before the
+  timer ends, without losing all lives. Rules: rival=0.82 in India.'
+failConditions:
+  - Bori Daud ends when its lives run out or its timer reaches zero.
+  - 'Bori Daud: Hop to the finish in a sack; a wrong move costs a life or a turn
+    where the rules allow.'
+  - Restart resets Bori Daud (sprint) in under two seconds.
+scoring: Bori Daud points grow with each good move or correct answer. The
+  school-sports sack race. Alternate left and right taps to hop down the track
+  and beat the rival runner to the line. The local best for Bori Daud is kept on
+  this device.
+difficultyCurve:
+  - level: 1
+    second: 3
+    change: 'Bori Daud · sprint · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 6
+    change: 'Bori Daud · sprint · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 9
+    change: 'Bori Daud · sprint · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 12
+    change: 'Bori Daud · sprint · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 15
+    change: 'Bori Daud · sprint · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 18
+    change: 'Bori Daud · sprint · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 21
+    change: 'Bori Daud · sprint · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 24
+    change: 'Bori Daud · sprint · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 27
+    change: 'Bori Daud · sprint · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 30
+    change: 'Bori Daud · sprint · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 30
+firstMinuteHook: 'Bori Daud opens with “Hop to the finish in a sack”. Tap the
+  left and right buttons in turn, or alternate the left and right arrow keys, to
+  hop forward. Reach the finish line before the rival. First to two races wins.
+  Rules: rival=0.82 in India.'
+uniqueMechanic: 'Bori Daud is a street and playground game in India using sprint
+  rules (rival=0.82). Rules: rival=0.82 in India.'
+theme: 'Bori Daud: India; sack motif; Hop to the finish in a sack; action; tags
+  indian, traditional, street, timing, one-button, short-session.'
+renderer:
+  primary: canvas2d
+  reason: Bori Daud uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Bori Daud uses native buttons for its main actions and works with a keyboard.
+  - The HUD in Bori Daud has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Bori
+    Daud.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Bori Daud.
+originalAssets:
+  - All code, text, and vector art for Bori Daud are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

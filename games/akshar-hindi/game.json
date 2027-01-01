@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "00RQGRTG5T6AXXXSY6CFZJJAW0",
+  "slug": "akshar-hindi",
+  "title": "Akshar Hindi",
+  "subtitle": "Match the letter to the Hindi word",
+  "summary": "A quick Hindi letter game. See the big Devanagari letter, then pick the word that starts with it.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/akshar-hindi.avif",
+    "webp": "/thumbs/akshar-hindi.webp",
+    "jpeg": "/thumbs/akshar-hindi.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Akshar Hindi game card with word artwork, Hindi belt colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "727233dbb2847a6c16f7cd0f1621d5fd",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "65af8550c2a6"
+  }
+}

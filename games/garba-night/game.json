@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2B545RXEWE7YCRGYAEC7XF77AQ",
+  "slug": "garba-night",
+  "title": "Garba Night",
+  "subtitle": "Dance the garba circle on beat",
+  "summary": "A Garba rhythm game. Keep time with the beat markers, build your combo, and keep the circle going.",
+  "category": "arcade",
+  "tags": ["indian", "festival", "timing", "reflex", "score-chase", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "rhythm"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Hit when a beat marker reaches the gold line. Perfect hits build a combo. Three misses end the run."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/garba-night.avif",
+    "webp": "/thumbs/garba-night.webp",
+    "jpeg": "/thumbs/garba-night.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Garba Night game card with rhythm artwork, Gujarat colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "77312b508016822f2ee7c9194400c0c0",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "e2a76d05cdbf"
+  }
+}

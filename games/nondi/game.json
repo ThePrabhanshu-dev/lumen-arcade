@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2248Y8H1BTD5SYYG74RSR4ZANH",
+  "slug": "nondi",
+  "title": "Nondi",
+  "subtitle": "Hop on one leg to the finish",
+  "summary": "A Tamil hopping game played on one leg. Follow the square calls, keep hopping, and do not land on the wrong square.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "street", "memory", "reflex", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "hop"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the numbered squares in the order the marker calls. A wrong square costs a life. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/nondi.avif",
+    "webp": "/thumbs/nondi.webp",
+    "jpeg": "/thumbs/nondi.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Nondi game card with hop artwork, Tamil Nadu colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "67292a8a8a843a7732d5dd198560caac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49840, "totalGzipBytes": 49840 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "675866ff8d31"
+  }
+}

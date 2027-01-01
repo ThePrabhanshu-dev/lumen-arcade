@@ -9,14 +9,15 @@ export function SiteFooter() {
         <div className="site-footer__brand">
           <BrandMark />
           <p>
-            Original browser games, drawn live with WebGL2 and three.js. Free to play, no account
-            needed.
+            Original browser games, drawn live with WebGL2, three.js and HTML5 Canvas. Free to play,
+            no account needed.
           </p>
         </div>
         <nav aria-label="Footer">
           <h2>Explore</h2>
           <Link href="/games/">All games</Link>
           <Link href="/new/">New releases</Link>
+          <Link href="/#indian-games">Indian games</Link>
           <Link href="/#mobile-games">Mobile games</Link>
           <Link href="/search/">Search</Link>
         </nav>

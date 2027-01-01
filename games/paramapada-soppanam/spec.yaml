@@ -1,0 +1,107 @@
+title: Paramapada Soppanam
+gameId: paramapada-soppanam
+pitch: 'Paramapada Soppanam (Tamil Nadu) — The Tamil ladder to the temple. The
+  Tamil name for the old Indian snakes-and-ladders game. Roll, climb, and race
+  the computer to the last square. Rules: size=8 in Tamil Nadu.'
+playerVerb: 'Paramapada Soppanam: The Tamil ladder to the temple. Players the
+  tamil ladder to the temple in a ladder-and-snake board game built for phones
+  and computers.'
+coreLoop: 'The Tamil name for the old Indian snakes-and-ladders game. Roll,
+  climb, and race the computer to the last square. How Paramapada Soppanam
+  plays: Press Roll or Space to roll the die. Ladders lift your token and snakes
+  drop it. The first token to reach the final square wins. Rules: size=8 in
+  Tamil Nadu.'
+controls:
+  keyboard: 'Paramapada Soppanam keyboard controls: Press Roll or Space to roll
+    the die. Ladders lift your token and snakes drop it. The first token to
+    reach the final square wins.'
+  pointer: 'Paramapada Soppanam pointer controls: The Tamil ladder to the temple.
+    Click, drag, or tap the active area.'
+  touch: 'Paramapada Soppanam touch controls: The Tamil ladder to the temple.
+    Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Paramapada Soppanam.
+winCondition: 'Paramapada Soppanam from Tamil Nadu: reach the final square
+  before the computer token. Rules: size=8 in Tamil Nadu.'
+failConditions:
+  - Paramapada Soppanam ends when its lives run out or its timer reaches zero.
+  - 'Paramapada Soppanam: The Tamil ladder to the temple; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Paramapada Soppanam (eight-by-eight) in under two seconds.
+scoring: Paramapada Soppanam points grow with each good move or correct answer.
+  The Tamil name for the old Indian snakes-and-ladders game. Roll, climb, and
+  race the computer to the last square. The local best for Paramapada Soppanam
+  is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 21
+    change: 'Paramapada Soppanam · eight-by-eight · step 1: The opening gives a
+      clear first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 42
+    change: 'Paramapada Soppanam · eight-by-eight · step 2: A second choice appears
+      and the player starts to plan one step ahead.'
+  - level: 3
+    second: 63
+    change: 'Paramapada Soppanam · eight-by-eight · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 84
+    change: 'Paramapada Soppanam · eight-by-eight · step 4: The board or the field
+      becomes busier, so the best move is less obvious.'
+  - level: 5
+    second: 105
+    change: 'Paramapada Soppanam · eight-by-eight · step 5: The player must balance
+      speed with accuracy to keep the score moving.'
+  - level: 6
+    second: 126
+    change: 'Paramapada Soppanam · eight-by-eight · step 6: The middle stage asks
+      for a clean run and punishes rushed inputs.'
+  - level: 7
+    second: 147
+    change: 'Paramapada Soppanam · eight-by-eight · step 7: The pressure grows and
+      the game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 168
+    change: 'Paramapada Soppanam · eight-by-eight · step 8: Only a careful plan
+      keeps the score climbing at this stage.'
+  - level: 9
+    second: 189
+    change: 'Paramapada Soppanam · eight-by-eight · step 9: One mistake can end a
+      good run, so focus matters more than speed.'
+  - level: 10
+    second: 210
+    change: 'Paramapada Soppanam · eight-by-eight · step 10: The final stage closes
+      the session and compares the score with the local best.'
+sessionLengthSeconds: 210
+firstMinuteHook: 'Paramapada Soppanam opens with “The Tamil ladder to the
+  temple”. Press Roll or Space to roll the die. Ladders lift your token and
+  snakes drop it. The first token to reach the final square wins. Rules: size=8
+  in Tamil Nadu.'
+uniqueMechanic: 'Paramapada Soppanam is a ladder-and-snake board game in Tamil
+  Nadu using eight-by-eight rules (size=8). Rules: size=8 in Tamil Nadu.'
+theme: 'Paramapada Soppanam: Tamil Nadu; snakes motif; The Tamil ladder to the
+  temple; casual; tags indian, traditional, board, relaxing, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Paramapada Soppanam uses HTML5 Canvas 2D and DOM controls, so it opens
+    fast without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Paramapada Soppanam uses native buttons for its main actions and works with
+    a keyboard.
+  - The HUD in Paramapada Soppanam has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Paramapada Soppanam.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Paramapada Soppanam.
+originalAssets:
+  - All code, text, and vector art for Paramapada Soppanam are original and live
+    in this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1P0WBJ6Z7PP1HKWMR83N0XJBD8",
+  "slug": "navratri-patterns",
+  "title": "Navratri Patterns",
+  "subtitle": "Nine nights of colour and pattern",
+  "summary": "A Navratri pattern game. Match the colours of the dots to the festive design before the timer ends.",
+  "category": "puzzle",
+  "tags": ["indian", "festival", "pattern", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "pattern"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a dot to change its colour. Match the pattern shown in the small preview. Complete three patterns before the timer ends."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/navratri-patterns.avif",
+    "webp": "/thumbs/navratri-patterns.webp",
+    "jpeg": "/thumbs/navratri-patterns.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Navratri Patterns game card with pattern artwork, Gujarat colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "737d0b1ab2c499678b715c1b5420dc84",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "24ff91bd6d89"
+  }
+}

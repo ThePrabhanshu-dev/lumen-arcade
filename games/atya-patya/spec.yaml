@@ -1,0 +1,108 @@
+title: Atya Patya
+gameId: atya-patya
+pitch: 'Atya Patya (Maharashtra) — A lane-tagging game from Maharashtra. A
+  Maharashtra lane-tagging game. Slip between lanes, keep away from the chaser,
+  and survive for as long as you can. Rules: chaser=1 in Maharashtra.'
+playerVerb: 'Atya Patya: A lane-tagging game from Maharashtra. Players a
+  lane-tagging game from maharashtra in a street and playground game built for
+  phones and computers.'
+coreLoop: 'A Maharashtra lane-tagging game. Slip between lanes, keep away from
+  the chaser, and survive for as long as you can. How Atya Patya plays: Use the
+  left and right arrow keys, or tap the left and right sides of the field, to
+  switch lanes. Avoid the chaser and stay on the field. You have three lives.
+  Rules: chaser=1 in Maharashtra.'
+controls:
+  keyboard: 'Atya Patya keyboard controls: Use the left and right arrow keys, or
+    tap the left and right sides of the field, to switch lanes. Avoid the chaser
+    and stay on the field. You have three lives.'
+  pointer: 'Atya Patya pointer controls: A lane-tagging game from Maharashtra.
+    Click, drag, or tap the active area.'
+  touch: 'Atya Patya touch controls: A lane-tagging game from Maharashtra. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Atya Patya.
+winCondition: 'Atya Patya from Maharashtra: score as many points as possible
+  before the timer ends, without losing all lives. Rules: chaser=1 in
+  Maharashtra.'
+failConditions:
+  - Atya Patya ends when its lives run out or its timer reaches zero.
+  - 'Atya Patya: A lane-tagging game from Maharashtra; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Atya Patya (chase) in under two seconds.
+scoring: Atya Patya points grow with each good move or correct answer. A
+  Maharashtra lane-tagging game. Slip between lanes, keep away from the chaser,
+  and survive for as long as you can. The local best for Atya Patya is kept on
+  this device.
+difficultyCurve:
+  - level: 1
+    second: 4
+    change: 'Atya Patya · chase · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 8
+    change: 'Atya Patya · chase · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 12
+    change: 'Atya Patya · chase · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 16
+    change: 'Atya Patya · chase · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 20
+    change: 'Atya Patya · chase · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 24
+    change: 'Atya Patya · chase · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 28
+    change: 'Atya Patya · chase · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 32
+    change: 'Atya Patya · chase · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 36
+    change: 'Atya Patya · chase · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 40
+    change: 'Atya Patya · chase · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 40
+firstMinuteHook: 'Atya Patya opens with “A lane-tagging game from Maharashtra”.
+  Use the left and right arrow keys, or tap the left and right sides of the
+  field, to switch lanes. Avoid the chaser and stay on the field. You have three
+  lives. Rules: chaser=1 in Maharashtra.'
+uniqueMechanic: 'Atya Patya is a street and playground game in Maharashtra using
+  chase rules (chaser=1). Rules: chaser=1 in Maharashtra.'
+theme: 'Atya Patya: Maharashtra; chase motif; A lane-tagging game from
+  Maharashtra; action; tags indian, traditional, street, action, reflex,
+  score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Atya Patya uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Atya Patya uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Atya Patya has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Atya
+    Patya.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Atya Patya.
+originalAssets:
+  - All code, text, and vector art for Atya Patya are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

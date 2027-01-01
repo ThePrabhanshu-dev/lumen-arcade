@@ -1,0 +1,104 @@
+title: Pachisi Dash
+gameId: pachisi-dash
+pitch: 'Pachisi Dash (India) — A quick 24-step Pachisi sprint. A short Pachisi
+  variant for a coffee break. Twenty-four steps, one rival, and every roll
+  counts. Rules: track=24 in India.'
+playerVerb: 'Pachisi Dash: A quick 24-step Pachisi sprint. Players a quick
+  24-step pachisi sprint in a cross-track race game built for phones and
+  computers.'
+coreLoop: 'A short Pachisi variant for a coffee break. Twenty-four steps, one
+  rival, and every roll counts. How Pachisi Dash plays: Press Roll or Space to
+  roll the die. Move around the cross track, send a rival back by landing on it,
+  and reach home first. Rules: track=24 in India.'
+controls:
+  keyboard: 'Pachisi Dash keyboard controls: Press Roll or Space to roll the die.
+    Move around the cross track, send a rival back by landing on it, and reach
+    home first.'
+  pointer: 'Pachisi Dash pointer controls: A quick 24-step Pachisi sprint. Click,
+    drag, or tap the active area.'
+  touch: 'Pachisi Dash touch controls: A quick 24-step Pachisi sprint. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Pachisi Dash.
+winCondition: 'Pachisi Dash from India: reach home before the computer token and
+  send it back by landing on it. Rules: track=24 in India.'
+failConditions:
+  - Pachisi Dash ends when its lives run out or its timer reaches zero.
+  - 'Pachisi Dash: A quick 24-step Pachisi sprint; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Pachisi Dash (pachisi-dash) in under two seconds.
+scoring: Pachisi Dash points grow with each good move or correct answer. A short
+  Pachisi variant for a coffee break. Twenty-four steps, one rival, and every
+  roll counts. The local best for Pachisi Dash is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 30
+    change: 'Pachisi Dash · pachisi-dash · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 60
+    change: 'Pachisi Dash · pachisi-dash · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 90
+    change: 'Pachisi Dash · pachisi-dash · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 120
+    change: 'Pachisi Dash · pachisi-dash · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 150
+    change: 'Pachisi Dash · pachisi-dash · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 180
+    change: 'Pachisi Dash · pachisi-dash · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 210
+    change: 'Pachisi Dash · pachisi-dash · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 240
+    change: 'Pachisi Dash · pachisi-dash · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 270
+    change: 'Pachisi Dash · pachisi-dash · step 9: One mistake can end a good run,
+      so focus matters more than speed.'
+  - level: 10
+    second: 300
+    change: 'Pachisi Dash · pachisi-dash · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 300
+firstMinuteHook: 'Pachisi Dash opens with “A quick 24-step Pachisi sprint”.
+  Press Roll or Space to roll the die. Move around the cross track, send a rival
+  back by landing on it, and reach home first. Rules: track=24 in India.'
+uniqueMechanic: 'Pachisi Dash is a cross-track race game in India using
+  pachisi-dash rules (track=24). Rules: track=24 in India.'
+theme: 'Pachisi Dash: India; race motif; A quick 24-step Pachisi sprint;
+  strategy; tags indian, traditional, board, strategy, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Pachisi Dash uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Pachisi Dash uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Pachisi Dash has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Pachisi
+    Dash.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Pachisi Dash.
+originalAssets:
+  - All code, text, and vector art for Pachisi Dash are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

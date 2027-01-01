@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5KNBF61EF3DZ39PHE2XY4K6ZNE",
+  "slug": "modak-catch",
+  "title": "Modak Catch",
+  "subtitle": "Catch the modaks for Ganesh Chaturthi",
+  "summary": "A Ganesh Chaturthi arcade game. Catch sweet modaks in your plate and let the chillies fall past.",
+  "category": "arcade",
+  "tags": ["indian", "festival", "reflex", "pointer", "score-chase", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "catch"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Move the tray with your finger, mouse, or arrow keys. Catch modaks and avoid chillies. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/modak-catch.avif",
+    "webp": "/thumbs/modak-catch.webp",
+    "jpeg": "/thumbs/modak-catch.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Modak Catch game card with catch artwork, Maharashtra colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "3015aedab1c45a698db2c21b176481ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "f12b80f54c0c"
+  }
+}

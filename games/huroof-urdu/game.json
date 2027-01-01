@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "32TWG700RPSK2GH0N1B185HS0R",
+  "slug": "huroof-urdu",
+  "title": "Huroof Urdu",
+  "subtitle": "Urdu letters and everyday words",
+  "summary": "An Urdu letter game. Match the large letter with the word that begins with it.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/huroof-urdu.avif",
+    "webp": "/thumbs/huroof-urdu.webp",
+    "jpeg": "/thumbs/huroof-urdu.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Huroof Urdu game card with word artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "2631b10a2bd0ba4506f547191400c1cc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a6f46caaac48"
+  }
+}

@@ -1,0 +1,107 @@
+title: Huroof Urdu
+gameId: huroof-urdu
+pitch: Huroof Urdu (India) — Urdu letters and everyday words. An Urdu letter
+  game. Match the large letter with the word that begins with it. Urdu words
+  include انار (anaar, pomegranate), آم (aam, mango), بکری (bakri, goat), پرندہ
+  (parinda, bird), تارا (taara, star).
+playerVerb: 'Huroof Urdu: Urdu letters and everyday words. Players urdu letters
+  and everyday words in a word and letter game built for phones and computers.'
+coreLoop: 'An Urdu letter game. Match the large letter with the word that begins
+  with it. How Huroof Urdu plays: Look at the big letter. Tap the word that
+  begins with that letter. Three lives and a short timer. Urdu words include
+  انار (anaar, pomegranate), آم (aam, mango), بکری (bakri, goat), پرندہ
+  (parinda, bird), تارا (taara, star).'
+controls:
+  keyboard: 'Huroof Urdu keyboard controls: Look at the big letter. Tap the word
+    that begins with that letter. Three lives and a short timer.'
+  pointer: 'Huroof Urdu pointer controls: Urdu letters and everyday words. Click,
+    drag, or tap the active area.'
+  touch: 'Huroof Urdu touch controls: Urdu letters and everyday words. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Huroof Urdu.
+winCondition: 'Huroof Urdu from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Urdu words include انار
+  (anaar, pomegranate), آم (aam, mango), بکری (bakri, goat), پرندہ (parinda,
+  bird), تارا (taara, star).'
+failConditions:
+  - Huroof Urdu ends when its lives run out or its timer reaches zero.
+  - 'Huroof Urdu: Urdu letters and everyday words; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Huroof Urdu (language) in under two seconds.
+scoring: Huroof Urdu points grow with each good move or correct answer. An Urdu
+  letter game. Match the large letter with the word that begins with it. The
+  local best for Huroof Urdu is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Huroof Urdu · language · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Huroof Urdu · language · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Huroof Urdu · language · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Huroof Urdu · language · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Huroof Urdu · language · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Huroof Urdu · language · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Huroof Urdu · language · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Huroof Urdu · language · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Huroof Urdu · language · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Huroof Urdu · language · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Huroof Urdu opens with “Urdu letters and everyday words”. Look
+  at the big letter. Tap the word that begins with that letter. Three lives and
+  a short timer. Urdu words include انار (anaar, pomegranate), آم (aam, mango),
+  بکری (bakri, goat), پرندہ (parinda, bird), تارا (taara, star).
+uniqueMechanic: Huroof Urdu is a word and letter game in India using language
+  rules (lang=ur). Urdu words include انار (anaar, pomegranate), آم (aam,
+  mango), بکری (bakri, goat), پرندہ (parinda, bird), تارا (taara, star).
+theme: 'Huroof Urdu: India; word motif; Urdu letters and everyday words; word;
+  tags indian, traditional, word, memory, short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Huroof Urdu uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Huroof Urdu uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Huroof Urdu has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Huroof
+    Urdu.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Huroof Urdu.
+originalAssets:
+  - All code, text, and vector art for Huroof Urdu are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

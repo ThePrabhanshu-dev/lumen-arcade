@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "6Z36DSZF82VCPY0Z9P2JA9B6K9",
+  "slug": "memory-spices",
+  "title": "Spice Pairs",
+  "subtitle": "Match the spices of an Indian kitchen",
+  "summary": "A memory game with six kitchen spices: haldi, mirchi, elaichi, laung, dalchini, and jeera.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "spices"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-spices.avif",
+    "webp": "/thumbs/memory-spices.webp",
+    "jpeg": "/thumbs/memory-spices.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Spice Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "263f8b98bac4ced786c5781bd51495ae",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "26e97b6ca496"
+  }
+}

@@ -1,0 +1,113 @@
+title: Carrom
+gameId: carrom
+pitch: 'Carrom (India) — Flick the striker, pocket the coins. The Indian
+  tabletop favourite in a pocket-sized physics game. Aim the striker, break the
+  coin cluster, and pocket as many coins as you can. Nine coins, six shots:
+  break the cluster from the base line and keep the striker away from the
+  pockets. Rules: mode=carrom, coins=9, shots=6, queen=false in India.'
+playerVerb: 'Carrom: Flick the striker, pocket the coins. Players flick the
+  striker, pocket the coins in a flick-and-aim physics game built for phones and
+  computers.'
+coreLoop: 'The Indian tabletop favourite in a pocket-sized physics game. Aim the
+  striker, break the coin cluster, and pocket as many coins as you can. How
+  Carrom plays: Drag from the striker toward your target and release to shoot.
+  Pocket coins and avoid pocketing the striker. You have a fixed number of
+  shots. Nine coins, six shots: break the cluster from the base line and keep
+  the striker away from the pockets. Rules: mode=carrom, coins=9, shots=6,
+  queen=false in India.'
+controls:
+  keyboard: 'Carrom keyboard controls: Drag from the striker toward your target
+    and release to shoot. Pocket coins and avoid pocketing the striker. You have
+    a fixed number of shots.'
+  pointer: 'Carrom pointer controls: Flick the striker, pocket the coins. Click,
+    drag, or tap the active area.'
+  touch: 'Carrom touch controls: Flick the striker, pocket the coins. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Carrom.
+winCondition: 'Carrom from India: score as many points as possible before the
+  shots or throws run out. Nine coins, six shots: break the cluster from the
+  base line and keep the striker away from the pockets. Rules: mode=carrom,
+  coins=9, shots=6, queen=false in India.'
+failConditions:
+  - Carrom ends when its lives run out or its timer reaches zero.
+  - 'Carrom: Flick the striker, pocket the coins; a wrong move costs a life or a
+    turn where the rules allow.'
+  - Restart resets Carrom (carrom) in under two seconds.
+scoring: Carrom points grow with each good move or correct answer. The Indian
+  tabletop favourite in a pocket-sized physics game. Aim the striker, break the
+  coin cluster, and pocket as many coins as you can. The local best for Carrom
+  is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 6
+    change: 'Carrom · carrom · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 12
+    change: 'Carrom · carrom · step 2: A second choice appears and the player starts
+      to plan one step ahead.'
+  - level: 3
+    second: 18
+    change: 'Carrom · carrom · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 24
+    change: 'Carrom · carrom · step 4: The board or the field becomes busier, so the
+      best move is less obvious.'
+  - level: 5
+    second: 30
+    change: 'Carrom · carrom · step 5: The player must balance speed with accuracy
+      to keep the score moving.'
+  - level: 6
+    second: 36
+    change: 'Carrom · carrom · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 42
+    change: 'Carrom · carrom · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 48
+    change: 'Carrom · carrom · step 8: Only a careful plan keeps the score climbing
+      at this stage.'
+  - level: 9
+    second: 54
+    change: 'Carrom · carrom · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 60
+    change: 'Carrom · carrom · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 60
+firstMinuteHook: 'Carrom opens with “Flick the striker, pocket the coins”. Drag
+  from the striker toward your target and release to shoot. Pocket coins and
+  avoid pocketing the striker. You have a fixed number of shots. Nine coins, six
+  shots: break the cluster from the base line and keep the striker away from the
+  pockets. Rules: mode=carrom, coins=9, shots=6, queen=false in India.'
+uniqueMechanic: 'Carrom is a flick-and-aim physics game in India using carrom
+  rules (mode=carrom, coins=9, shots=6, queen=false). Nine coins, six shots:
+  break the cluster from the base line and keep the striker away from the
+  pockets. Rules: mode=carrom, coins=9, shots=6, queen=false in India.'
+theme: 'Carrom: India; carrom motif; Flick the striker, pocket the coins;
+  arcade; tags indian, traditional, board, physics, pointer, score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Carrom uses HTML5 Canvas 2D and DOM controls, so it opens fast without a
+    WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Carrom uses native buttons for its main actions and works with a keyboard.
+  - The HUD in Carrom has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Carrom.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Carrom.
+originalAssets:
+  - All code, text, and vector art for Carrom are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

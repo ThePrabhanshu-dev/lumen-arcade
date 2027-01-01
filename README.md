@@ -1,8 +1,8 @@
 # Lumen Arcade
 
-Lumen Arcade is a browser-only game portal. It is a pnpm monorepo with a statically exported Next.js portal, three original React 19 games, shared game libraries, a publishing gate CLI, a protected admin console, and GitHub Actions workflows.
+Lumen Arcade is a browser-only game portal. It is a pnpm monorepo with a statically exported Next.js portal, three original React 19 games, 108 Bharat Games, shared game libraries, a publishing gate CLI, a protected admin console, and GitHub Actions workflows.
 
-> **Current status:** this is a production-shaped foundation, not the finished 1,000-game launch. The catalog has **three** published original games. See [KNOWN_GAPS.md](KNOWN_GAPS.md) for every unfinished requirement, its owner, and target milestone.
+> **Current status:** this is a production-shaped foundation, not the finished 1,000-game launch. The catalog has **111** published games: three WebGL2/three.js originals and 108 compact Indian adaptations in the Bharat Games collection. See [KNOWN_GAPS.md](KNOWN_GAPS.md) for every unfinished requirement, its owner, and target milestone.
 
 ## Choose a quick look
 
@@ -14,7 +14,7 @@ corepack pnpm build                          # games, static portal, headers, ad
 
 ## Live portal
 
-The public portal is deployed to GitHub Pages at **https://theprabhanshu-dev.github.io/lumen-arcade/** by `.github/workflows/pages.yml`. The project-site build uses `NEXT_PUBLIC_BASE_PATH=/lumen-arcade`. Games are served from a separate origin: built bundles are published to `ThePrabhanshu-dev/lumen-arcade-play` by its `build-play.yml` workflow and mirrored at `https://rawcdn.githack.com/ThePrabhanshu-dev/lumen-arcade-play/main/`. Repository variables `LUMEN_PLAY_ORIGIN` (`https://rawcdn.githack.com`) and `LUMEN_PLAY_BASE_URL` wire the portal to that play host. The homepage also has a **Mobile games** section for touch-friendly, small-screen titles.
+The public portal is deployed to GitHub Pages at **https://theprabhanshu-dev.github.io/lumen-arcade/** by `.github/workflows/pages.yml`. The project-site build uses `NEXT_PUBLIC_BASE_PATH=/lumen-arcade`. Games are served from a separate origin: built bundles are published to `ThePrabhanshu-dev/lumen-arcade-play` by its `build-play.yml` workflow and mirrored at `https://rawcdn.githack.com/ThePrabhanshu-dev/lumen-arcade-play/main/`. Repository variables `LUMEN_PLAY_ORIGIN` (`https://rawcdn.githack.com`) and `LUMEN_PLAY_BASE_URL` wire the portal to that play host. The homepage has an **Indian games** section for the Bharat Games collection and a **Mobile games** section for touch-friendly, small-screen titles.
 
 To play the reference games inside the local portal, build the games once, start the local play origin in a second terminal, then start the portal dev server:
 
@@ -34,7 +34,7 @@ The brief left the platform name, some hosting details, and a few implementation
 | -------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | Platform name  | **Lumen Arcade**                                                                                              | Original working name. Domains use `.example` (`lumenarcade.example`, `play.lumenarcade.example`) until real domains are set. |
 | Portal         | Next.js 16.5.3 App Router, React 19.3.1, Tailwind CSS 4.3.5, static export                                    | `output: 'export'`, trailing slashes, no API routes or server rendering of catalog data at request time.                      |
-| Games          | Vite 8.4.6 + React 19.3.1, one workspace per game                                                             | Three reference games: React Three Fiber 3D, raw WebGL2 GLSL, and a hybrid React HUD over a shader background.                |
+| Games          | Vite 8.4.6 + React 19.3.1 for the reference games; shared HTML5 Canvas 2D runtime for Bharat Games            | 111 games: three WebGL2/three.js originals and 108 Bharat Games across twelve engines.                                        |
 | 3D             | three.js 0.188.0, `@react-three/fiber` 9.8.2, `@react-three/drei` 10.7.9                                      | R3F v9 is required for React 19. Rapier and postprocessing are not installed because no reference game needs them yet.        |
 | Shaders        | WebGL2 + GLSL ES 3.00                                                                                         | Fullscreen triangle, compile during mount/preload, shader errors carry only name and line.                                    |
 | State          | Zustand 5.1.1 for shared meta state; React state for phase/HUD; plain TypeScript for simulation               | No per-frame React state. HUD reads simulation stores at ≤10 Hz.                                                              |
@@ -64,7 +64,10 @@ games/
   prism-tide/             Raw WebGL2 GLSL reference game
   echo-bloom/             Hybrid shader background + React DOM memory game
   queue.yaml              Ordered publication queue
+  <108 Bharat Games>      Compact Indian adaptations with committed manifests, specs, and thumbnails
 scripts/                  Gates: validate, originality, shaders, bundle audit, portal audit, headers, daily dry-run
+  build-desi-games.ts     Generates Bharat Games bundles, manifests, specs, and thumbnails
+  lib/desi-*.ts|js        Bharat Games catalog, content, shared runtime, pixel-art thumbnails, HTML shell
 e2e/                      Playwright portal smoke, axe checks, deferred iframe test
 docs/decisions/           Architecture decision records
 docs/runbooks/            Rollback, takedown, incident, publishing
@@ -83,6 +86,7 @@ corepack pnpm catalog:validate
 corepack pnpm catalog:originality
 corepack pnpm shaders       # needs glslangValidator on PATH, GLSLANG_VALIDATOR, or .tools/glslangValidator
 corepack pnpm catalog:index
+corepack pnpm build:desi     # rebuilds 108 Bharat Games dist/ bundles from committed metadata
 corepack pnpm build
 corepack pnpm audit:bundles
 corepack pnpm audit:portal
@@ -103,6 +107,25 @@ Measured bundle results from the latest local run (KiB gzip):
 | echo-bloom   | 100.8               | 100.8 | same                        |
 
 Portal JavaScript is **over** the product targets (181.3 KiB catalog, 178.0 KiB game page before Play, versus 120/150 KiB). The framework baseline is recorded in [ADR-0005](docs/decisions/0005-portal-js-budget-waiver.md); CI enforces a 200 KiB interim ceiling so it cannot grow silently. This is a known gap (PERF-1).
+
+## Bharat Games collection
+
+`scripts/lib/desi-catalog.ts` defines 108 Indian games (111 total with the three reference games).
+They are compact digital adaptations of traditional board games, street and playground games, plus
+original Indian-themed word, quiz, festival, memory, and maths games. They are not exact rule
+reproductions of every regional version.
+
+- `corepack pnpm build:desi` writes each `games/<slug>/dist/` bundle (`index.html` and one minified
+  shared `app.js`), plus `game.json`, `spec.yaml`, `README.md`, and `ASSETS-LICENSE.txt`. `pnpm build`
+  runs this step first.
+- Thumbnails in `apps/portal/public/thumbs/` are original 1280x800 SVGs rendered to AVIF, WebP, and
+  JPEG. Each thumbnail draws the game title in a 5x7 pixel font so players can identify the game.
+- All 108 games use HTML5 Canvas 2D and DOM controls (`renderer: canvas2d`, `webgl2Required: false`,
+  no shaders), keyboard, pointer, and touch input, pause, mute, restart, and a local best score.
+- Generated manifests, specs, and thumbnails are committed. `dist/` is ignored and rebuilt.
+- The play-origin workflow must run `pnpm build:desi` before it copies bundles.
+
+See [ADR-0010](docs/decisions/0010-bharat-games.md) for the full design.
 
 ## Add a game in under 30 minutes
 
@@ -142,6 +165,7 @@ Rules for every new game: visible fail state, restart in under two seconds, pers
 - [ADR-0006: Admin console interim operator-token auth](docs/decisions/0006-admin-auth-interim.md)
 - [ADR-0007: 128-bit SimHash over spec narrative](docs/decisions/0007-simhash-128.md)
 - [ADR-0008: Staging publish adapter and rollback boundary](docs/decisions/0008-staging-publish-adapter.md)
+- [ADR-0010: Bharat Games collection](docs/decisions/0010-bharat-games.md)
 - Runbooks: [rollback](docs/runbooks/rollback.md), [takedown](docs/runbooks/takedown.md), [incident](docs/runbooks/incident.md), [publishing](docs/runbooks/publishing.md)
 - [Known gaps](KNOWN_GAPS.md) and [changelog](CHANGELOG.md)
 

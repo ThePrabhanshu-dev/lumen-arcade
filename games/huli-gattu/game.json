@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5WYERRMBC59H7PFT5EZ2CA0VXH",
+  "slug": "huli-gattu",
+  "title": "Huli Gattu",
+  "subtitle": "A tiger-and-goat duel from Karnataka",
+  "summary": "A Karnataka version of the classic tiger and goat board. Place your herd, hold the centre, and trap the three hunters.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "challenging", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["tiger-goats", "three-tigers"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap an empty point to place a goat. After all goats are placed, tap a goat and then a neighbouring empty point. Tigers move after you and can jump over a goat. Lose five goats and the tigers win; trap the tigers to win."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 3,
+  "estimatedSessionMinutes": 4,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/huli-gattu.avif",
+    "webp": "/thumbs/huli-gattu.webp",
+    "jpeg": "/thumbs/huli-gattu.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Huli Gattu game card with tiger artwork, Karnataka colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T21:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "26232bc8924282ed2eeecb0d0421d4ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "88f457023267"
+  }
+}

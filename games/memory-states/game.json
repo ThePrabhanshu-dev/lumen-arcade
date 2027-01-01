@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1P7MARDJE4JF8GR5BZADPT0S9W",
+  "slug": "memory-states",
+  "title": "State Pairs",
+  "subtitle": "Match the symbols of Indian states",
+  "summary": "A memory game with six Indian states: Kerala, Punjab, Gujarat, Assam, Tamil Nadu, and Rajasthan.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "states"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-states.avif",
+    "webp": "/thumbs/memory-states.webp",
+    "jpeg": "/thumbs/memory-states.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "State Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "367d3a9a93d40e4fc6e0e98d4460ee2e",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "8814c1c57e9b"
+  }
+}

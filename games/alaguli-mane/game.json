@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0FDHKWFJ4G9FYFQR3S0JB8CT58",
+  "slug": "alaguli-mane",
+  "title": "Alaguli Mane",
+  "subtitle": "The Karnataka sowing board",
+  "summary": "A seven-pit mancala game from Karnataka. Sow around the board, watch for an empty landing pit, and outscore the computer.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "pattern", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["mancala", "seven-pits"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a pit in your bottom row to sow its stones around the board. If the last stone lands in one of your empty pits, you capture the stones opposite. Finish with more stones than the computer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 3,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/alaguli-mane.avif",
+    "webp": "/thumbs/alaguli-mane.webp",
+    "jpeg": "/thumbs/alaguli-mane.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Alaguli Mane game card with mancala artwork, Karnataka colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "26312ac88a8408af0e73ed090421d4ae",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "80e2ffcd3971"
+  }
+}

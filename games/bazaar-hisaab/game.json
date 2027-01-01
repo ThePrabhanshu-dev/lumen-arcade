@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "14RF62Y8F79H1A0607D9RD5STA",
+  "slug": "bazaar-hisaab",
+  "title": "Bazaar Hisaab",
+  "subtitle": "Mental maths at the Indian market",
+  "summary": "A market maths game. Work out the cost of vegetables, sweets, and spices in your head and pick the right total.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "challenging", "casual"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "shop"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Solve the question and tap the right answer. You have three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/bazaar-hisaab.avif",
+    "webp": "/thumbs/bazaar-hisaab.webp",
+    "jpeg": "/thumbs/bazaar-hisaab.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bazaar Hisaab game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76312a8aaa40204f07fb5c190451ddcc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "1ef9ed1aff48"
+  }
+}

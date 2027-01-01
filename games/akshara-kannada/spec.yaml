@@ -1,0 +1,109 @@
+title: Akshara Kannada
+gameId: akshara-kannada
+pitch: Akshara Kannada (Karnataka) — Kannada letters, one tap at a time. A
+  Kannada word game. Read the big letter and choose the word that starts with
+  it. Kannada words include ಅಮ್ಮ (amma, mother), ಆನೆ (aane, elephant), ಇಲಿ (ili,
+  mouse), ಉಪ್ಪು (uppu, salt), ಎಲೆ (ele, leaf).
+playerVerb: 'Akshara Kannada: Kannada letters, one tap at a time. Players
+  kannada letters, one tap at a time in a word and letter game built for phones
+  and computers.'
+coreLoop: 'A Kannada word game. Read the big letter and choose the word that
+  starts with it. How Akshara Kannada plays: Look at the big letter. Tap the
+  word that begins with that letter. Three lives and a short timer. Kannada
+  words include ಅಮ್ಮ (amma, mother), ಆನೆ (aane, elephant), ಇಲಿ (ili, mouse),
+  ಉಪ್ಪು (uppu, salt), ಎಲೆ (ele, leaf).'
+controls:
+  keyboard: 'Akshara Kannada keyboard controls: Look at the big letter. Tap the
+    word that begins with that letter. Three lives and a short timer.'
+  pointer: 'Akshara Kannada pointer controls: Kannada letters, one tap at a time.
+    Click, drag, or tap the active area.'
+  touch: 'Akshara Kannada touch controls: Kannada letters, one tap at a time.
+    Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Akshara Kannada.
+winCondition: 'Akshara Kannada from Karnataka: answer as many questions as
+  possible before the timer ends, without losing three lives. Kannada words
+  include ಅಮ್ಮ (amma, mother), ಆನೆ (aane, elephant), ಇಲಿ (ili, mouse), ಉಪ್ಪು
+  (uppu, salt), ಎಲೆ (ele, leaf).'
+failConditions:
+  - Akshara Kannada ends when its lives run out or its timer reaches zero.
+  - 'Akshara Kannada: Kannada letters, one tap at a time; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Akshara Kannada (language) in under two seconds.
+scoring: Akshara Kannada points grow with each good move or correct answer. A
+  Kannada word game. Read the big letter and choose the word that starts with
+  it. The local best for Akshara Kannada is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Akshara Kannada · language · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Akshara Kannada · language · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Akshara Kannada · language · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Akshara Kannada · language · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Akshara Kannada · language · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Akshara Kannada · language · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Akshara Kannada · language · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Akshara Kannada · language · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Akshara Kannada · language · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Akshara Kannada · language · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Akshara Kannada opens with “Kannada letters, one tap at a
+  time”. Look at the big letter. Tap the word that begins with that letter.
+  Three lives and a short timer. Kannada words include ಅಮ್ಮ (amma, mother), ಆನೆ
+  (aane, elephant), ಇಲಿ (ili, mouse), ಉಪ್ಪು (uppu, salt), ಎಲೆ (ele, leaf).
+uniqueMechanic: Akshara Kannada is a word and letter game in Karnataka using
+  language rules (lang=kn). Kannada words include ಅಮ್ಮ (amma, mother), ಆನೆ
+  (aane, elephant), ಇಲಿ (ili, mouse), ಉಪ್ಪು (uppu, salt), ಎಲೆ (ele, leaf).
+theme: 'Akshara Kannada: Karnataka; word motif; Kannada letters, one tap at a
+  time; word; tags indian, traditional, word, memory, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Akshara Kannada uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Akshara Kannada uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Akshara Kannada has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Akshara
+    Kannada.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Akshara Kannada.
+originalAssets:
+  - All code, text, and vector art for Akshara Kannada are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

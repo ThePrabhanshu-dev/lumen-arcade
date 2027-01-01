@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1FN7RJDHPKKJR0M8XP2P4VF9F3",
+  "slug": "kho-kho-chase",
+  "title": "Kho Kho Chase",
+  "subtitle": "Dodge the chaser in the lane",
+  "summary": "A fast Kho Kho-inspired chase. Switch lanes at the right moment, keep moving, and survive the chaser for as long as you can.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "action", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "chase"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Use the left and right arrow keys, or tap the left and right sides of the field, to switch lanes. Avoid the chaser and stay on the field. You have three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/kho-kho-chase.avif",
+    "webp": "/thumbs/kho-kho-chase.webp",
+    "jpeg": "/thumbs/kho-kho-chase.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Kho Kho Chase game card with chase artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "6611388a93868f5227b779191425f7fd",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "ac9ed84a962e"
+  }
+}

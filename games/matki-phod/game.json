@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "4C5J6W4C3TCBWSVVCWVZXFZKNG",
+  "slug": "matki-phod",
+  "title": "Matki Phod",
+  "subtitle": "Break the dahi handi with one good swing",
+  "summary": "A Janmashtami Matki Phod timing game. Stop the needle in the gold zone to swing true and break the pot.",
+  "category": "casual",
+  "tags": ["indian", "festival", "timing", "reflex", "short-session", "one-button"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "pot"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Stop when the moving needle is in the gold zone. Hit the sweet spot for bonus points. Five rounds."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/matki-phod.avif",
+    "webp": "/thumbs/matki-phod.webp",
+    "jpeg": "/thumbs/matki-phod.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Matki Phod game card with pot artwork, Maharashtra colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:12:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "363b3a989260236786b75819442094ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "454fed2a3d9b"
+  }
+}

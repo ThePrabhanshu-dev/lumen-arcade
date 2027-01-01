@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5HTQ76A9GT184CRW43ERR5KT50",
+  "slug": "birbals-riddle",
+  "title": "Birbal’s Number Riddle",
+  "subtitle": "Find the next number in the pattern",
+  "summary": "A number-pattern riddle game inspired by Akbar and Birbal’s court. Spot the rule and choose the next number.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "challenging", "casual"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "sequence"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Find the next number in the pattern and tap it. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/birbals-riddle.avif",
+    "webp": "/thumbs/birbals-riddle.webp",
+    "jpeg": "/thumbs/birbals-riddle.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Birbal’s Number Riddle game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "66611aca9a40484726f3fc0d4471d1a4",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49867, "totalGzipBytes": 49867 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "fd1ae3a7159a"
+  }
+}

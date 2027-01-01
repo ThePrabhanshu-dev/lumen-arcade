@@ -1,0 +1,111 @@
+title: States and Capitals
+gameId: quiz-states-capitals
+pitch: 'States and Capitals (India) — Match Indian states with their capitals. A
+  quick quiz on Indian states and their capitals. Six questions, three lives,
+  and a fact after every answer. Sample question: What is the capital of
+  Maharashtra? Answer: Mumbai. Mumbai is the capital of Maharashtra.'
+playerVerb: 'States and Capitals: Match Indian states with their capitals.
+  Players match indian states with their capitals in a India quiz game built for
+  phones and computers.'
+coreLoop: 'A quick quiz on Indian states and their capitals. Six questions,
+  three lives, and a fact after every answer. How States and Capitals plays: Tap
+  the right answer. You have three lives and a short timer. A short fact appears
+  after each answer. Sample question: What is the capital of Maharashtra?
+  Answer: Mumbai. Mumbai is the capital of Maharashtra.'
+controls:
+  keyboard: 'States and Capitals keyboard controls: Tap the right answer. You have
+    three lives and a short timer. A short fact appears after each answer.'
+  pointer: 'States and Capitals pointer controls: Match Indian states with their
+    capitals. Click, drag, or tap the active area.'
+  touch: 'States and Capitals touch controls: Match Indian states with their
+    capitals. Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in States and Capitals.
+winCondition: 'States and Capitals from India: answer as many questions as
+  possible before the timer ends, without losing three lives. Sample question:
+  What is the capital of Maharashtra? Answer: Mumbai. Mumbai is the capital of
+  Maharashtra.'
+failConditions:
+  - States and Capitals ends when its lives run out or its timer reaches zero.
+  - 'States and Capitals: Match Indian states with their capitals; a wrong move
+    costs a life or a turn where the rules allow.'
+  - Restart resets States and Capitals (states-capitals) in under two seconds.
+scoring: States and Capitals points grow with each good move or correct answer.
+  A quick quiz on Indian states and their capitals. Six questions, three lives,
+  and a fact after every answer. The local best for States and Capitals is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'States and Capitals · states-capitals · step 1: The opening gives a
+      clear first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'States and Capitals · states-capitals · step 2: A second choice appears
+      and the player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'States and Capitals · states-capitals · step 3: The pace rises and
+      small mistakes begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'States and Capitals · states-capitals · step 4: The board or the field
+      becomes busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'States and Capitals · states-capitals · step 5: The player must balance
+      speed with accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'States and Capitals · states-capitals · step 6: The middle stage asks
+      for a clean run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'States and Capitals · states-capitals · step 7: The pressure grows and
+      the game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'States and Capitals · states-capitals · step 8: Only a careful plan
+      keeps the score climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'States and Capitals · states-capitals · step 9: One mistake can end a
+      good run, so focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'States and Capitals · states-capitals · step 10: The final stage closes
+      the session and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'States and Capitals opens with “Match Indian states with their
+  capitals”. Tap the right answer. You have three lives and a short timer. A
+  short fact appears after each answer. Sample question: What is the capital of
+  Maharashtra? Answer: Mumbai. Mumbai is the capital of Maharashtra.'
+uniqueMechanic: 'States and Capitals is a India quiz game in India using
+  states-capitals rules (Default rules and controls.). Sample question: What is
+  the capital of Maharashtra? Answer: Mumbai. Mumbai is the capital of
+  Maharashtra.'
+theme: 'States and Capitals: India; quiz motif; Match Indian states with their
+  capitals; puzzle; tags indian, quiz, memory, short-session, single-player,
+  challenging.'
+renderer:
+  primary: canvas2d
+  reason: States and Capitals uses HTML5 Canvas 2D and DOM controls, so it opens
+    fast without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - States and Capitals uses native buttons for its main actions and works with
+    a keyboard.
+  - The HUD in States and Capitals has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in States
+    and Capitals.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in States and Capitals.
+originalAssets:
+  - All code, text, and vector art for States and Capitals are original and live
+    in this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

@@ -2,13 +2,445 @@ schemaVersion: 1
 entries:
   - slug: orbit-garden
     status: published
-    publishAt: '2026-12-29T08:00:00+05:30'
-    note: 'Reference 3D game. Published from the initial catalog.'
+    publishAt: 2026-12-29T08:00:00+05:30
+    note: Reference 3D game. Published from the initial catalog.
   - slug: prism-tide
     status: published
-    publishAt: '2026-12-30T08:00:00+05:30'
-    note: 'Reference raw WebGL2 game. Published from the initial catalog.'
+    publishAt: 2026-12-30T08:00:00+05:30
+    note: Reference raw WebGL2 game. Published from the initial catalog.
   - slug: echo-bloom
     status: published
-    publishAt: '2026-12-31T08:00:00+05:30'
-    note: 'Reference hybrid game. Published from the initial catalog.'
+    publishAt: 2026-12-31T08:00:00+05:30
+    note: Reference hybrid game. Published from the initial catalog.
+  - slug: aadu-puli-attam
+    status: published
+    publishAt: 2026-12-31T21:30:00+05:30
+    note: 'Bharat Games collection: Aadu Puli Attam.'
+  - slug: puli-meka
+    status: published
+    publishAt: 2026-12-31T21:24:00+05:30
+    note: 'Bharat Games collection: Puli Meka.'
+  - slug: bagh-bakri
+    status: published
+    publishAt: 2026-12-31T21:18:00+05:30
+    note: 'Bharat Games collection: Bagh Bakri.'
+  - slug: bagh-chal
+    status: published
+    publishAt: 2026-12-31T21:12:00+05:30
+    note: 'Bharat Games collection: Bagh Chal.'
+  - slug: huli-gattu
+    status: published
+    publishAt: 2026-12-31T21:06:00+05:30
+    note: 'Bharat Games collection: Huli Gattu.'
+  - slug: pallanguzhi
+    status: published
+    publishAt: 2026-12-31T21:00:00+05:30
+    note: 'Bharat Games collection: Pallanguzhi.'
+  - slug: alaguli-mane
+    status: published
+    publishAt: 2026-12-31T20:54:00+05:30
+    note: 'Bharat Games collection: Alaguli Mane.'
+  - slug: vamana-guntalu
+    status: published
+    publishAt: 2026-12-31T20:48:00+05:30
+    note: 'Bharat Games collection: Vamana Guntalu.'
+  - slug: chenne-mane
+    status: published
+    publishAt: 2026-12-31T20:42:00+05:30
+    note: 'Bharat Games collection: Chenne Mane.'
+  - slug: pallanguzhi-five
+    status: published
+    publishAt: 2026-12-31T20:36:00+05:30
+    note: 'Bharat Games collection: Pallanguzhi Five.'
+  - slug: moksha-patam
+    status: published
+    publishAt: 2026-12-31T20:30:00+05:30
+    note: 'Bharat Games collection: Moksha Patam.'
+  - slug: paramapada-soppanam
+    status: published
+    publishAt: 2026-12-31T20:24:00+05:30
+    note: 'Bharat Games collection: Paramapada Soppanam.'
+  - slug: vaikuntapali
+    status: published
+    publishAt: 2026-12-31T20:18:00+05:30
+    note: 'Bharat Games collection: Vaikuntapali.'
+  - slug: gyan-chaupar
+    status: published
+    publishAt: 2026-12-31T20:12:00+05:30
+    note: 'Bharat Games collection: Gyan Chaupar.'
+  - slug: snakes-and-ladders
+    status: published
+    publishAt: 2026-12-31T20:06:00+05:30
+    note: 'Bharat Games collection: Snakes and Ladders.'
+  - slug: navakankari
+    status: published
+    publishAt: 2026-12-31T20:00:00+05:30
+    note: 'Bharat Games collection: Navakankari.'
+  - slug: navakankari-six
+    status: published
+    publishAt: 2026-12-31T19:54:00+05:30
+    note: 'Bharat Games collection: Navakankari Six.'
+  - slug: nine-mens-morris
+    status: published
+    publishAt: 2026-12-31T19:48:00+05:30
+    note: 'Bharat Games collection: Nine Men’s Morris.'
+  - slug: navakankari-four
+    status: published
+    publishAt: 2026-12-31T19:42:00+05:30
+    note: 'Bharat Games collection: Navakankari Four.'
+  - slug: pachisi
+    status: published
+    publishAt: 2026-12-31T19:36:00+05:30
+    note: 'Bharat Games collection: Pachisi.'
+  - slug: chaupar
+    status: published
+    publishAt: 2026-12-31T19:30:00+05:30
+    note: 'Bharat Games collection: Chaupar.'
+  - slug: ashta-chamma
+    status: published
+    publishAt: 2026-12-31T19:24:00+05:30
+    note: 'Bharat Games collection: Ashta Chamma.'
+  - slug: thayam
+    status: published
+    publishAt: 2026-12-31T19:18:00+05:30
+    note: 'Bharat Games collection: Thayam.'
+  - slug: ludo-india
+    status: published
+    publishAt: 2026-12-31T19:12:00+05:30
+    note: 'Bharat Games collection: Ludo India.'
+  - slug: pachisi-dash
+    status: published
+    publishAt: 2026-12-31T19:06:00+05:30
+    note: 'Bharat Games collection: Pachisi Dash.'
+  - slug: carrom
+    status: published
+    publishAt: 2026-12-31T19:00:00+05:30
+    note: 'Bharat Games collection: Carrom.'
+  - slug: carrom-classic
+    status: published
+    publishAt: 2026-12-31T18:54:00+05:30
+    note: 'Bharat Games collection: Carrom Classic.'
+  - slug: kancha
+    status: published
+    publishAt: 2026-12-31T18:48:00+05:30
+    note: 'Bharat Games collection: Kancha.'
+  - slug: kancha-ring
+    status: published
+    publishAt: 2026-12-31T18:42:00+05:30
+    note: 'Bharat Games collection: Kancha Ring.'
+  - slug: ring-toss
+    status: published
+    publishAt: 2026-12-31T18:36:00+05:30
+    note: 'Bharat Games collection: Ring Toss.'
+  - slug: coconut-shy
+    status: published
+    publishAt: 2026-12-31T18:30:00+05:30
+    note: 'Bharat Games collection: Coconut Shy.'
+  - slug: kabaddi-raid
+    status: published
+    publishAt: 2026-12-31T18:24:00+05:30
+    note: 'Bharat Games collection: Kabaddi Raid.'
+  - slug: kho-kho-chase
+    status: published
+    publishAt: 2026-12-31T18:18:00+05:30
+    note: 'Bharat Games collection: Kho Kho Chase.'
+  - slug: lagori
+    status: published
+    publishAt: 2026-12-31T18:12:00+05:30
+    note: 'Bharat Games collection: Lagori.'
+  - slug: gilli-danda
+    status: published
+    publishAt: 2026-12-31T18:06:00+05:30
+    note: 'Bharat Games collection: Gilli Danda.'
+  - slug: stapoo
+    status: published
+    publishAt: 2026-12-31T18:00:00+05:30
+    note: 'Bharat Games collection: Stapoo.'
+  - slug: chindro
+    status: published
+    publishAt: 2026-12-31T17:54:00+05:30
+    note: 'Bharat Games collection: Chindro.'
+  - slug: lattu
+    status: published
+    publishAt: 2026-12-31T17:48:00+05:30
+    note: 'Bharat Games collection: Lattu.'
+  - slug: pambaram
+    status: published
+    publishAt: 2026-12-31T17:42:00+05:30
+    note: 'Bharat Games collection: Pambaram.'
+  - slug: tug-of-war
+    status: published
+    publishAt: 2026-12-31T17:36:00+05:30
+    note: 'Bharat Games collection: Rassa Kashi.'
+  - slug: kite-flying
+    status: published
+    publishAt: 2026-12-31T17:30:00+05:30
+    note: 'Bharat Games collection: Patang.'
+  - slug: musical-chairs
+    status: published
+    publishAt: 2026-12-31T17:24:00+05:30
+    note: 'Bharat Games collection: Kursi.'
+  - slug: sack-race
+    status: published
+    publishAt: 2026-12-31T17:18:00+05:30
+    note: 'Bharat Games collection: Bori Daud.'
+  - slug: lemon-spoon
+    status: published
+    publishAt: 2026-12-31T17:12:00+05:30
+    note: 'Bharat Games collection: Nimbu Chamach.'
+  - slug: kokla-chapaki
+    status: published
+    publishAt: 2026-12-31T17:06:00+05:30
+    note: 'Bharat Games collection: Kokla Chapaki.'
+  - slug: atya-patya
+    status: published
+    publishAt: 2026-12-31T17:00:00+05:30
+    note: 'Bharat Games collection: Atya Patya.'
+  - slug: nondi
+    status: published
+    publishAt: 2026-12-31T16:54:00+05:30
+    note: 'Bharat Games collection: Nondi.'
+  - slug: akshar-hindi
+    status: published
+    publishAt: 2026-12-31T16:48:00+05:30
+    note: 'Bharat Games collection: Akshar Hindi.'
+  - slug: ezhuthu-tamil
+    status: published
+    publishAt: 2026-12-31T16:42:00+05:30
+    note: 'Bharat Games collection: Ezhuthu Tamil.'
+  - slug: aksharalu-telugu
+    status: published
+    publishAt: 2026-12-31T16:36:00+05:30
+    note: 'Bharat Games collection: Aksharalu Telugu.'
+  - slug: akshara-kannada
+    status: published
+    publishAt: 2026-12-31T16:30:00+05:30
+    note: 'Bharat Games collection: Akshara Kannada.'
+  - slug: aksharam-malayalam
+    status: published
+    publishAt: 2026-12-31T16:24:00+05:30
+    note: 'Bharat Games collection: Aksharam Malayalam.'
+  - slug: bornomala-bengali
+    status: published
+    publishAt: 2026-12-31T16:18:00+05:30
+    note: 'Bharat Games collection: Bornomala Bengali.'
+  - slug: akshar-marathi
+    status: published
+    publishAt: 2026-12-31T16:12:00+05:30
+    note: 'Bharat Games collection: Akshar Marathi.'
+  - slug: akshar-gujarati
+    status: published
+    publishAt: 2026-12-31T16:06:00+05:30
+    note: 'Bharat Games collection: Akshar Gujarati.'
+  - slug: gurmukhi-akhar
+    status: published
+    publishAt: 2026-12-31T16:00:00+05:30
+    note: 'Bharat Games collection: Gurmukhi Akhar.'
+  - slug: huroof-urdu
+    status: published
+    publishAt: 2026-12-31T15:54:00+05:30
+    note: 'Bharat Games collection: Huroof Urdu.'
+  - slug: antakshari
+    status: published
+    publishAt: 2026-12-31T15:48:00+05:30
+    note: 'Bharat Games collection: Antakshari.'
+  - slug: bharat-word-chain
+    status: published
+    publishAt: 2026-12-31T15:42:00+05:30
+    note: 'Bharat Games collection: Bharat Word Chain.'
+  - slug: shabdarth-hindi
+    status: published
+    publishAt: 2026-12-31T15:36:00+05:30
+    note: 'Bharat Games collection: Shabdarth.'
+  - slug: akshar-jod
+    status: published
+    publishAt: 2026-12-31T15:30:00+05:30
+    note: 'Bharat Games collection: Akshar Jod.'
+  - slug: quiz-states-capitals
+    status: published
+    publishAt: 2026-12-31T15:24:00+05:30
+    note: 'Bharat Games collection: States and Capitals.'
+  - slug: quiz-festivals
+    status: published
+    publishAt: 2026-12-31T15:18:00+05:30
+    note: 'Bharat Games collection: Festivals of India.'
+  - slug: quiz-monuments
+    status: published
+    publishAt: 2026-12-31T15:12:00+05:30
+    note: 'Bharat Games collection: Monuments of India.'
+  - slug: quiz-rivers
+    status: published
+    publishAt: 2026-12-31T15:06:00+05:30
+    note: 'Bharat Games collection: Rivers of India.'
+  - slug: quiz-classical-dances
+    status: published
+    publishAt: 2026-12-31T15:00:00+05:30
+    note: 'Bharat Games collection: Classical Dances.'
+  - slug: quiz-freedom-struggle
+    status: published
+    publishAt: 2026-12-31T14:54:00+05:30
+    note: 'Bharat Games collection: Freedom Struggle.'
+  - slug: quiz-cricket
+    status: published
+    publishAt: 2026-12-31T14:48:00+05:30
+    note: 'Bharat Games collection: Cricket in India.'
+  - slug: quiz-indian-food
+    status: published
+    publishAt: 2026-12-31T14:42:00+05:30
+    note: 'Bharat Games collection: Indian Food.'
+  - slug: quiz-national-symbols
+    status: published
+    publishAt: 2026-12-31T14:36:00+05:30
+    note: 'Bharat Games collection: National Symbols.'
+  - slug: quiz-geography
+    status: published
+    publishAt: 2026-12-31T14:30:00+05:30
+    note: 'Bharat Games collection: Geography of India.'
+  - slug: quiz-languages
+    status: published
+    publishAt: 2026-12-31T14:24:00+05:30
+    note: 'Bharat Games collection: Languages of India.'
+  - slug: quiz-folk-arts
+    status: published
+    publishAt: 2026-12-31T14:18:00+05:30
+    note: 'Bharat Games collection: Folk Arts.'
+  - slug: quiz-space-india
+    status: published
+    publishAt: 2026-12-31T14:12:00+05:30
+    note: 'Bharat Games collection: Space India.'
+  - slug: quiz-ancient-india
+    status: published
+    publishAt: 2026-12-31T14:06:00+05:30
+    note: 'Bharat Games collection: Ancient India.'
+  - slug: diya-lights
+    status: published
+    publishAt: 2026-12-31T14:00:00+05:30
+    note: 'Bharat Games collection: Diya Lights.'
+  - slug: rangoli-colors
+    status: published
+    publishAt: 2026-12-31T13:54:00+05:30
+    note: 'Bharat Games collection: Rangoli Colors.'
+  - slug: pookalam-onam
+    status: published
+    publishAt: 2026-12-31T13:48:00+05:30
+    note: 'Bharat Games collection: Pookalam.'
+  - slug: holi-colors
+    status: published
+    publishAt: 2026-12-31T13:42:00+05:30
+    note: 'Bharat Games collection: Holi Colors.'
+  - slug: dandiya-beats
+    status: published
+    publishAt: 2026-12-31T13:36:00+05:30
+    note: 'Bharat Games collection: Dandiya Beats.'
+  - slug: garba-night
+    status: published
+    publishAt: 2026-12-31T13:30:00+05:30
+    note: 'Bharat Games collection: Garba Night.'
+  - slug: pongal-pot
+    status: published
+    publishAt: 2026-12-31T13:24:00+05:30
+    note: 'Bharat Games collection: Pongal Pot.'
+  - slug: lohri-night
+    status: published
+    publishAt: 2026-12-31T13:18:00+05:30
+    note: 'Bharat Games collection: Lohri Night.'
+  - slug: matki-phod
+    status: published
+    publishAt: 2026-12-31T13:12:00+05:30
+    note: 'Bharat Games collection: Matki Phod.'
+  - slug: rakhi-patterns
+    status: published
+    publishAt: 2026-12-31T13:06:00+05:30
+    note: 'Bharat Games collection: Rakhi Threads.'
+  - slug: modak-catch
+    status: published
+    publishAt: 2026-12-31T13:00:00+05:30
+    note: 'Bharat Games collection: Modak Catch.'
+  - slug: navratri-patterns
+    status: published
+    publishAt: 2026-12-31T12:54:00+05:30
+    note: 'Bharat Games collection: Navratri Patterns.'
+  - slug: memory-festivals
+    status: published
+    publishAt: 2026-12-31T12:48:00+05:30
+    note: 'Bharat Games collection: Festival Pairs.'
+  - slug: memory-spices
+    status: published
+    publishAt: 2026-12-31T12:42:00+05:30
+    note: 'Bharat Games collection: Spice Pairs.'
+  - slug: memory-monuments
+    status: published
+    publishAt: 2026-12-31T12:36:00+05:30
+    note: 'Bharat Games collection: Monument Pairs.'
+  - slug: memory-dances
+    status: published
+    publishAt: 2026-12-31T12:30:00+05:30
+    note: 'Bharat Games collection: Dance Pairs.'
+  - slug: memory-instruments
+    status: published
+    publishAt: 2026-12-31T12:24:00+05:30
+    note: 'Bharat Games collection: Instrument Pairs.'
+  - slug: memory-states
+    status: published
+    publishAt: 2026-12-31T12:18:00+05:30
+    note: 'Bharat Games collection: State Pairs.'
+  - slug: memory-foods
+    status: published
+    publishAt: 2026-12-31T12:12:00+05:30
+    note: 'Bharat Games collection: Food Pairs.'
+  - slug: memory-flowers
+    status: published
+    publishAt: 2026-12-31T12:06:00+05:30
+    note: 'Bharat Games collection: Flower Pairs.'
+  - slug: memory-wildlife
+    status: published
+    publishAt: 2026-12-31T12:00:00+05:30
+    note: 'Bharat Games collection: Wildlife Pairs.'
+  - slug: memory-freedom
+    status: published
+    publishAt: 2026-12-31T11:54:00+05:30
+    note: 'Bharat Games collection: Freedom Pairs.'
+  - slug: memory-languages
+    status: published
+    publishAt: 2026-12-31T11:48:00+05:30
+    note: 'Bharat Games collection: Language Pairs.'
+  - slug: memory-cricket
+    status: published
+    publishAt: 2026-12-31T11:42:00+05:30
+    note: 'Bharat Games collection: Cricket Pairs.'
+  - slug: bazaar-hisaab
+    status: published
+    publishAt: 2026-12-31T11:36:00+05:30
+    note: 'Bharat Games collection: Bazaar Hisaab.'
+  - slug: laddoo-count
+    status: published
+    publishAt: 2026-12-31T11:30:00+05:30
+    note: 'Bharat Games collection: Laddoo Count.'
+  - slug: cricket-runs
+    status: published
+    publishAt: 2026-12-31T11:24:00+05:30
+    note: 'Bharat Games collection: Cricket Runs.'
+  - slug: paisa-paisa
+    status: published
+    publishAt: 2026-12-31T11:18:00+05:30
+    note: 'Bharat Games collection: Paisa Paisa.'
+  - slug: rickshaw-fare
+    status: published
+    publishAt: 2026-12-31T11:12:00+05:30
+    note: 'Bharat Games collection: Rickshaw Fare.'
+  - slug: sutra-sum
+    status: published
+    publishAt: 2026-12-31T11:06:00+05:30
+    note: 'Bharat Games collection: Sutra Sum.'
+  - slug: birbals-riddle
+    status: published
+    publishAt: 2026-12-31T11:00:00+05:30
+    note: 'Bharat Games collection: Birbal’s Number Riddle.'
+  - slug: thali-thali
+    status: published
+    publishAt: 2026-12-31T10:54:00+05:30
+    note: 'Bharat Games collection: Thali Thali.'
+  - slug: toll-tax
+    status: published
+    publishAt: 2026-12-31T10:48:00+05:30
+    note: 'Bharat Games collection: Toll Tax.'

@@ -1,0 +1,103 @@
+title: Paisa Paisa
+gameId: paisa-paisa
+pitch: 'Paisa Paisa (India) — Count the change at a desi shop. A money maths
+  game. Work out how much change you get from a rupee note and pick the right
+  answer. Rules: Default rules and controls. in India.'
+playerVerb: 'Paisa Paisa: Count the change at a desi shop. Players count the
+  change at a desi shop in a bazaar maths game built for phones and computers.'
+coreLoop: 'A money maths game. Work out how much change you get from a rupee
+  note and pick the right answer. How Paisa Paisa plays: Solve the question and
+  tap the right answer. You have three lives and a short timer. Rules: Default
+  rules and controls. in India.'
+controls:
+  keyboard: 'Paisa Paisa keyboard controls: Solve the question and tap the right
+    answer. You have three lives and a short timer.'
+  pointer: 'Paisa Paisa pointer controls: Count the change at a desi shop. Click,
+    drag, or tap the active area.'
+  touch: 'Paisa Paisa touch controls: Count the change at a desi shop. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Paisa Paisa.
+winCondition: 'Paisa Paisa from India: answer eight questions correctly before
+  the timer ends, without losing three lives. Rules: Default rules and controls.
+  in India.'
+failConditions:
+  - Paisa Paisa ends when its lives run out or its timer reaches zero.
+  - 'Paisa Paisa: Count the change at a desi shop; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Paisa Paisa (change) in under two seconds.
+scoring: Paisa Paisa points grow with each good move or correct answer. A money
+  maths game. Work out how much change you get from a rupee note and pick the
+  right answer. The local best for Paisa Paisa is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 6
+    change: 'Paisa Paisa · change · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 12
+    change: 'Paisa Paisa · change · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 18
+    change: 'Paisa Paisa · change · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 24
+    change: 'Paisa Paisa · change · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 30
+    change: 'Paisa Paisa · change · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 36
+    change: 'Paisa Paisa · change · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 42
+    change: 'Paisa Paisa · change · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 48
+    change: 'Paisa Paisa · change · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 54
+    change: 'Paisa Paisa · change · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 60
+    change: 'Paisa Paisa · change · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 60
+firstMinuteHook: 'Paisa Paisa opens with “Count the change at a desi shop”.
+  Solve the question and tap the right answer. You have three lives and a short
+  timer. Rules: Default rules and controls. in India.'
+uniqueMechanic: 'Paisa Paisa is a bazaar maths game in India using change rules
+  (Default rules and controls.). Rules: Default rules and controls. in India.'
+theme: 'Paisa Paisa: India; numbers motif; Count the change at a desi shop;
+  puzzle; tags indian, pattern, short-session, single-player, casual,
+  challenging.'
+renderer:
+  primary: canvas2d
+  reason: Paisa Paisa uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Paisa Paisa uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Paisa Paisa has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Paisa
+    Paisa.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Paisa Paisa.
+originalAssets:
+  - All code, text, and vector art for Paisa Paisa are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

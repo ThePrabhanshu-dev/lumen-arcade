@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "59PQ5S6MVB8SEN9ST1MCVG854R",
+  "slug": "antakshari",
+  "title": "Antakshari",
+  "subtitle": "The film-title word chain",
+  "summary": "A solo Antakshari round using Indian film titles. Pick a title that starts with the last letter of the title on screen and keep the chain alive.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "chain"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a title that starts with the last letter of the title shown. Keep the chain going. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/antakshari.avif",
+    "webp": "/thumbs/antakshari.webp",
+    "jpeg": "/thumbs/antakshari.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Antakshari game card with chain artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "467d2e4a9ac02ecd0667c8584441f0ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49844, "totalGzipBytes": 49844 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "cd136f57abfb"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "45BXCPSY9SJF8M1BSFKZ03GTR0",
+  "slug": "stapoo",
+  "title": "Stapoo",
+  "subtitle": "Hop the numbered squares",
+  "summary": "A north Indian hopscotch favourite. Tap the numbered squares in order as the marker jumps, and keep your balance to the end.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "street", "memory", "reflex", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "hop"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the numbered squares in the order the marker calls. A wrong square costs a life. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/stapoo.avif",
+    "webp": "/thumbs/stapoo.webp",
+    "jpeg": "/thumbs/stapoo.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Stapoo game card with hop artwork, North India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "7531229a92845acf0673d9098420ccac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49839, "totalGzipBytes": 49839 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "d39c1e5ed763"
+  }
+}

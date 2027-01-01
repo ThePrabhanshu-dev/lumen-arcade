@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "47V98P554NDMTWXSQV6H5EQZB2",
+  "slug": "pambaram",
+  "title": "Pambaram",
+  "subtitle": "The Tamil spinning top",
+  "summary": "The Tamil Nadu spinning-top game. Time your taps to keep the pambaram turning and climb the score ladder.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "street", "timing", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "spin"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Whip when the moving marker is in the gold zone. Each good whip adds spin and points. Three misses end the run."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/pambaram.avif",
+    "webp": "/thumbs/pambaram.webp",
+    "jpeg": "/thumbs/pambaram.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Pambaram game card with top artwork, Tamil Nadu colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "37f10b98b2a42b7f84b55d190450d1ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49842, "totalGzipBytes": 49842 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "fb05a09f9f65"
+  }
+}

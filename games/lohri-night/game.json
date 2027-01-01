@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5G08JVMTDRACYP9P2RMFPN48TE",
+  "slug": "lohri-night",
+  "title": "Lohri Night",
+  "subtitle": "Catch the rewri and popcorn",
+  "summary": "A Lohri arcade game. Catch rewri, popcorn, and warm sparks around the bonfire, and let the ash fall away.",
+  "category": "arcade",
+  "tags": ["indian", "festival", "reflex", "pointer", "score-chase", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "catch"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Move the tray with your finger, mouse, or arrow keys. Catch warm rewri and popcorn, and avoid ash. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/lohri-night.avif",
+    "webp": "/thumbs/lohri-night.webp",
+    "jpeg": "/thumbs/lohri-night.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Lohri Night game card with catch artwork, Punjab colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "66316958b18199ef46f3991b1720c1ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "96419d8126b1"
+  }
+}

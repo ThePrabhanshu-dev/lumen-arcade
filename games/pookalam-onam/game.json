@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5K1EZSDHWH5E9H63Z08JQE9XSK",
+  "slug": "pookalam-onam",
+  "title": "Pookalam",
+  "subtitle": "Lay the flower carpet for Onam",
+  "summary": "An Onam flower-carpet game. Copy the pookalam pattern by tapping petals to cycle their colours.",
+  "category": "puzzle",
+  "tags": ["indian", "festival", "pattern", "color", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "pattern"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a dot to change its colour. Match the pattern shown in the small preview. Complete three patterns before the timer ends."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/pookalam-onam.avif",
+    "webp": "/thumbs/pookalam-onam.webp",
+    "jpeg": "/thumbs/pookalam-onam.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Pookalam game card with pattern artwork, Kerala colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "66390b18904d834f06734c1bc420cd84",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49846, "totalGzipBytes": 49846 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a1f2636933f6"
+  }
+}

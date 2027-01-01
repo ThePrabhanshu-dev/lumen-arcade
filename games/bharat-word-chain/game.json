@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5SKXSKDBX8PS5Q75CPDE63GMSW",
+  "slug": "bharat-word-chain",
+  "title": "Bharat Word Chain",
+  "subtitle": "Cities, foods, and festivals in a chain",
+  "summary": "A word-chain game made of Indian places, dishes, and festivals. Start each new word with the last letter of the old one.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "chain"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a word that starts with the last letter of the word shown. Keep the chain going. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/bharat-word-chain.avif",
+    "webp": "/thumbs/bharat-word-chain.webp",
+    "jpeg": "/thumbs/bharat-word-chain.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bharat Word Chain game card with chain artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "62793b0a93c0589da663d45e4468e4fc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49856, "totalGzipBytes": 49856 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "44ce6b1b4c13"
+  }
+}

@@ -42,6 +42,15 @@ export const TAGS = [
   'short-session',
   'abstract',
   'color',
+  'indian',
+  'traditional',
+  'board',
+  'street',
+  'festival',
+  'word',
+  'quiz',
+  'action',
+  'casual',
 ] as const;
 export type Tag = (typeof TAGS)[number];
 

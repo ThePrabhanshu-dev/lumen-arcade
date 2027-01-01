@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "08ZF638ZNDXNKCTK7P81DCF6AF",
+  "slug": "puli-meka",
+  "title": "Puli Meka",
+  "subtitle": "Goats against tigers in the Telugu country",
+  "summary": "The Andhra and Telangana favourite, rebuilt for touch and keyboard. Three tigers hunt while your goats place, surround, and trap.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "challenging", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["tiger-goats", "three-tigers"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap an empty point to place a goat. After all goats are placed, tap a goat and then a neighbouring empty point. Tigers move after you and can jump over a goat. Lose five goats and the tigers win; trap the tigers to win."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 3,
+  "estimatedSessionMinutes": 4,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/puli-meka.avif",
+    "webp": "/thumbs/puli-meka.webp",
+    "jpeg": "/thumbs/puli-meka.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Puli Meka game card with tiger artwork, Andhra Pradesh & Telangana colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T21:24:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "3771ae8a93c2a2ed4ee2cf08c51384ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "60003c6e1830"
+  }
+}

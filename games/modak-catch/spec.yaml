@@ -1,0 +1,106 @@
+title: Modak Catch
+gameId: modak-catch
+pitch: 'Modak Catch (Maharashtra) — Catch the modaks for Ganesh Chaturthi. A
+  Ganesh Chaturthi arcade game. Catch sweet modaks in your plate and let the
+  chillies fall past. Theme items: modak against chilli. Register: catch.'
+playerVerb: 'Modak Catch: Catch the modaks for Ganesh Chaturthi. Players catch
+  the modaks for ganesh chaturthi in a festival arcade game built for phones and
+  computers.'
+coreLoop: 'A Ganesh Chaturthi arcade game. Catch sweet modaks in your plate and
+  let the chillies fall past. How Modak Catch plays: Move the tray with your
+  finger, mouse, or arrow keys. Catch modaks and avoid chillies. Three lives.
+  Theme items: modak against chilli. Register: catch.'
+controls:
+  keyboard: 'Modak Catch keyboard controls: Move the tray with your finger, mouse,
+    or arrow keys. Catch modaks and avoid chillies. Three lives.'
+  pointer: 'Modak Catch pointer controls: Catch the modaks for Ganesh Chaturthi.
+    Click, drag, or tap the active area.'
+  touch: 'Modak Catch touch controls: Catch the modaks for Ganesh Chaturthi. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Modak Catch.
+winCondition: 'Modak Catch from Maharashtra: score as many points as possible
+  before the timer ends, without losing all lives. Theme items: modak against
+  chilli. Register: catch.'
+failConditions:
+  - Modak Catch ends when its lives run out or its timer reaches zero.
+  - 'Modak Catch: Catch the modaks for Ganesh Chaturthi; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Modak Catch (catch) in under two seconds.
+scoring: Modak Catch points grow with each good move or correct answer. A Ganesh
+  Chaturthi arcade game. Catch sweet modaks in your plate and let the chillies
+  fall past. The local best for Modak Catch is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 5
+    change: 'Modak Catch · catch · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 9
+    change: 'Modak Catch · catch · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 14
+    change: 'Modak Catch · catch · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 18
+    change: 'Modak Catch · catch · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 23
+    change: 'Modak Catch · catch · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 27
+    change: 'Modak Catch · catch · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 32
+    change: 'Modak Catch · catch · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 36
+    change: 'Modak Catch · catch · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 41
+    change: 'Modak Catch · catch · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 45
+    change: 'Modak Catch · catch · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 45
+firstMinuteHook: 'Modak Catch opens with “Catch the modaks for Ganesh
+  Chaturthi”. Move the tray with your finger, mouse, or arrow keys. Catch modaks
+  and avoid chillies. Three lives. Theme items: modak against chilli. Register:
+  catch.'
+uniqueMechanic: 'Modak Catch is a festival arcade game in Maharashtra using
+  catch rules (good=modak, bad=chilli). Theme items: modak against chilli.
+  Register: catch.'
+theme: 'Modak Catch: Maharashtra; catch motif; Catch the modaks for Ganesh
+  Chaturthi; arcade; tags indian, festival, reflex, pointer, score-chase,
+  short-session.'
+renderer:
+  primary: canvas2d
+  reason: Modak Catch uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Modak Catch uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Modak Catch has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Modak
+    Catch.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Modak Catch.
+originalAssets:
+  - All code, text, and vector art for Modak Catch are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

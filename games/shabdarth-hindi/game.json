@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1Z99QTCQBRE9RGBJVWQ7ECH1GR",
+  "slug": "shabdarth-hindi",
+  "title": "Shabdarth",
+  "subtitle": "Hindi words and their English meanings",
+  "summary": "A vocabulary game. Read the Hindi word and its Roman spelling, then pick the English meaning from four options.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "meaning"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Read the Hindi word and tap its English meaning. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/shabdarth-hindi.avif",
+    "webp": "/thumbs/shabdarth-hindi.webp",
+    "jpeg": "/thumbs/shabdarth-hindi.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Shabdarth game card with word artwork, Hindi belt colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "6771034bb2457b2d6763cb591425d58c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49846, "totalGzipBytes": 49846 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "22351fa851b0"
+  }
+}

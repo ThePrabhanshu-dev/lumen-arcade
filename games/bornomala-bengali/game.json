@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1QTB53385V68MV3Y46MDK9EVSP",
+  "slug": "bornomala-bengali",
+  "title": "Bornomala Bengali",
+  "subtitle": "Bengali letters and first words",
+  "summary": "A Bengali letter game. See the letter, then pick the matching word from four options.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/bornomala-bengali.avif",
+    "webp": "/thumbs/bornomala-bengali.webp",
+    "jpeg": "/thumbs/bornomala-bengali.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bornomala Bengali game card with word artwork, West Bengal colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "72313aca8811098f0f70ed390441958c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49854, "totalGzipBytes": 49854 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "5299db0c9b6a"
+  }
+}

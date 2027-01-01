@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2MBZRM2NX2AB0BCHYFCK5GS5RA",
+  "slug": "chenne-mane",
+  "title": "Chenne Mane",
+  "subtitle": "A six-pit Karnataka classic",
+  "summary": "A compact six-pit version of the Karnataka sowing game. Fewer pits mean faster captures and a tighter race for stones.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "pattern", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["mancala", "six-pits"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap a pit in your bottom row to sow its stones around the board. If the last stone lands in one of your empty pits, you capture the stones opposite. Finish with more stones than the computer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/chenne-mane.avif",
+    "webp": "/thumbs/chenne-mane.webp",
+    "jpeg": "/thumbs/chenne-mane.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Chenne Mane game card with mancala artwork, Karnataka colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "663122cb82c450a50ef149098421c6aa",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "e5eae0eb2143"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "33RJWW3T7ATZYQH180EEAE345W",
+  "slug": "lattu",
+  "title": "Lattu",
+  "subtitle": "Keep the spinning top alive",
+  "summary": "The north Indian spinning-top game. Tap at the right moment to whip the lattu back up to speed and keep it spinning.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "street", "timing", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "spin"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Whip when the moving marker is in the gold zone. Each good whip adds spin and points. Three misses end the run."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/lattu.avif",
+    "webp": "/thumbs/lattu.webp",
+    "jpeg": "/thumbs/lattu.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Lattu game card with top artwork, North India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "37610b1b92250d7f0e95cd190461d4cc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49840, "totalGzipBytes": 49840 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "cdf6cf860a58"
+  }
+}

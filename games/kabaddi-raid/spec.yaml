@@ -1,0 +1,112 @@
+title: Kabaddi Raid
+gameId: kabaddi-raid
+pitch: 'Kabaddi Raid (India) — Hold your breath, raid, and return. A one-player
+  Kabaddi raid. Hold to chant and cross into the rival half, grab glowing raid
+  points, dodge defenders, and return to your line to bank the score. Rules:
+  Default rules and controls. in India.'
+playerVerb: 'Kabaddi Raid: Hold your breath, raid, and return. Players hold your
+  breath, raid, and return in a street and playground game built for phones and
+  computers.'
+coreLoop: 'A one-player Kabaddi raid. Hold to chant and cross into the rival
+  half, grab glowing raid points, dodge defenders, and return to your line to
+  bank the score. How Kabaddi Raid plays: Hold anywhere on the field or hold
+  Space to raid forward. Drag or use arrow keys to move sideways. Collect
+  glowing points, dodge defenders, and release to retreat. Return to the bottom
+  line to bank your raid. Rules: Default rules and controls. in India.'
+controls:
+  keyboard: 'Kabaddi Raid keyboard controls: Hold anywhere on the field or hold
+    Space to raid forward. Drag or use arrow keys to move sideways. Collect
+    glowing points, dodge defenders, and release to retreat. Return to the
+    bottom line to bank your raid.'
+  pointer: 'Kabaddi Raid pointer controls: Hold your breath, raid, and return.
+    Click, drag, or tap the active area.'
+  touch: 'Kabaddi Raid touch controls: Hold your breath, raid, and return. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Kabaddi Raid.
+winCondition: 'Kabaddi Raid from India: score as many points as possible before
+  the timer ends, without losing all lives. Rules: Default rules and controls.
+  in India.'
+failConditions:
+  - Kabaddi Raid ends when its lives run out or its timer reaches zero.
+  - 'Kabaddi Raid: Hold your breath, raid, and return; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Kabaddi Raid (raid) in under two seconds.
+scoring: Kabaddi Raid points grow with each good move or correct answer. A
+  one-player Kabaddi raid. Hold to chant and cross into the rival half, grab
+  glowing raid points, dodge defenders, and return to your line to bank the
+  score. The local best for Kabaddi Raid is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 5
+    change: 'Kabaddi Raid · raid · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 9
+    change: 'Kabaddi Raid · raid · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 14
+    change: 'Kabaddi Raid · raid · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 18
+    change: 'Kabaddi Raid · raid · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 23
+    change: 'Kabaddi Raid · raid · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 27
+    change: 'Kabaddi Raid · raid · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 32
+    change: 'Kabaddi Raid · raid · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 36
+    change: 'Kabaddi Raid · raid · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 41
+    change: 'Kabaddi Raid · raid · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 45
+    change: 'Kabaddi Raid · raid · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 45
+firstMinuteHook: 'Kabaddi Raid opens with “Hold your breath, raid, and return”.
+  Hold anywhere on the field or hold Space to raid forward. Drag or use arrow
+  keys to move sideways. Collect glowing points, dodge defenders, and release to
+  retreat. Return to the bottom line to bank your raid. Rules: Default rules and
+  controls. in India.'
+uniqueMechanic: 'Kabaddi Raid is a street and playground game in India using
+  raid rules (Default rules and controls.). Rules: Default rules and controls.
+  in India.'
+theme: 'Kabaddi Raid: India; kabaddi motif; Hold your breath, raid, and return;
+  action; tags indian, traditional, street, action, timing, score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Kabaddi Raid uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Kabaddi Raid uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Kabaddi Raid has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Kabaddi
+    Raid.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Kabaddi Raid.
+originalAssets:
+  - All code, text, and vector art for Kabaddi Raid are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

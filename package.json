@@ -11,7 +11,8 @@
   "scripts": {
     "dev": "corepack pnpm --filter @lumen/portal dev",
     "dev:admin": "corepack pnpm --filter @lumen/admin dev",
-    "build": "corepack pnpm --filter \"./games/*\" --workspace-concurrency=1 run build && corepack pnpm --filter @lumen/portal build && corepack pnpm headers && corepack pnpm --filter @lumen/admin build",
+    "build:desi": "tsx scripts/build-desi-games.ts",
+    "build": "corepack pnpm build:desi && corepack pnpm --filter \"./games/*\" --workspace-concurrency=1 run build && corepack pnpm --filter @lumen/portal build && corepack pnpm headers && corepack pnpm --filter @lumen/admin build",
     "typecheck": "corepack pnpm -r --if-present run typecheck && tsc -p scripts/tsconfig.json",
     "test": "corepack pnpm -r --if-present run test && corepack pnpm test:pipeline",
     "lint": "eslint .",

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "4V5ZA0QZ7SMJYH2B18GVB8PM4K",
+  "slug": "moksha-patam",
+  "title": "Moksha Patam",
+  "subtitle": "The original ladder of virtues",
+  "summary": "The ancient Indian board that became Snakes and Ladders. Climb the ladders of good conduct and slide down the snakes of bad habits to reach the goal.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "board", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["snakes", "eight-by-eight"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Roll or Space to roll the die. Ladders lift your token and snakes drop it. The first token to reach the final square wins."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/moksha-patam.avif",
+    "webp": "/thumbs/moksha-patam.webp",
+    "jpeg": "/thumbs/moksha-patam.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Moksha Patam game card with snakes artwork, Bihar colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "36312b8892808bfd2e71d41b4411f30c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "9214fbed5f21"
+  }
+}

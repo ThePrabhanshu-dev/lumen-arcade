@@ -1,0 +1,114 @@
+title: Carrom Classic
+gameId: carrom-classic
+pitch: 'Carrom Classic (India) — A bigger break with more coins. A fuller carrom
+  board with more coins and one extra shot. Plan each flick and keep the striker
+  out of the pockets. Twelve coins and seven shots: a packed board rewards soft
+  angles and patient pocket shots. Rules: mode=carrom, coins=12, shots=7,
+  queen=false in India.'
+playerVerb: 'Carrom Classic: A bigger break with more coins. Players a bigger
+  break with more coins in a flick-and-aim physics game built for phones and
+  computers.'
+coreLoop: 'A fuller carrom board with more coins and one extra shot. Plan each
+  flick and keep the striker out of the pockets. How Carrom Classic plays: Drag
+  from the striker toward your target and release to shoot. Pocket coins and
+  avoid pocketing the striker. You have a fixed number of shots. Twelve coins
+  and seven shots: a packed board rewards soft angles and patient pocket shots.
+  Rules: mode=carrom, coins=12, shots=7, queen=false in India.'
+controls:
+  keyboard: 'Carrom Classic keyboard controls: Drag from the striker toward your
+    target and release to shoot. Pocket coins and avoid pocketing the striker.
+    You have a fixed number of shots.'
+  pointer: 'Carrom Classic pointer controls: A bigger break with more coins.
+    Click, drag, or tap the active area.'
+  touch: 'Carrom Classic touch controls: A bigger break with more coins. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Carrom Classic.
+winCondition: 'Carrom Classic from India: score as many points as possible
+  before the shots or throws run out. Twelve coins and seven shots: a packed
+  board rewards soft angles and patient pocket shots. Rules: mode=carrom,
+  coins=12, shots=7, queen=false in India.'
+failConditions:
+  - Carrom Classic ends when its lives run out or its timer reaches zero.
+  - 'Carrom Classic: A bigger break with more coins; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Carrom Classic (carrom) in under two seconds.
+scoring: Carrom Classic points grow with each good move or correct answer. A
+  fuller carrom board with more coins and one extra shot. Plan each flick and
+  keep the striker out of the pockets. The local best for Carrom Classic is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Carrom Classic · carrom · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Carrom Classic · carrom · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Carrom Classic · carrom · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Carrom Classic · carrom · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Carrom Classic · carrom · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Carrom Classic · carrom · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Carrom Classic · carrom · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Carrom Classic · carrom · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Carrom Classic · carrom · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Carrom Classic · carrom · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: 'Carrom Classic opens with “A bigger break with more coins”.
+  Drag from the striker toward your target and release to shoot. Pocket coins
+  and avoid pocketing the striker. You have a fixed number of shots. Twelve
+  coins and seven shots: a packed board rewards soft angles and patient pocket
+  shots. Rules: mode=carrom, coins=12, shots=7, queen=false in India.'
+uniqueMechanic: 'Carrom Classic is a flick-and-aim physics game in India using
+  carrom rules (mode=carrom, coins=12, shots=7, queen=false). Twelve coins and
+  seven shots: a packed board rewards soft angles and patient pocket shots.
+  Rules: mode=carrom, coins=12, shots=7, queen=false in India.'
+theme: 'Carrom Classic: India; carrom motif; A bigger break with more coins;
+  arcade; tags indian, traditional, board, physics, pointer, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Carrom Classic uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Carrom Classic uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Carrom Classic has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Carrom
+    Classic.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Carrom Classic.
+originalAssets:
+  - All code, text, and vector art for Carrom Classic are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

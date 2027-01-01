@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "6TC2F4DMPP5M94Z6MHWS03VEYY",
+  "slug": "navakankari",
+  "title": "Navakankari",
+  "subtitle": "Nine pieces, three squares, one mill",
+  "summary": "A digital Navakankari board, the Indian nine men’s morris game. Place nine pieces, form mills, and take your opponent down to two.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "challenging", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["morris", "nine-pieces"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Place your pieces, then move them along a line to a neighbouring empty point. Three of your pieces in a line form a mill: remove one enemy piece. Leave your opponent with fewer than three pieces or no legal move to win."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 3,
+  "estimatedSessionMinutes": 4,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/navakankari.avif",
+    "webp": "/thumbs/navakankari.webp",
+    "jpeg": "/thumbs/navakankari.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Navakankari game card with morris artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "323508c89bd689df0af1595f8477c484",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49846, "totalGzipBytes": 49846 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "fe6ca31b3ed3"
+  }
+}

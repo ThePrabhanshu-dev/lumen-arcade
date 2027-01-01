@@ -1,0 +1,115 @@
+title: Navakankari Four
+gameId: navakankari-four
+pitch: 'Navakankari Four (India) — A quick four-piece mill duel. A lightning
+  variant of Navakankari with four pieces each. Every move matters because one
+  mill can end the game. A four-piece lightning duel: place four pieces, form
+  one mill, and finish fast. Rules: pieces=4 in India.'
+playerVerb: 'Navakankari Four: A quick four-piece mill duel. Players a quick
+  four-piece mill duel in a mill-and-piece board game built for phones and
+  computers.'
+coreLoop: 'A lightning variant of Navakankari with four pieces each. Every move
+  matters because one mill can end the game. How Navakankari Four plays: Place
+  your pieces, then move them along a line to a neighbouring empty point. Three
+  of your pieces in a line form a mill: remove one enemy piece. Leave your
+  opponent with fewer than three pieces or no legal move to win. A four-piece
+  lightning duel: place four pieces, form one mill, and finish fast. Rules:
+  pieces=4 in India.'
+controls:
+  keyboard: 'Navakankari Four keyboard controls: Place your pieces, then move them
+    along a line to a neighbouring empty point. Three of your pieces in a line
+    form a mill: remove one enemy piece. Leave your opponent with fewer than
+    three pieces or no legal move to win.'
+  pointer: 'Navakankari Four pointer controls: A quick four-piece mill duel.
+    Click, drag, or tap the active area.'
+  touch: 'Navakankari Four touch controls: A quick four-piece mill duel. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Navakankari Four.
+winCondition: 'Navakankari Four from India: take the computer down to two pieces
+  or leave it with no legal move. A four-piece lightning duel: place four
+  pieces, form one mill, and finish fast. Rules: pieces=4 in India.'
+failConditions:
+  - Navakankari Four ends when its lives run out or its timer reaches zero.
+  - 'Navakankari Four: A quick four-piece mill duel; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Navakankari Four (four-pieces) in under two seconds.
+scoring: Navakankari Four points grow with each good move or correct answer. A
+  lightning variant of Navakankari with four pieces each. Every move matters
+  because one mill can end the game. The local best for Navakankari Four is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 27
+    change: 'Navakankari Four · four-pieces · step 1: The opening gives a clear
+      first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 54
+    change: 'Navakankari Four · four-pieces · step 2: A second choice appears and
+      the player starts to plan one step ahead.'
+  - level: 3
+    second: 81
+    change: 'Navakankari Four · four-pieces · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 108
+    change: 'Navakankari Four · four-pieces · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 135
+    change: 'Navakankari Four · four-pieces · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 162
+    change: 'Navakankari Four · four-pieces · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 189
+    change: 'Navakankari Four · four-pieces · step 7: The pressure grows and the
+      game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 216
+    change: 'Navakankari Four · four-pieces · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 243
+    change: 'Navakankari Four · four-pieces · step 9: One mistake can end a good
+      run, so focus matters more than speed.'
+  - level: 10
+    second: 270
+    change: 'Navakankari Four · four-pieces · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 270
+firstMinuteHook: 'Navakankari Four opens with “A quick four-piece mill duel”.
+  Place your pieces, then move them along a line to a neighbouring empty point.
+  Three of your pieces in a line form a mill: remove one enemy piece. Leave your
+  opponent with fewer than three pieces or no legal move to win. A four-piece
+  lightning duel: place four pieces, form one mill, and finish fast. Rules:
+  pieces=4 in India.'
+uniqueMechanic: 'Navakankari Four is a mill-and-piece board game in India using
+  four-pieces rules (pieces=4). A four-piece lightning duel: place four pieces,
+  form one mill, and finish fast. Rules: pieces=4 in India.'
+theme: 'Navakankari Four: India; morris motif; A quick four-piece mill duel;
+  strategy; tags indian, traditional, board, strategy, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Navakankari Four uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Navakankari Four uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Navakankari Four has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Navakankari Four.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Navakankari Four.
+originalAssets:
+  - All code, text, and vector art for Navakankari Four are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

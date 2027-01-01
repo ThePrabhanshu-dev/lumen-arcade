@@ -1,0 +1,107 @@
+title: Diya Lights
+gameId: diya-lights
+pitch: 'Diya Lights (India) — Catch the diyas, let the wind pass. A Diwali
+  arcade game. Slide your tray to catch glowing diyas and avoid gusts of wind.
+  Three lives and forty-five seconds. Theme items: diya against wind. Register:
+  catch.'
+playerVerb: 'Diya Lights: Catch the diyas, let the wind pass. Players catch the
+  diyas, let the wind pass in a festival arcade game built for phones and
+  computers.'
+coreLoop: 'A Diwali arcade game. Slide your tray to catch glowing diyas and
+  avoid gusts of wind. Three lives and forty-five seconds. How Diya Lights
+  plays: Move the tray with your finger, mouse, or arrow keys. Catch glowing
+  diyas and avoid dark gusts. Three lives. Theme items: diya against wind.
+  Register: catch.'
+controls:
+  keyboard: 'Diya Lights keyboard controls: Move the tray with your finger, mouse,
+    or arrow keys. Catch glowing diyas and avoid dark gusts. Three lives.'
+  pointer: 'Diya Lights pointer controls: Catch the diyas, let the wind pass.
+    Click, drag, or tap the active area.'
+  touch: 'Diya Lights touch controls: Catch the diyas, let the wind pass. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Diya Lights.
+winCondition: 'Diya Lights from India: score as many points as possible before
+  the timer ends, without losing all lives. Theme items: diya against wind.
+  Register: catch.'
+failConditions:
+  - Diya Lights ends when its lives run out or its timer reaches zero.
+  - 'Diya Lights: Catch the diyas, let the wind pass; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Diya Lights (catch) in under two seconds.
+scoring: Diya Lights points grow with each good move or correct answer. A Diwali
+  arcade game. Slide your tray to catch glowing diyas and avoid gusts of wind.
+  Three lives and forty-five seconds. The local best for Diya Lights is kept on
+  this device.
+difficultyCurve:
+  - level: 1
+    second: 5
+    change: 'Diya Lights · catch · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 9
+    change: 'Diya Lights · catch · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 14
+    change: 'Diya Lights · catch · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 18
+    change: 'Diya Lights · catch · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 23
+    change: 'Diya Lights · catch · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 27
+    change: 'Diya Lights · catch · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 32
+    change: 'Diya Lights · catch · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 36
+    change: 'Diya Lights · catch · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 41
+    change: 'Diya Lights · catch · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 45
+    change: 'Diya Lights · catch · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 45
+firstMinuteHook: 'Diya Lights opens with “Catch the diyas, let the wind pass”.
+  Move the tray with your finger, mouse, or arrow keys. Catch glowing diyas and
+  avoid dark gusts. Three lives. Theme items: diya against wind. Register:
+  catch.'
+uniqueMechanic: 'Diya Lights is a festival arcade game in India using catch
+  rules (good=diya, bad=wind). Theme items: diya against wind. Register: catch.'
+theme: 'Diya Lights: India; catch motif; Catch the diyas, let the wind pass;
+  arcade; tags indian, festival, reflex, pointer, score-chase, short-session.'
+renderer:
+  primary: canvas2d
+  reason: Diya Lights uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Diya Lights uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Diya Lights has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Diya
+    Lights.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Diya Lights.
+originalAssets:
+  - All code, text, and vector art for Diya Lights are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

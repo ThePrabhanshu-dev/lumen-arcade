@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2SHX3F10R1QDEKX8DE9VNGCQQ6",
+  "slug": "sack-race",
+  "title": "Bori Daud",
+  "subtitle": "Hop to the finish in a sack",
+  "summary": "The school-sports sack race. Alternate left and right taps to hop down the track and beat the rival runner to the line.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "timing", "one-button", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "sprint"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the left and right buttons in turn, or alternate the left and right arrow keys, to hop forward. Reach the finish line before the rival. First to two races wins."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/sack-race.avif",
+    "webp": "/thumbs/sack-race.webp",
+    "jpeg": "/thumbs/sack-race.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bori Daud game card with sack artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "66612f8a9304c8630ff7ec0b0421d58e",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "72581b75caed"
+  }
+}

@@ -1,0 +1,105 @@
+title: Spice Pairs
+gameId: memory-spices
+pitch: 'Spice Pairs (India) — Match the spices of an Indian kitchen. A memory
+  game with six kitchen spices: haldi, mirchi, elaichi, laung, dalchini, and
+  jeera. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera.'
+playerVerb: 'Spice Pairs: Match the spices of an Indian kitchen. Players match
+  the spices of an indian kitchen in a memory-pairs game built for phones and
+  computers.'
+coreLoop: 'A memory game with six kitchen spices: haldi, mirchi, elaichi, laung,
+  dalchini, and jeera. How Spice Pairs plays: Tap two cards to turn them over.
+  Match every pair with as few moves as you can. Pairs: ✹ Haldi, ◈ Mirchi, ✦
+  Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera.'
+controls:
+  keyboard: 'Spice Pairs keyboard controls: Tap two cards to turn them over. Match
+    every pair with as few moves as you can.'
+  pointer: 'Spice Pairs pointer controls: Match the spices of an Indian kitchen.
+    Click, drag, or tap the active area.'
+  touch: 'Spice Pairs touch controls: Match the spices of an Indian kitchen. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Spice Pairs.
+winCondition: 'Spice Pairs from India: match every pair on the board with as few
+  moves as possible. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳
+  Jeera.'
+failConditions:
+  - Spice Pairs ends when its lives run out or its timer reaches zero.
+  - 'Spice Pairs: Match the spices of an Indian kitchen; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Spice Pairs (spices) in under two seconds.
+scoring: 'Spice Pairs points grow with each good move or correct answer. A
+  memory game with six kitchen spices: haldi, mirchi, elaichi, laung, dalchini,
+  and jeera. The local best for Spice Pairs is kept on this device.'
+difficultyCurve:
+  - level: 1
+    second: 27
+    change: 'Spice Pairs · spices · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 54
+    change: 'Spice Pairs · spices · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 81
+    change: 'Spice Pairs · spices · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 108
+    change: 'Spice Pairs · spices · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 135
+    change: 'Spice Pairs · spices · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 162
+    change: 'Spice Pairs · spices · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 189
+    change: 'Spice Pairs · spices · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 216
+    change: 'Spice Pairs · spices · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 243
+    change: 'Spice Pairs · spices · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 270
+    change: 'Spice Pairs · spices · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 270
+firstMinuteHook: 'Spice Pairs opens with “Match the spices of an Indian
+  kitchen”. Tap two cards to turn them over. Match every pair with as few moves
+  as you can. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳
+  Jeera.'
+uniqueMechanic: 'Spice Pairs is a memory-pairs game in India using spices rules
+  (Default rules and controls.). Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬
+  Dalchini, ✳ Jeera.'
+theme: 'Spice Pairs: India; memory motif; Match the spices of an Indian kitchen;
+  puzzle; tags indian, memory, pattern, relaxing, short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Spice Pairs uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Spice Pairs uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Spice Pairs has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Spice
+    Pairs.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Spice Pairs.
+originalAssets:
+  - All code, text, and vector art for Spice Pairs are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

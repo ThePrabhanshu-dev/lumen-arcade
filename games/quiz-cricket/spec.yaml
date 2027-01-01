@@ -1,0 +1,111 @@
+title: Cricket in India
+gameId: quiz-cricket
+pitch: 'Cricket in India (India) — World Cups, records, and legends. A cricket
+  quiz for Indian fans. Six questions on World Cup wins, captains, and famous
+  records. Sample question: Who captained India to its first Cricket World Cup
+  win in 1983? Answer: Kapil Dev. Kapil Dev led India to the 1983 World Cup.'
+playerVerb: 'Cricket in India: World Cups, records, and legends. Players world
+  cups, records, and legends in a India quiz game built for phones and
+  computers.'
+coreLoop: 'A cricket quiz for Indian fans. Six questions on World Cup wins,
+  captains, and famous records. How Cricket in India plays: Tap the right
+  answer. You have three lives and a short timer. A short fact appears after
+  each answer. Sample question: Who captained India to its first Cricket World
+  Cup win in 1983? Answer: Kapil Dev. Kapil Dev led India to the 1983 World
+  Cup.'
+controls:
+  keyboard: 'Cricket in India keyboard controls: Tap the right answer. You have
+    three lives and a short timer. A short fact appears after each answer.'
+  pointer: 'Cricket in India pointer controls: World Cups, records, and legends.
+    Click, drag, or tap the active area.'
+  touch: 'Cricket in India touch controls: World Cups, records, and legends. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Cricket in India.
+winCondition: 'Cricket in India from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Sample question: Who
+  captained India to its first Cricket World Cup win in 1983? Answer: Kapil Dev.
+  Kapil Dev led India to the 1983 World Cup.'
+failConditions:
+  - Cricket in India ends when its lives run out or its timer reaches zero.
+  - 'Cricket in India: World Cups, records, and legends; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Cricket in India (cricket) in under two seconds.
+scoring: Cricket in India points grow with each good move or correct answer. A
+  cricket quiz for Indian fans. Six questions on World Cup wins, captains, and
+  famous records. The local best for Cricket in India is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Cricket in India · cricket · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Cricket in India · cricket · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Cricket in India · cricket · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Cricket in India · cricket · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Cricket in India · cricket · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Cricket in India · cricket · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Cricket in India · cricket · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Cricket in India · cricket · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Cricket in India · cricket · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Cricket in India · cricket · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Cricket in India opens with “World Cups, records, and
+  legends”. Tap the right answer. You have three lives and a short timer. A
+  short fact appears after each answer. Sample question: Who captained India to
+  its first Cricket World Cup win in 1983? Answer: Kapil Dev. Kapil Dev led
+  India to the 1983 World Cup.'
+uniqueMechanic: 'Cricket in India is a India quiz game in India using cricket
+  rules (Default rules and controls.). Sample question: Who captained India to
+  its first Cricket World Cup win in 1983? Answer: Kapil Dev. Kapil Dev led
+  India to the 1983 World Cup.'
+theme: 'Cricket in India: India; quiz motif; World Cups, records, and legends;
+  puzzle; tags indian, quiz, memory, short-session, single-player, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Cricket in India uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Cricket in India uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Cricket in India has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Cricket
+    in India.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Cricket in India.
+originalAssets:
+  - All code, text, and vector art for Cricket in India are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

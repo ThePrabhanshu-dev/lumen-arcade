@@ -1,0 +1,118 @@
+title: Kancha Ring
+gameId: kancha-ring
+pitch: 'Kancha Ring (India) — A crowded ring of marbles. A bigger kancha ring
+  with twelve target marbles. One good flick can scatter several marbles and
+  pile up the points. Twelve target marbles and six flicks: hit the outer edge
+  hard and watch the crowded ring spill. The wider circle gives more targets but
+  also more ways to waste a flick, so pick a lane before you shoot. Rules:
+  mode=marbles, targets=12, shots=6 in India.'
+playerVerb: 'Kancha Ring: A crowded ring of marbles. Players a crowded ring of
+  marbles in a flick-and-aim physics game built for phones and computers.'
+coreLoop: 'A bigger kancha ring with twelve target marbles. One good flick can
+  scatter several marbles and pile up the points. How Kancha Ring plays: Drag
+  from your marble toward a target and release to flick. Knock target marbles
+  out of the ring with your limited shots. Twelve target marbles and six flicks:
+  hit the outer edge hard and watch the crowded ring spill. The wider circle
+  gives more targets but also more ways to waste a flick, so pick a lane before
+  you shoot. Rules: mode=marbles, targets=12, shots=6 in India.'
+controls:
+  keyboard: 'Kancha Ring keyboard controls: Drag from your marble toward a target
+    and release to flick. Knock target marbles out of the ring with your limited
+    shots.'
+  pointer: 'Kancha Ring pointer controls: A crowded ring of marbles. Click, drag,
+    or tap the active area.'
+  touch: 'Kancha Ring touch controls: A crowded ring of marbles. Large targets fit
+    a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Kancha Ring.
+winCondition: 'Kancha Ring from India: score as many points as possible before
+  the shots or throws run out. Twelve target marbles and six flicks: hit the
+  outer edge hard and watch the crowded ring spill. The wider circle gives more
+  targets but also more ways to waste a flick, so pick a lane before you shoot.
+  Rules: mode=marbles, targets=12, shots=6 in India.'
+failConditions:
+  - Kancha Ring ends when its lives run out or its timer reaches zero.
+  - 'Kancha Ring: A crowded ring of marbles; a wrong move costs a life or a turn
+    where the rules allow.'
+  - Restart resets Kancha Ring (marbles) in under two seconds.
+scoring: Kancha Ring points grow with each good move or correct answer. A bigger
+  kancha ring with twelve target marbles. One good flick can scatter several
+  marbles and pile up the points. The local best for Kancha Ring is kept on this
+  device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Kancha Ring · marbles · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Kancha Ring · marbles · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Kancha Ring · marbles · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Kancha Ring · marbles · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Kancha Ring · marbles · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Kancha Ring · marbles · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Kancha Ring · marbles · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Kancha Ring · marbles · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Kancha Ring · marbles · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Kancha Ring · marbles · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: 'Kancha Ring opens with “A crowded ring of marbles”. Drag from
+  your marble toward a target and release to flick. Knock target marbles out of
+  the ring with your limited shots. Twelve target marbles and six flicks: hit
+  the outer edge hard and watch the crowded ring spill. The wider circle gives
+  more targets but also more ways to waste a flick, so pick a lane before you
+  shoot. Rules: mode=marbles, targets=12, shots=6 in India.'
+uniqueMechanic: 'Kancha Ring is a flick-and-aim physics game in India using
+  marbles rules (mode=marbles, targets=12, shots=6). Twelve target marbles and
+  six flicks: hit the outer edge hard and watch the crowded ring spill. The
+  wider circle gives more targets but also more ways to waste a flick, so pick a
+  lane before you shoot. Rules: mode=marbles, targets=12, shots=6 in India.'
+theme: 'Kancha Ring: India; marbles motif; A crowded ring of marbles; arcade;
+  tags indian, traditional, street, physics, pointer, score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Kancha Ring uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Kancha Ring uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Kancha Ring has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Kancha
+    Ring.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Kancha Ring.
+originalAssets:
+  - All code, text, and vector art for Kancha Ring are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

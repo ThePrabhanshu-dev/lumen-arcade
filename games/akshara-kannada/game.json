@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "7WBXBYJ4YG7AM4GGJRA7YQ9K9V",
+  "slug": "akshara-kannada",
+  "title": "Akshara Kannada",
+  "subtitle": "Kannada letters, one tap at a time",
+  "summary": "A Kannada word game. Read the big letter and choose the word that starts with it.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/akshara-kannada.avif",
+    "webp": "/thumbs/akshara-kannada.webp",
+    "jpeg": "/thumbs/akshara-kannada.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Akshara Kannada game card with word artwork, Karnataka colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "632c0a9a9ac0ac2d0ee6cf192441c48e",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "94d754a9ff1a"
+  }
+}

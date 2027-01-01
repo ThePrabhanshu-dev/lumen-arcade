@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1RCRWK9H0847QMTE6MXFHGGATV",
+  "slug": "kite-flying",
+  "title": "Patang",
+  "subtitle": "Fly your kite in the Sankranti sky",
+  "summary": "A Makar Sankranti kite-flying game. Steer your patang, collect glowing manjha sparks, and avoid the cutting lines and birds.",
+  "category": "arcade",
+  "tags": ["indian", "traditional", "festival", "action", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "kite"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Drag or use the arrow keys to steer the kite. Hold to climb and release to glide down. Collect glowing sparks and avoid red cutting lines. Three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/kite-flying.avif",
+    "webp": "/thumbs/kite-flying.webp",
+    "jpeg": "/thumbs/kite-flying.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Patang game card with kite artwork, Gujarat & Rajasthan colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:30:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "36352bda8b80c94f4e775d192508c0e6",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49846, "totalGzipBytes": 49846 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "de6a5cc24dcd"
+  }
+}

@@ -1,0 +1,105 @@
+title: Bazaar Hisaab
+gameId: bazaar-hisaab
+pitch: 'Bazaar Hisaab (India) — Mental maths at the Indian market. A market
+  maths game. Work out the cost of vegetables, sweets, and spices in your head
+  and pick the right total. Rules: Default rules and controls. in India.'
+playerVerb: 'Bazaar Hisaab: Mental maths at the Indian market. Players mental
+  maths at the indian market in a bazaar maths game built for phones and
+  computers.'
+coreLoop: 'A market maths game. Work out the cost of vegetables, sweets, and
+  spices in your head and pick the right total. How Bazaar Hisaab plays: Solve
+  the question and tap the right answer. You have three lives and a short timer.
+  Rules: Default rules and controls. in India.'
+controls:
+  keyboard: 'Bazaar Hisaab keyboard controls: Solve the question and tap the right
+    answer. You have three lives and a short timer.'
+  pointer: 'Bazaar Hisaab pointer controls: Mental maths at the Indian market.
+    Click, drag, or tap the active area.'
+  touch: 'Bazaar Hisaab touch controls: Mental maths at the Indian market. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Bazaar Hisaab.
+winCondition: 'Bazaar Hisaab from India: answer eight questions correctly before
+  the timer ends, without losing three lives. Rules: Default rules and controls.
+  in India.'
+failConditions:
+  - Bazaar Hisaab ends when its lives run out or its timer reaches zero.
+  - 'Bazaar Hisaab: Mental maths at the Indian market; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Bazaar Hisaab (shop) in under two seconds.
+scoring: Bazaar Hisaab points grow with each good move or correct answer. A
+  market maths game. Work out the cost of vegetables, sweets, and spices in your
+  head and pick the right total. The local best for Bazaar Hisaab is kept on
+  this device.
+difficultyCurve:
+  - level: 1
+    second: 6
+    change: 'Bazaar Hisaab · shop · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 12
+    change: 'Bazaar Hisaab · shop · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 18
+    change: 'Bazaar Hisaab · shop · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 24
+    change: 'Bazaar Hisaab · shop · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 30
+    change: 'Bazaar Hisaab · shop · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 36
+    change: 'Bazaar Hisaab · shop · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 42
+    change: 'Bazaar Hisaab · shop · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 48
+    change: 'Bazaar Hisaab · shop · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 54
+    change: 'Bazaar Hisaab · shop · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 60
+    change: 'Bazaar Hisaab · shop · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 60
+firstMinuteHook: 'Bazaar Hisaab opens with “Mental maths at the Indian market”.
+  Solve the question and tap the right answer. You have three lives and a short
+  timer. Rules: Default rules and controls. in India.'
+uniqueMechanic: 'Bazaar Hisaab is a bazaar maths game in India using shop rules
+  (Default rules and controls.). Rules: Default rules and controls. in India.'
+theme: 'Bazaar Hisaab: India; numbers motif; Mental maths at the Indian market;
+  puzzle; tags indian, pattern, short-session, single-player, challenging,
+  casual.'
+renderer:
+  primary: canvas2d
+  reason: Bazaar Hisaab uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Bazaar Hisaab uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Bazaar Hisaab has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Bazaar
+    Hisaab.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Bazaar Hisaab.
+originalAssets:
+  - All code, text, and vector art for Bazaar Hisaab are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

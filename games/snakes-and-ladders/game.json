@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0J9WTRAAXG76SET4W1MPWR09ZX",
+  "slug": "snakes-and-ladders",
+  "title": "Snakes and Ladders",
+  "subtitle": "The Indian classic, straight from the source",
+  "summary": "The familiar game with Indian roots. Roll the die, ride the ladders, dodge the snakes, and beat the computer to the final square.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "board", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["snakes", "eight-by-eight"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Roll or Space to roll the die. Ladders lift your token and snakes drop it. The first token to reach the final square wins."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/snakes-and-ladders.avif",
+    "webp": "/thumbs/snakes-and-ladders.webp",
+    "jpeg": "/thumbs/snakes-and-ladders.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Snakes and Ladders game card with snakes artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T20:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "663d1f9ab2008be566f1df1bc421ccac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "f3f1c1d737b7"
+  }
+}

@@ -5,13 +5,17 @@ test.describe('Lumen Arcade portal', () => {
   test('home, catalog, and game page defer the iframe until Play', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Play something');
-    await expect(page.getByRole('link', { name: 'Open Orbit Garden' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Open Carrom' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Mobile games.' })).toBeVisible();
-    await expect(page.locator('#mobile-games .game-card')).toHaveCount(3);
+    await expect(page.locator('#mobile-games .game-card')).toHaveCount(12);
+    await expect(
+      page.getByRole('heading', { name: 'Games from every corner of India.' }),
+    ).toBeVisible();
+    await expect(page.locator('#indian-games .game-card')).toHaveCount(12);
 
     await page.goto('/games/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Every game');
-    await expect(page.locator('.game-card')).toHaveCount(3);
+    await expect(page.locator('.game-card')).toHaveCount(111);
 
     await page
       .getByRole('link', { name: /Prism Tide/ })
@@ -45,12 +49,12 @@ test.describe('Lumen Arcade portal', () => {
     await expect(page.locator('.search-client[data-hydrated="true"]')).toBeVisible();
     const input = page.getByLabel('Search the catalog');
     await input.fill('memory');
-    await expect(page.locator('.search-result')).toHaveCount(1);
-    await expect(page.locator('.search-result')).toContainText('Echo Bloom');
+    expect(await page.locator('.search-result').count()).toBeGreaterThan(1);
+    await expect(page.locator('.search-result', { hasText: 'Echo Bloom' })).toBeVisible();
     await input.fill('zzzz-no-such-game');
     await expect(page.getByRole('heading', { name: 'No games match that search.' })).toBeVisible();
     await page.getByRole('button', { name: 'Clear search' }).click();
-    await expect(page.locator('.search-result')).toHaveCount(3);
+    await expect(page.locator('.search-result')).toHaveCount(111);
   });
 
   test('category route, about page, feed, sitemap, and robots are available', async ({
@@ -59,7 +63,7 @@ test.describe('Lumen Arcade portal', () => {
   }) => {
     await page.goto('/category/puzzle/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Puzzle games');
-    await expect(page.locator('.game-card')).toHaveCount(1);
+    expect(await page.locator('.game-card').count()).toBeGreaterThan(3);
 
     await page.goto('/about/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('small arcade');

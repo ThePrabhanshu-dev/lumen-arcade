@@ -1,0 +1,109 @@
+title: Folk Arts
+gameId: quiz-folk-arts
+pitch: 'Folk Arts (India) — Warli, Madhubani, Pattachitra, and more. A quiz on
+  Indian folk and tribal art. Match six art forms to their home states. Sample
+  question: Warli painting comes from which state? Answer: Maharashtra. Warli
+  painting is a tribal art of Maharashtra.'
+playerVerb: 'Folk Arts: Warli, Madhubani, Pattachitra, and more. Players warli,
+  madhubani, pattachitra, and more in a India quiz game built for phones and
+  computers.'
+coreLoop: 'A quiz on Indian folk and tribal art. Match six art forms to their
+  home states. How Folk Arts plays: Tap the right answer. You have three lives
+  and a short timer. A short fact appears after each answer. Sample question:
+  Warli painting comes from which state? Answer: Maharashtra. Warli painting is
+  a tribal art of Maharashtra.'
+controls:
+  keyboard: 'Folk Arts keyboard controls: Tap the right answer. You have three
+    lives and a short timer. A short fact appears after each answer.'
+  pointer: 'Folk Arts pointer controls: Warli, Madhubani, Pattachitra, and more.
+    Click, drag, or tap the active area.'
+  touch: 'Folk Arts touch controls: Warli, Madhubani, Pattachitra, and more. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Folk Arts.
+winCondition: 'Folk Arts from India: answer as many questions as possible before
+  the timer ends, without losing three lives. Sample question: Warli painting
+  comes from which state? Answer: Maharashtra. Warli painting is a tribal art of
+  Maharashtra.'
+failConditions:
+  - Folk Arts ends when its lives run out or its timer reaches zero.
+  - 'Folk Arts: Warli, Madhubani, Pattachitra, and more; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Folk Arts (folk-arts) in under two seconds.
+scoring: Folk Arts points grow with each good move or correct answer. A quiz on
+  Indian folk and tribal art. Match six art forms to their home states. The
+  local best for Folk Arts is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Folk Arts · folk-arts · step 1: The opening gives a clear first action,
+      a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Folk Arts · folk-arts · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Folk Arts · folk-arts · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Folk Arts · folk-arts · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Folk Arts · folk-arts · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Folk Arts · folk-arts · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Folk Arts · folk-arts · step 7: The pressure grows and the game rewards
+      a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Folk Arts · folk-arts · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Folk Arts · folk-arts · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Folk Arts · folk-arts · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Folk Arts opens with “Warli, Madhubani, Pattachitra, and
+  more”. Tap the right answer. You have three lives and a short timer. A short
+  fact appears after each answer. Sample question: Warli painting comes from
+  which state? Answer: Maharashtra. Warli painting is a tribal art of
+  Maharashtra.'
+uniqueMechanic: 'Folk Arts is a India quiz game in India using folk-arts rules
+  (Default rules and controls.). Sample question: Warli painting comes from
+  which state? Answer: Maharashtra. Warli painting is a tribal art of
+  Maharashtra.'
+theme: 'Folk Arts: India; quiz motif; Warli, Madhubani, Pattachitra, and more;
+  puzzle; tags indian, quiz, memory, short-session, single-player, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Folk Arts uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Folk Arts uses native buttons for its main actions and works with a keyboard.
+  - The HUD in Folk Arts has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Folk
+    Arts.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Folk Arts.
+originalAssets:
+  - All code, text, and vector art for Folk Arts are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

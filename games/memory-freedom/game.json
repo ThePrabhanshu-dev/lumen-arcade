@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "7KZGDXHK1C581YNDB35QC1J4SZ",
+  "slug": "memory-freedom",
+  "title": "Freedom Pairs",
+  "subtitle": "Match the symbols of the freedom struggle",
+  "summary": "A memory game with six freedom-struggle symbols: charkha, patang, lotus, diya, dhol, and Dandi March.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "freedom"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-freedom.avif",
+    "webp": "/thumbs/memory-freedom.webp",
+    "jpeg": "/thumbs/memory-freedom.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Freedom Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "7627abd89bc082274fe3f81b05434504",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "37e36290c1c2"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "61BQXDGTDVABSE0YPHPJFK94AX",
+  "slug": "memory-wildlife",
+  "title": "Wildlife Pairs",
+  "subtitle": "Match India’s wild neighbours",
+  "summary": "A memory-pairs game with six Indian wild animals: tiger, peacock, elephant, cobra, dolphin, and snow leopard.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "wildlife"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-wildlife.avif",
+    "webp": "/thumbs/memory-wildlife.webp",
+    "jpeg": "/thumbs/memory-wildlife.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Wildlife Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76a50ada9ff6dee54645580b1514cee6",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "7c7d5a8c7c4a"
+  }
+}

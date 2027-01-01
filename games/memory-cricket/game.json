@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1MN1HP3BGG0CXH2Z2Z9KMCJQDX",
+  "slug": "memory-cricket",
+  "title": "Cricket Pairs",
+  "subtitle": "Match the cricket kit",
+  "summary": "A memory game with six cricket symbols: bat, ball, wicket, helmet, gloves, and trophy.",
+  "category": "puzzle",
+  "tags": ["indian", "memory", "pattern", "relaxing", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "cricket"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-cricket.avif",
+    "webp": "/thumbs/memory-cricket.webp",
+    "jpeg": "/thumbs/memory-cricket.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Cricket Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "3635ab9a93d00b3706016c1915409c24",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "776bea9c51ab"
+  }
+}

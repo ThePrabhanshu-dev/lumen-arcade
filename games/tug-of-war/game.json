@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "7ND878REP9Z3YZMK3S1P9M2KXM",
+  "slug": "tug-of-war",
+  "title": "Rassa Kashi",
+  "subtitle": "The Indian tug of war",
+  "summary": "A one-player tug of war, known in Hindi as rassa kashi. Alternate left and right pulls to drag the flag past your line before the rival team does.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "timing", "reflex", "one-button"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "tug"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the left and right buttons in turn, or alternate the left and right arrow keys, to pull the rope. Fill the pull meter before the rival does. First to three pulls wins."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/tug-of-war.avif",
+    "webp": "/thumbs/tug-of-war.webp",
+    "jpeg": "/thumbs/tug-of-war.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Rassa Kashi game card with tug artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "34310bcba824807f46a3c91b0460d1ec",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "59b84887047d"
+  }
+}

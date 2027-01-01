@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "37ZR53CN98ZH5V2VHACKZ2ZQFD",
+  "slug": "quiz-festivals",
+  "title": "Festivals of India",
+  "subtitle": "Onam, Bihu, Pongal, and more",
+  "summary": "How well do you know India’s festivals and the states that celebrate them? Six questions with a short fact after each answer.",
+  "category": "puzzle",
+  "tags": ["indian", "festival", "quiz", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["quiz", "festivals"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the right answer. You have three lives and a short timer. A short fact appears after each answer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/quiz-festivals.avif",
+    "webp": "/thumbs/quiz-festivals.webp",
+    "jpeg": "/thumbs/quiz-festivals.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Festivals of India game card with quiz artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:18:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "2439080a92b650cd27e3ca059620f44c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "519db031e576"
+  }
+}

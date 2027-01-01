@@ -43,6 +43,10 @@ export function isMobilePlayable(game: GameManifest): boolean {
   return game.controls.touch && game.orientation !== 'landscape' && game.minViewport.width <= 420;
 }
 
+export function isBharatGame(game: GameManifest): boolean {
+  return game.genre === 'bharat-games';
+}
+
 export function formatDate(iso: string): string {
   return new Intl.DateTimeFormat('en-IN', {
     day: 'numeric',
@@ -59,7 +63,7 @@ export function rendererLabel(renderer: GameManifest['renderer']): string {
     case 'webgl2':
       return 'Raw WebGL2 · GLSL ES 3.00';
     case 'canvas2d':
-      return 'Canvas 2D fallback';
+      return 'Canvas 2D · HTML5';
     case 'webgpu-tsl':
       return 'WebGPU · TSL';
   }

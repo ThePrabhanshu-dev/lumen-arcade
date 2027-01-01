@@ -1,0 +1,107 @@
+title: Space India
+gameId: quiz-space-india
+pitch: 'Space India (India) — Aryabhata to Chandrayaan. A quiz on India’s space
+  journey. Six questions on ISRO missions, people, and milestones. Sample
+  question: What was the name of India’s first satellite? Answer: Aryabhata.
+  Aryabhata was launched in 1975.'
+playerVerb: 'Space India: Aryabhata to Chandrayaan. Players aryabhata to
+  chandrayaan in a India quiz game built for phones and computers.'
+coreLoop: 'A quiz on India’s space journey. Six questions on ISRO missions,
+  people, and milestones. How Space India plays: Tap the right answer. You have
+  three lives and a short timer. A short fact appears after each answer. Sample
+  question: What was the name of India’s first satellite? Answer: Aryabhata.
+  Aryabhata was launched in 1975.'
+controls:
+  keyboard: 'Space India keyboard controls: Tap the right answer. You have three
+    lives and a short timer. A short fact appears after each answer.'
+  pointer: 'Space India pointer controls: Aryabhata to Chandrayaan. Click, drag,
+    or tap the active area.'
+  touch: 'Space India touch controls: Aryabhata to Chandrayaan. Large targets fit
+    a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Space India.
+winCondition: 'Space India from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Sample question: What was
+  the name of India’s first satellite? Answer: Aryabhata. Aryabhata was launched
+  in 1975.'
+failConditions:
+  - Space India ends when its lives run out or its timer reaches zero.
+  - 'Space India: Aryabhata to Chandrayaan; a wrong move costs a life or a turn
+    where the rules allow.'
+  - Restart resets Space India (space-india) in under two seconds.
+scoring: Space India points grow with each good move or correct answer. A quiz
+  on India’s space journey. Six questions on ISRO missions, people, and
+  milestones. The local best for Space India is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Space India · space-india · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Space India · space-india · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Space India · space-india · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Space India · space-india · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Space India · space-india · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Space India · space-india · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Space India · space-india · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Space India · space-india · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Space India · space-india · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Space India · space-india · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Space India opens with “Aryabhata to Chandrayaan”. Tap the
+  right answer. You have three lives and a short timer. A short fact appears
+  after each answer. Sample question: What was the name of India’s first
+  satellite? Answer: Aryabhata. Aryabhata was launched in 1975.'
+uniqueMechanic: 'Space India is a India quiz game in India using space-india
+  rules (Default rules and controls.). Sample question: What was the name of
+  India’s first satellite? Answer: Aryabhata. Aryabhata was launched in 1975.'
+theme: 'Space India: India; quiz motif; Aryabhata to Chandrayaan; puzzle; tags
+  indian, quiz, memory, short-session, single-player, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Space India uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Space India uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Space India has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Space
+    India.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Space India.
+originalAssets:
+  - All code, text, and vector art for Space India are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

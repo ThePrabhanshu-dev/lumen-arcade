@@ -1,0 +1,109 @@
+title: Akshar Hindi
+gameId: akshar-hindi
+pitch: Akshar Hindi (Hindi belt) — Match the letter to the Hindi word. A quick
+  Hindi letter game. See the big Devanagari letter, then pick the word that
+  starts with it. Hindi words include अनार (anaar, pomegranate), आम (aam,
+  mango), इमली (imli, tamarind), ईख (eekh, sugarcane), उल्लू (ullu, owl).
+playerVerb: 'Akshar Hindi: Match the letter to the Hindi word. Players match the
+  letter to the hindi word in a word and letter game built for phones and
+  computers.'
+coreLoop: 'A quick Hindi letter game. See the big Devanagari letter, then pick
+  the word that starts with it. How Akshar Hindi plays: Look at the big letter.
+  Tap the word that begins with that letter. Three lives and a short timer.
+  Hindi words include अनार (anaar, pomegranate), आम (aam, mango), इमली (imli,
+  tamarind), ईख (eekh, sugarcane), उल्लू (ullu, owl).'
+controls:
+  keyboard: 'Akshar Hindi keyboard controls: Look at the big letter. Tap the word
+    that begins with that letter. Three lives and a short timer.'
+  pointer: 'Akshar Hindi pointer controls: Match the letter to the Hindi word.
+    Click, drag, or tap the active area.'
+  touch: 'Akshar Hindi touch controls: Match the letter to the Hindi word. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Akshar Hindi.
+winCondition: 'Akshar Hindi from Hindi belt: answer as many questions as
+  possible before the timer ends, without losing three lives. Hindi words
+  include अनार (anaar, pomegranate), आम (aam, mango), इमली (imli, tamarind), ईख
+  (eekh, sugarcane), उल्लू (ullu, owl).'
+failConditions:
+  - Akshar Hindi ends when its lives run out or its timer reaches zero.
+  - 'Akshar Hindi: Match the letter to the Hindi word; a wrong move costs a life
+    or a turn where the rules allow.'
+  - Restart resets Akshar Hindi (language) in under two seconds.
+scoring: Akshar Hindi points grow with each good move or correct answer. A quick
+  Hindi letter game. See the big Devanagari letter, then pick the word that
+  starts with it. The local best for Akshar Hindi is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Akshar Hindi · language · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Akshar Hindi · language · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Akshar Hindi · language · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Akshar Hindi · language · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Akshar Hindi · language · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Akshar Hindi · language · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Akshar Hindi · language · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Akshar Hindi · language · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Akshar Hindi · language · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Akshar Hindi · language · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Akshar Hindi opens with “Match the letter to the Hindi word”.
+  Look at the big letter. Tap the word that begins with that letter. Three lives
+  and a short timer. Hindi words include अनार (anaar, pomegranate), आम (aam,
+  mango), इमली (imli, tamarind), ईख (eekh, sugarcane), उल्लू (ullu, owl).
+uniqueMechanic: Akshar Hindi is a word and letter game in Hindi belt using
+  language rules (lang=hi). Hindi words include अनार (anaar, pomegranate), आम
+  (aam, mango), इमली (imli, tamarind), ईख (eekh, sugarcane), उल्लू (ullu, owl).
+theme: 'Akshar Hindi: Hindi belt; word motif; Match the letter to the Hindi
+  word; word; tags indian, traditional, word, memory, short-session,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Akshar Hindi uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Akshar Hindi uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Akshar Hindi has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Akshar
+    Hindi.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Akshar Hindi.
+originalAssets:
+  - All code, text, and vector art for Akshar Hindi are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

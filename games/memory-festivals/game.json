@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "21604XF7TM6D0MPEPQJ1XMR4W8",
+  "slug": "memory-festivals",
+  "title": "Festival Pairs",
+  "subtitle": "Match the symbols of Indian festivals",
+  "summary": "A memory-pairs game with festival symbols: diya, rangoli, patang, dhol, laddoo, and sooraj.",
+  "category": "puzzle",
+  "tags": ["indian", "festival", "memory", "pattern", "relaxing", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["memory", "festivals"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap two cards to turn them over. Match every pair with as few moves as you can."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/memory-festivals.avif",
+    "webp": "/thumbs/memory-festivals.webp",
+    "jpeg": "/thumbs/memory-festivals.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Festival Pairs game card with memory artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T12:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76350a5197c05a5d06e35a0fc428dde4",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "d2a67c3c5225"
+  }
+}

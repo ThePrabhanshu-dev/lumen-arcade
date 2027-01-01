@@ -1,0 +1,108 @@
+title: Classical Dances
+gameId: quiz-classical-dances
+pitch: 'Classical Dances (India) — Bharatanatyam to Kathakali. A dance quiz on
+  India’s classical and folk traditions. Match each dance to its state or
+  region. Sample question: Bharatanatyam comes from which state? Answer: Tamil
+  Nadu. Bharatanatyam is a classical dance of Tamil Nadu.'
+playerVerb: 'Classical Dances: Bharatanatyam to Kathakali. Players bharatanatyam
+  to kathakali in a India quiz game built for phones and computers.'
+coreLoop: 'A dance quiz on India’s classical and folk traditions. Match each
+  dance to its state or region. How Classical Dances plays: Tap the right
+  answer. You have three lives and a short timer. A short fact appears after
+  each answer. Sample question: Bharatanatyam comes from which state? Answer:
+  Tamil Nadu. Bharatanatyam is a classical dance of Tamil Nadu.'
+controls:
+  keyboard: 'Classical Dances keyboard controls: Tap the right answer. You have
+    three lives and a short timer. A short fact appears after each answer.'
+  pointer: 'Classical Dances pointer controls: Bharatanatyam to Kathakali. Click,
+    drag, or tap the active area.'
+  touch: 'Classical Dances touch controls: Bharatanatyam to Kathakali. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Classical Dances.
+winCondition: 'Classical Dances from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Sample question:
+  Bharatanatyam comes from which state? Answer: Tamil Nadu. Bharatanatyam is a
+  classical dance of Tamil Nadu.'
+failConditions:
+  - Classical Dances ends when its lives run out or its timer reaches zero.
+  - 'Classical Dances: Bharatanatyam to Kathakali; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Classical Dances (classical-dances) in under two seconds.
+scoring: Classical Dances points grow with each good move or correct answer. A
+  dance quiz on India’s classical and folk traditions. Match each dance to its
+  state or region. The local best for Classical Dances is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Classical Dances · classical-dances · step 1: The opening gives a clear
+      first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Classical Dances · classical-dances · step 2: A second choice appears
+      and the player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Classical Dances · classical-dances · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Classical Dances · classical-dances · step 4: The board or the field
+      becomes busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Classical Dances · classical-dances · step 5: The player must balance
+      speed with accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Classical Dances · classical-dances · step 6: The middle stage asks for
+      a clean run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Classical Dances · classical-dances · step 7: The pressure grows and
+      the game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Classical Dances · classical-dances · step 8: Only a careful plan keeps
+      the score climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Classical Dances · classical-dances · step 9: One mistake can end a
+      good run, so focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Classical Dances · classical-dances · step 10: The final stage closes
+      the session and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Classical Dances opens with “Bharatanatyam to Kathakali”. Tap
+  the right answer. You have three lives and a short timer. A short fact appears
+  after each answer. Sample question: Bharatanatyam comes from which state?
+  Answer: Tamil Nadu. Bharatanatyam is a classical dance of Tamil Nadu.'
+uniqueMechanic: 'Classical Dances is a India quiz game in India using
+  classical-dances rules (Default rules and controls.). Sample question:
+  Bharatanatyam comes from which state? Answer: Tamil Nadu. Bharatanatyam is a
+  classical dance of Tamil Nadu.'
+theme: 'Classical Dances: India; quiz motif; Bharatanatyam to Kathakali; puzzle;
+  tags indian, quiz, memory, short-session, single-player, challenging.'
+renderer:
+  primary: canvas2d
+  reason: Classical Dances uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Classical Dances uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Classical Dances has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Classical Dances.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Classical Dances.
+originalAssets:
+  - All code, text, and vector art for Classical Dances are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

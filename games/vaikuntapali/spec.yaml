@@ -1,0 +1,110 @@
+title: Vaikuntapali
+gameId: vaikuntapali
+pitch: 'Vaikuntapali (Andhra Pradesh & Telangana) — A Telugu board of ladders
+  and snakes. A digital Vaikuntapali board from the Telugu tradition. Every roll
+  can lift you up a ladder or drop you down a snake. Rules: size=8 in Andhra
+  Pradesh & Telangana.'
+playerVerb: 'Vaikuntapali: A Telugu board of ladders and snakes. Players a
+  telugu board of ladders and snakes in a ladder-and-snake board game built for
+  phones and computers.'
+coreLoop: 'A digital Vaikuntapali board from the Telugu tradition. Every roll
+  can lift you up a ladder or drop you down a snake. How Vaikuntapali plays:
+  Press Roll or Space to roll the die. Ladders lift your token and snakes drop
+  it. The first token to reach the final square wins. Rules: size=8 in Andhra
+  Pradesh & Telangana.'
+controls:
+  keyboard: 'Vaikuntapali keyboard controls: Press Roll or Space to roll the die.
+    Ladders lift your token and snakes drop it. The first token to reach the
+    final square wins.'
+  pointer: 'Vaikuntapali pointer controls: A Telugu board of ladders and snakes.
+    Click, drag, or tap the active area.'
+  touch: 'Vaikuntapali touch controls: A Telugu board of ladders and snakes. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Vaikuntapali.
+winCondition: 'Vaikuntapali from Andhra Pradesh & Telangana: reach the final
+  square before the computer token. Rules: size=8 in Andhra Pradesh &
+  Telangana.'
+failConditions:
+  - Vaikuntapali ends when its lives run out or its timer reaches zero.
+  - 'Vaikuntapali: A Telugu board of ladders and snakes; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Vaikuntapali (eight-by-eight) in under two seconds.
+scoring: Vaikuntapali points grow with each good move or correct answer. A
+  digital Vaikuntapali board from the Telugu tradition. Every roll can lift you
+  up a ladder or drop you down a snake. The local best for Vaikuntapali is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 24
+    change: 'Vaikuntapali · eight-by-eight · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 48
+    change: 'Vaikuntapali · eight-by-eight · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 72
+    change: 'Vaikuntapali · eight-by-eight · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 96
+    change: 'Vaikuntapali · eight-by-eight · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 120
+    change: 'Vaikuntapali · eight-by-eight · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 144
+    change: 'Vaikuntapali · eight-by-eight · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 168
+    change: 'Vaikuntapali · eight-by-eight · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 192
+    change: 'Vaikuntapali · eight-by-eight · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 216
+    change: 'Vaikuntapali · eight-by-eight · step 9: One mistake can end a good run,
+      so focus matters more than speed.'
+  - level: 10
+    second: 240
+    change: 'Vaikuntapali · eight-by-eight · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 240
+firstMinuteHook: 'Vaikuntapali opens with “A Telugu board of ladders and
+  snakes”. Press Roll or Space to roll the die. Ladders lift your token and
+  snakes drop it. The first token to reach the final square wins. Rules: size=8
+  in Andhra Pradesh & Telangana.'
+uniqueMechanic: 'Vaikuntapali is a ladder-and-snake board game in Andhra Pradesh
+  & Telangana using eight-by-eight rules (size=8). Rules: size=8 in Andhra
+  Pradesh & Telangana.'
+theme: 'Vaikuntapali: Andhra Pradesh & Telangana; snakes motif; A Telugu board
+  of ladders and snakes; casual; tags indian, traditional, board, relaxing,
+  short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Vaikuntapali uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Vaikuntapali uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Vaikuntapali has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Vaikuntapali.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Vaikuntapali.
+originalAssets:
+  - All code, text, and vector art for Vaikuntapali are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

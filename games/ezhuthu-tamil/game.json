@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1YCAZKW1BZ5R78DPHAV28DMA4W",
+  "slug": "ezhuthu-tamil",
+  "title": "Ezhuthu Tamil",
+  "subtitle": "Find the word that starts with the Tamil letter",
+  "summary": "A Tamil letter game for all ages. Match the large Tamil letter with the right word from four choices.",
+  "category": "word",
+  "tags": ["indian", "traditional", "word", "memory", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["word", "language"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Look at the big letter. Tap the word that begins with that letter. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/ezhuthu-tamil.avif",
+    "webp": "/thumbs/ezhuthu-tamil.webp",
+    "jpeg": "/thumbs/ezhuthu-tamil.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Ezhuthu Tamil game card with word artwork, Tamil Nadu colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T16:42:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "743929889a50381fb6674d095431d4ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49852, "totalGzipBytes": 49852 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "c6393595a397"
+  }
+}

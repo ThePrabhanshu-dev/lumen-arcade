@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1TCDQ85RMBFMQZ1VYF8ETR1D4Q",
+  "slug": "atya-patya",
+  "title": "Atya Patya",
+  "subtitle": "A lane-tagging game from Maharashtra",
+  "summary": "A Maharashtra lane-tagging game. Slip between lanes, keep away from the chaser, and survive for as long as you can.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "action", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "chase"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Use the left and right arrow keys, or tap the left and right sides of the field, to switch lanes. Avoid the chaser and stay on the field. You have three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/atya-patya.avif",
+    "webp": "/thumbs/atya-patya.webp",
+    "jpeg": "/thumbs/atya-patya.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Atya Patya game card with chase artwork, Maharashtra colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "663129ca928028570ef268090425c18c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49848, "totalGzipBytes": 49848 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a72ed2adf2df"
+  }
+}

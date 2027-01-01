@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "67RH6PRT2H9BZPE6S1V4B1GT48",
+  "slug": "gilli-danda",
+  "title": "Gilli Danda",
+  "subtitle": "Time the hit and send the gilli far",
+  "summary": "The old Indian street game of gilli danda. Watch the falling gilli and tap at the right moment to launch it as far as you can.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "timing", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "gilli"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Hit when the falling gilli reaches the gold strike zone. A clean hit sends it farther. Five hits per game."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/gilli-danda.avif",
+    "webp": "/thumbs/gilli-danda.webp",
+    "jpeg": "/thumbs/gilli-danda.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Gilli Danda game card with gilli artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "303723cab284856b2594d9190465d1ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "2f64c33bb8c9"
+  }
+}

@@ -1,0 +1,110 @@
+title: Antakshari
+gameId: antakshari
+pitch: Antakshari (India) — The film-title word chain. A solo Antakshari round
+  using Indian film titles. Pick a title that starts with the last letter of the
+  title on screen and keep the chain alive. Chain words include Aandhi, Awaara,
+  Anand, Andaz Apna Apna, Amar Akbar Anthony, Bandini, Bhai Bhai, Barsaat.
+playerVerb: 'Antakshari: The film-title word chain. Players the film-title word
+  chain in a word and letter game built for phones and computers.'
+coreLoop: 'A solo Antakshari round using Indian film titles. Pick a title that
+  starts with the last letter of the title on screen and keep the chain alive.
+  How Antakshari plays: Tap a title that starts with the last letter of the
+  title shown. Keep the chain going. Three lives and a short timer. Chain words
+  include Aandhi, Awaara, Anand, Andaz Apna Apna, Amar Akbar Anthony, Bandini,
+  Bhai Bhai, Barsaat.'
+controls:
+  keyboard: 'Antakshari keyboard controls: Tap a title that starts with the last
+    letter of the title shown. Keep the chain going. Three lives and a short
+    timer.'
+  pointer: 'Antakshari pointer controls: The film-title word chain. Click, drag,
+    or tap the active area.'
+  touch: 'Antakshari touch controls: The film-title word chain. Large targets fit
+    a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Antakshari.
+winCondition: 'Antakshari from India: answer as many questions as possible
+  before the timer ends, without losing three lives. Chain words include Aandhi,
+  Awaara, Anand, Andaz Apna Apna, Amar Akbar Anthony, Bandini, Bhai Bhai,
+  Barsaat.'
+failConditions:
+  - Antakshari ends when its lives run out or its timer reaches zero.
+  - 'Antakshari: The film-title word chain; a wrong move costs a life or a turn
+    where the rules allow.'
+  - Restart resets Antakshari (chain) in under two seconds.
+scoring: Antakshari points grow with each good move or correct answer. A solo
+  Antakshari round using Indian film titles. Pick a title that starts with the
+  last letter of the title on screen and keep the chain alive. The local best
+  for Antakshari is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Antakshari · chain · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Antakshari · chain · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Antakshari · chain · step 3: The pace rises and small mistakes begin to
+      cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Antakshari · chain · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Antakshari · chain · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Antakshari · chain · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Antakshari · chain · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Antakshari · chain · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Antakshari · chain · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Antakshari · chain · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: Antakshari opens with “The film-title word chain”. Tap a title
+  that starts with the last letter of the title shown. Keep the chain going.
+  Three lives and a short timer. Chain words include Aandhi, Awaara, Anand,
+  Andaz Apna Apna, Amar Akbar Anthony, Bandini, Bhai Bhai, Barsaat.
+uniqueMechanic: Antakshari is a word and letter game in India using chain rules
+  (chain=antakshari). Chain words include Aandhi, Awaara, Anand, Andaz Apna
+  Apna, Amar Akbar Anthony, Bandini, Bhai Bhai, Barsaat.
+theme: 'Antakshari: India; chain motif; The film-title word chain; word; tags
+  indian, traditional, word, memory, short-session, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Antakshari uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Antakshari uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Antakshari has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Antakshari.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Antakshari.
+originalAssets:
+  - All code, text, and vector art for Antakshari are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

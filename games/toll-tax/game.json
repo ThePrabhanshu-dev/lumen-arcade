@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "48GF0774CS8HJ7A6851K17KQZE",
+  "slug": "toll-tax",
+  "title": "Toll Tax",
+  "subtitle": "Pay the toll and check the change",
+  "summary": "A road-trip maths game. Subtract the toll from the money in hand and choose the correct change.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "casual", "challenging"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "toll"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Solve the question and tap the right answer. You have three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/toll-tax.avif",
+    "webp": "/thumbs/toll-tax.webp",
+    "jpeg": "/thumbs/toll-tax.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Toll Tax game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T10:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "26752ad892e4447d26f7cf190461d2dc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a75de58f13a2"
+  }
+}

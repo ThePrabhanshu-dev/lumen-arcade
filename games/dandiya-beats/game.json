@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "1HQ5QV1M7QC0H4066FAPRXFEAE",
+  "slug": "dandiya-beats",
+  "title": "Dandiya Beats",
+  "subtitle": "Tap the dandiya sticks on the beat",
+  "summary": "A Dandiya rhythm game. Tap when the moving beat marker reaches the gold line and build a combo.",
+  "category": "arcade",
+  "tags": ["indian", "festival", "timing", "reflex", "score-chase", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["festival", "rhythm"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Space or tap Hit when a beat marker reaches the gold line. Perfect hits build a combo. Three misses end the run."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/dandiya-beats.avif",
+    "webp": "/thumbs/dandiya-beats.webp",
+    "jpeg": "/thumbs/dandiya-beats.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Dandiya Beats game card with rhythm artwork, Gujarat colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T13:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "763529d890a4a6cd26e3cd194400c884",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49851, "totalGzipBytes": 49851 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "1ab9e0c17ea7"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "61TQYVK6SM5Y4630HMCH12T8DX",
+  "slug": "musical-chairs",
+  "title": "Kursi",
+  "subtitle": "Musical chairs, freeze at the right beat",
+  "summary": "The party game of musical chairs in a one-player form. When the music stops, tap Freeze at the right moment to claim a chair.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "street", "timing", "reflex", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "chairs"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Watch the music meter. Press Space or tap Freeze when the music stops and the gold zone lights up. Mistime it and you lose a life. Five rounds."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/musical-chairs.avif",
+    "webp": "/thumbs/musical-chairs.webp",
+    "jpeg": "/thumbs/musical-chairs.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Kursi game card with chairs artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:24:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "35253a8a9aa288af16c1cf1b1440c0e8",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "ba1e0445d8e0"
+  }
+}

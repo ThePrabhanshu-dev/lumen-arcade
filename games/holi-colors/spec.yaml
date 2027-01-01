@@ -1,0 +1,104 @@
+title: Holi Colors
+gameId: holi-colors
+pitch: 'Holi Colors (India) — Catch the right colours of Holi. A Holi arcade
+  game. Catch bright gulal and water balloons while avoiding the dark mud
+  splashes. Theme items: gulal against mud. Register: catch.'
+playerVerb: 'Holi Colors: Catch the right colours of Holi. Players catch the
+  right colours of holi in a festival arcade game built for phones and
+  computers.'
+coreLoop: 'A Holi arcade game. Catch bright gulal and water balloons while
+  avoiding the dark mud splashes. How Holi Colors plays: Move the tray with your
+  finger, mouse, or arrow keys. Catch bright colours and avoid dark splashes.
+  Three lives. Theme items: gulal against mud. Register: catch.'
+controls:
+  keyboard: 'Holi Colors keyboard controls: Move the tray with your finger, mouse,
+    or arrow keys. Catch bright colours and avoid dark splashes. Three lives.'
+  pointer: 'Holi Colors pointer controls: Catch the right colours of Holi. Click,
+    drag, or tap the active area.'
+  touch: 'Holi Colors touch controls: Catch the right colours of Holi. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Holi Colors.
+winCondition: 'Holi Colors from India: score as many points as possible before
+  the timer ends, without losing all lives. Theme items: gulal against mud.
+  Register: catch.'
+failConditions:
+  - Holi Colors ends when its lives run out or its timer reaches zero.
+  - 'Holi Colors: Catch the right colours of Holi; a wrong move costs a life or
+    a turn where the rules allow.'
+  - Restart resets Holi Colors (catch) in under two seconds.
+scoring: Holi Colors points grow with each good move or correct answer. A Holi
+  arcade game. Catch bright gulal and water balloons while avoiding the dark mud
+  splashes. The local best for Holi Colors is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 5
+    change: 'Holi Colors · catch · step 1: The opening gives a clear first action, a
+      visible target, and a gentle pace.'
+  - level: 2
+    second: 9
+    change: 'Holi Colors · catch · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 14
+    change: 'Holi Colors · catch · step 3: The pace rises and small mistakes begin
+      to cost points or a life.'
+  - level: 4
+    second: 18
+    change: 'Holi Colors · catch · step 4: The board or the field becomes busier, so
+      the best move is less obvious.'
+  - level: 5
+    second: 23
+    change: 'Holi Colors · catch · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 27
+    change: 'Holi Colors · catch · step 6: The middle stage asks for a clean run and
+      punishes rushed inputs.'
+  - level: 7
+    second: 32
+    change: 'Holi Colors · catch · step 7: The pressure grows and the game rewards a
+      calm, repeated rhythm.'
+  - level: 8
+    second: 36
+    change: 'Holi Colors · catch · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 41
+    change: 'Holi Colors · catch · step 9: One mistake can end a good run, so focus
+      matters more than speed.'
+  - level: 10
+    second: 45
+    change: 'Holi Colors · catch · step 10: The final stage closes the session and
+      compares the score with the local best.'
+sessionLengthSeconds: 45
+firstMinuteHook: 'Holi Colors opens with “Catch the right colours of Holi”. Move
+  the tray with your finger, mouse, or arrow keys. Catch bright colours and
+  avoid dark splashes. Three lives. Theme items: gulal against mud. Register:
+  catch.'
+uniqueMechanic: 'Holi Colors is a festival arcade game in India using catch
+  rules (good=gulal, bad=mud). Theme items: gulal against mud. Register: catch.'
+theme: 'Holi Colors: India; catch motif; Catch the right colours of Holi;
+  arcade; tags indian, festival, color, reflex, pointer, score-chase.'
+renderer:
+  primary: canvas2d
+  reason: Holi Colors uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Holi Colors uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Holi Colors has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Holi
+    Colors.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Holi Colors.
+originalAssets:
+  - All code, text, and vector art for Holi Colors are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

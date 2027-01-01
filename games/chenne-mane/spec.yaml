@@ -1,0 +1,107 @@
+title: Chenne Mane
+gameId: chenne-mane
+pitch: 'Chenne Mane (Karnataka) — A six-pit Karnataka classic. A compact six-pit
+  version of the Karnataka sowing game. Fewer pits mean faster captures and a
+  tighter race for stones. Rules: pits=6, seeds=4 in Karnataka.'
+playerVerb: 'Chenne Mane: A six-pit Karnataka classic. Players a six-pit
+  karnataka classic in a sowing board game built for phones and computers.'
+coreLoop: 'A compact six-pit version of the Karnataka sowing game. Fewer pits
+  mean faster captures and a tighter race for stones. How Chenne Mane plays: Tap
+  a pit in your bottom row to sow its stones around the board. If the last stone
+  lands in one of your empty pits, you capture the stones opposite. Finish with
+  more stones than the computer. Rules: pits=6, seeds=4 in Karnataka.'
+controls:
+  keyboard: 'Chenne Mane keyboard controls: Tap a pit in your bottom row to sow
+    its stones around the board. If the last stone lands in one of your empty
+    pits, you capture the stones opposite. Finish with more stones than the
+    computer.'
+  pointer: 'Chenne Mane pointer controls: A six-pit Karnataka classic. Click,
+    drag, or tap the active area.'
+  touch: 'Chenne Mane touch controls: A six-pit Karnataka classic. Large targets
+    fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Chenne Mane.
+winCondition: 'Chenne Mane from Karnataka: finish with more stones than the
+  computer when the timer or the board ends the round. Rules: pits=6, seeds=4 in
+  Karnataka.'
+failConditions:
+  - Chenne Mane ends when its lives run out or its timer reaches zero.
+  - 'Chenne Mane: A six-pit Karnataka classic; a wrong move costs a life or a
+    turn where the rules allow.'
+  - Restart resets Chenne Mane (six-pits) in under two seconds.
+scoring: Chenne Mane points grow with each good move or correct answer. A
+  compact six-pit version of the Karnataka sowing game. Fewer pits mean faster
+  captures and a tighter race for stones. The local best for Chenne Mane is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 8
+    change: 'Chenne Mane · six-pits · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 15
+    change: 'Chenne Mane · six-pits · step 2: A second choice appears and the player
+      starts to plan one step ahead.'
+  - level: 3
+    second: 23
+    change: 'Chenne Mane · six-pits · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 30
+    change: 'Chenne Mane · six-pits · step 4: The board or the field becomes busier,
+      so the best move is less obvious.'
+  - level: 5
+    second: 38
+    change: 'Chenne Mane · six-pits · step 5: The player must balance speed with
+      accuracy to keep the score moving.'
+  - level: 6
+    second: 45
+    change: 'Chenne Mane · six-pits · step 6: The middle stage asks for a clean run
+      and punishes rushed inputs.'
+  - level: 7
+    second: 53
+    change: 'Chenne Mane · six-pits · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 60
+    change: 'Chenne Mane · six-pits · step 8: Only a careful plan keeps the score
+      climbing at this stage.'
+  - level: 9
+    second: 68
+    change: 'Chenne Mane · six-pits · step 9: One mistake can end a good run, so
+      focus matters more than speed.'
+  - level: 10
+    second: 75
+    change: 'Chenne Mane · six-pits · step 10: The final stage closes the session
+      and compares the score with the local best.'
+sessionLengthSeconds: 75
+firstMinuteHook: 'Chenne Mane opens with “A six-pit Karnataka classic”. Tap a
+  pit in your bottom row to sow its stones around the board. If the last stone
+  lands in one of your empty pits, you capture the stones opposite. Finish with
+  more stones than the computer. Rules: pits=6, seeds=4 in Karnataka.'
+uniqueMechanic: 'Chenne Mane is a sowing board game in Karnataka using six-pits
+  rules (pits=6, seeds=4). Rules: pits=6, seeds=4 in Karnataka.'
+theme: 'Chenne Mane: Karnataka; mancala motif; A six-pit Karnataka classic;
+  strategy; tags indian, traditional, board, strategy, pattern, short-session.'
+renderer:
+  primary: canvas2d
+  reason: Chenne Mane uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Chenne Mane uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Chenne Mane has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Chenne
+    Mane.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Chenne Mane.
+originalAssets:
+  - All code, text, and vector art for Chenne Mane are original and live in this
+    repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

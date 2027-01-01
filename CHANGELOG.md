@@ -4,6 +4,11 @@ All notable changes use Conventional Commits and are listed newest first.
 
 ## 2026-12-31
 
+- **feat(games):** add 108 Bharat Games (111 games total) across twelve shared HTML5 Canvas 2D engines: tiger-goats, mancala, snakes, morris, race, flick, street, word, quiz, festival, memory, and numbers. Games cover Indian traditional boards, street and playground games, ten Indian language word games, India quizzes, festival arcade games, memory pairs, and bazaar maths. They are labelled as compact digital adaptations, not exact rule reproductions.
+- **feat(assets):** add generated 1280×800 thumbnails (AVIF, WebP, JPEG) for every new game with the title drawn in an original 5×7 pixel font, plus generated manifests, specs, README files, and asset licences.
+- **feat(portal):** add the Indian games showcase section, cap the Mobile games section at 12 cards with a catalog link, add Indian games navigation links, and label Canvas 2D games as HTML5.
+- **feat(build):** add `build:desi` to regenerate the 108 static bundles and run it as part of `pnpm build`; add Bharat Games catalog and content tests and ADR-0010.
+- **fix(games):** remove duplicate chain word and clean lint and TypeScript strict errors in the shared Bharat Games runtime and art code.
 - **feat(portal):** add the static Lumen Arcade portal with catalog, category, new, search, about, privacy, terms, DMCA, 404, sitemap, robots, Atom feed, JSON-LD, and deferred game iframe.
 - **feat(games):** add three original reference games: Orbit Garden (React Three Fiber), Prism Tide (raw WebGL2), and Echo Bloom (hybrid shader plus React board).
 - **feat(core):** add `@lumen/game-core`, `@lumen/arcade-react`, `@lumen/shader-kit`, `@lumen/catalog`, and `@lumen/ui`.

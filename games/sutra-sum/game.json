@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "0RPW6D6KHQA2328RMVN5XWMJ8J",
+  "slug": "sutra-sum",
+  "title": "Sutra Sum",
+  "subtitle": "Quick sums in the Indian style",
+  "summary": "A mental addition game with three numbers at a time. Add them in your head and tap the right total.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "casual", "relaxing"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "sum"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Solve the question and tap the right answer. You have three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/sutra-sum.avif",
+    "webp": "/thumbs/sutra-sum.webp",
+    "jpeg": "/thumbs/sutra-sum.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Sutra Sum game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T11:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "26612bdbbb80866fa6f3df191401c1ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49845, "totalGzipBytes": 49845 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "2365d23cbbc8"
+  }
+}

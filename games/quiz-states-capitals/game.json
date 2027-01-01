@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "244Z19WYVC2MSSJ4N9EC6GSCTE",
+  "slug": "quiz-states-capitals",
+  "title": "States and Capitals",
+  "subtitle": "Match Indian states with their capitals",
+  "summary": "A quick quiz on Indian states and their capitals. Six questions, three lives, and a fact after every answer.",
+  "category": "puzzle",
+  "tags": ["indian", "quiz", "memory", "short-session", "single-player", "challenging"],
+  "genre": "bharat-games",
+  "mechanics": ["quiz", "states-capitals"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the right answer. You have three lives and a short timer. A short fact appears after each answer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/quiz-states-capitals.avif",
+    "webp": "/thumbs/quiz-states-capitals.webp",
+    "jpeg": "/thumbs/quiz-states-capitals.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "States and Capitals game card with quiz artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:24:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "26712f4a82c493cd6667cd0345406486",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49855, "totalGzipBytes": 49855 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "9b68bfafac3e"
+  }
+}

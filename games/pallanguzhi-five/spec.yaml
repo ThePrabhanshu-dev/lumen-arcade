@@ -1,0 +1,107 @@
+title: Pallanguzhi Five
+gameId: pallanguzhi-five
+pitch: 'Pallanguzhi Five (Tamil Nadu) — A faster five-pit round. A quick-play
+  variant of Pallanguzhi with five pits per side. All the sowing and capturing,
+  in a shorter session. Rules: pits=5, seeds=4 in Tamil Nadu.'
+playerVerb: 'Pallanguzhi Five: A faster five-pit round. Players a faster
+  five-pit round in a sowing board game built for phones and computers.'
+coreLoop: 'A quick-play variant of Pallanguzhi with five pits per side. All the
+  sowing and capturing, in a shorter session. How Pallanguzhi Five plays: Tap a
+  pit in your bottom row to sow its stones around the board. If the last stone
+  lands in one of your empty pits, you capture the stones opposite. Finish with
+  more stones than the computer. Rules: pits=5, seeds=4 in Tamil Nadu.'
+controls:
+  keyboard: 'Pallanguzhi Five keyboard controls: Tap a pit in your bottom row to
+    sow its stones around the board. If the last stone lands in one of your
+    empty pits, you capture the stones opposite. Finish with more stones than
+    the computer.'
+  pointer: 'Pallanguzhi Five pointer controls: A faster five-pit round. Click,
+    drag, or tap the active area.'
+  touch: 'Pallanguzhi Five touch controls: A faster five-pit round. Large targets
+    fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Pallanguzhi Five.
+winCondition: 'Pallanguzhi Five from Tamil Nadu: finish with more stones than
+  the computer when the timer or the board ends the round. Rules: pits=5,
+  seeds=4 in Tamil Nadu.'
+failConditions:
+  - Pallanguzhi Five ends when its lives run out or its timer reaches zero.
+  - 'Pallanguzhi Five: A faster five-pit round; a wrong move costs a life or a
+    turn where the rules allow.'
+  - Restart resets Pallanguzhi Five (five-pits) in under two seconds.
+scoring: Pallanguzhi Five points grow with each good move or correct answer. A
+  quick-play variant of Pallanguzhi with five pits per side. All the sowing and
+  capturing, in a shorter session. The local best for Pallanguzhi Five is kept
+  on this device.
+difficultyCurve:
+  - level: 1
+    second: 6
+    change: 'Pallanguzhi Five · five-pits · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 12
+    change: 'Pallanguzhi Five · five-pits · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 18
+    change: 'Pallanguzhi Five · five-pits · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 24
+    change: 'Pallanguzhi Five · five-pits · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 30
+    change: 'Pallanguzhi Five · five-pits · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 36
+    change: 'Pallanguzhi Five · five-pits · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 42
+    change: 'Pallanguzhi Five · five-pits · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 48
+    change: 'Pallanguzhi Five · five-pits · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 54
+    change: 'Pallanguzhi Five · five-pits · step 9: One mistake can end a good run,
+      so focus matters more than speed.'
+  - level: 10
+    second: 60
+    change: 'Pallanguzhi Five · five-pits · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 60
+firstMinuteHook: 'Pallanguzhi Five opens with “A faster five-pit round”. Tap a
+  pit in your bottom row to sow its stones around the board. If the last stone
+  lands in one of your empty pits, you capture the stones opposite. Finish with
+  more stones than the computer. Rules: pits=5, seeds=4 in Tamil Nadu.'
+uniqueMechanic: 'Pallanguzhi Five is a sowing board game in Tamil Nadu using
+  five-pits rules (pits=5, seeds=4). Rules: pits=5, seeds=4 in Tamil Nadu.'
+theme: 'Pallanguzhi Five: Tamil Nadu; mancala motif; A faster five-pit round;
+  strategy; tags indian, traditional, board, strategy, pattern, short-session.'
+renderer:
+  primary: canvas2d
+  reason: Pallanguzhi Five uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Pallanguzhi Five uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Pallanguzhi Five has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in
+    Pallanguzhi Five.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Pallanguzhi Five.
+originalAssets:
+  - All code, text, and vector art for Pallanguzhi Five are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2P1SRG26H11V7PS89H0GBZZWM2",
+  "slug": "ring-toss",
+  "title": "Ring Toss",
+  "subtitle": "A village fair aim game",
+  "summary": "The fairground game of rings and pegs. Drag to set your angle and strength, then release the ring toward a peg.",
+  "category": "casual",
+  "tags": ["indian", "traditional", "festival", "pointer", "timing", "short-session"],
+  "genre": "bharat-games",
+  "mechanics": ["flick", "aim"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Drag from the launch point toward a target and release to throw. Hit or land on a target to score. You have a limited number of throws."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/ring-toss.avif",
+    "webp": "/thumbs/ring-toss.webp",
+    "jpeg": "/thumbs/ring-toss.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Ring Toss game card with ring artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:36:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "3235a1c882849b4fa671dc191421d58e",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49847, "totalGzipBytes": 49847 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "a32587bad661"
+  }
+}

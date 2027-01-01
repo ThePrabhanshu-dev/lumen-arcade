@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "01J2CGH0GBDK1TY3T951NECNJ3",
+  "slug": "quiz-classical-dances",
+  "title": "Classical Dances",
+  "subtitle": "Bharatanatyam to Kathakali",
+  "summary": "A dance quiz on India’s classical and folk traditions. Match each dance to its state or region.",
+  "category": "puzzle",
+  "tags": ["indian", "quiz", "memory", "short-session", "single-player", "challenging"],
+  "genre": "bharat-games",
+  "mechanics": ["quiz", "classical-dances"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap the right answer. You have three lives and a short timer. A short fact appears after each answer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/quiz-classical-dances.avif",
+    "webp": "/thumbs/quiz-classical-dances.webp",
+    "jpeg": "/thumbs/quiz-classical-dances.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Classical Dances game card with quiz artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T15:00:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "657b9f0a838d1ddd2fe30c0b8443e0ae",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49856, "totalGzipBytes": 49856 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "996826619793"
+  }
+}

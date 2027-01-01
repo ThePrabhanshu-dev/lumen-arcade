@@ -1,0 +1,113 @@
+title: Vamana Guntalu
+gameId: vamana-guntalu
+pitch: 'Vamana Guntalu (Andhra Pradesh & Telangana) — Sowing stones in the
+  Telugu tradition. A digital version of the Telugu pit game. Each move changes
+  the whole board, so plan your captures and keep your home row full. Rules:
+  pits=7, seeds=4 in Andhra Pradesh & Telangana.'
+playerVerb: 'Vamana Guntalu: Sowing stones in the Telugu tradition. Players
+  sowing stones in the telugu tradition in a sowing board game built for phones
+  and computers.'
+coreLoop: 'A digital version of the Telugu pit game. Each move changes the whole
+  board, so plan your captures and keep your home row full. How Vamana Guntalu
+  plays: Tap a pit in your bottom row to sow its stones around the board. If the
+  last stone lands in one of your empty pits, you capture the stones opposite.
+  Finish with more stones than the computer. Rules: pits=7, seeds=4 in Andhra
+  Pradesh & Telangana.'
+controls:
+  keyboard: 'Vamana Guntalu keyboard controls: Tap a pit in your bottom row to sow
+    its stones around the board. If the last stone lands in one of your empty
+    pits, you capture the stones opposite. Finish with more stones than the
+    computer.'
+  pointer: 'Vamana Guntalu pointer controls: Sowing stones in the Telugu
+    tradition. Click, drag, or tap the active area.'
+  touch: 'Vamana Guntalu touch controls: Sowing stones in the Telugu tradition.
+    Large targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Vamana Guntalu.
+winCondition: 'Vamana Guntalu from Andhra Pradesh & Telangana: finish with more
+  stones than the computer when the timer or the board ends the round. Rules:
+  pits=7, seeds=4 in Andhra Pradesh & Telangana.'
+failConditions:
+  - Vamana Guntalu ends when its lives run out or its timer reaches zero.
+  - 'Vamana Guntalu: Sowing stones in the Telugu tradition; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Vamana Guntalu (seven-pits) in under two seconds.
+scoring: Vamana Guntalu points grow with each good move or correct answer. A
+  digital version of the Telugu pit game. Each move changes the whole board, so
+  plan your captures and keep your home row full. The local best for Vamana
+  Guntalu is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 9
+    change: 'Vamana Guntalu · seven-pits · step 1: The opening gives a clear first
+      action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 18
+    change: 'Vamana Guntalu · seven-pits · step 2: A second choice appears and the
+      player starts to plan one step ahead.'
+  - level: 3
+    second: 27
+    change: 'Vamana Guntalu · seven-pits · step 3: The pace rises and small mistakes
+      begin to cost points or a life.'
+  - level: 4
+    second: 36
+    change: 'Vamana Guntalu · seven-pits · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 45
+    change: 'Vamana Guntalu · seven-pits · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 54
+    change: 'Vamana Guntalu · seven-pits · step 6: The middle stage asks for a clean
+      run and punishes rushed inputs.'
+  - level: 7
+    second: 63
+    change: 'Vamana Guntalu · seven-pits · step 7: The pressure grows and the game
+      rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 72
+    change: 'Vamana Guntalu · seven-pits · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 81
+    change: 'Vamana Guntalu · seven-pits · step 9: One mistake can end a good run,
+      so focus matters more than speed.'
+  - level: 10
+    second: 90
+    change: 'Vamana Guntalu · seven-pits · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 90
+firstMinuteHook: 'Vamana Guntalu opens with “Sowing stones in the Telugu
+  tradition”. Tap a pit in your bottom row to sow its stones around the board.
+  If the last stone lands in one of your empty pits, you capture the stones
+  opposite. Finish with more stones than the computer. Rules: pits=7, seeds=4 in
+  Andhra Pradesh & Telangana.'
+uniqueMechanic: 'Vamana Guntalu is a sowing board game in Andhra Pradesh &
+  Telangana using seven-pits rules (pits=7, seeds=4). Rules: pits=7, seeds=4 in
+  Andhra Pradesh & Telangana.'
+theme: 'Vamana Guntalu: Andhra Pradesh & Telangana; mancala motif; Sowing stones
+  in the Telugu tradition; strategy; tags indian, traditional, board, strategy,
+  pattern, single-player.'
+renderer:
+  primary: canvas2d
+  reason: Vamana Guntalu uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Vamana Guntalu uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Vamana Guntalu has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Vamana
+    Guntalu.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Vamana Guntalu.
+originalAssets:
+  - All code, text, and vector art for Vamana Guntalu are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

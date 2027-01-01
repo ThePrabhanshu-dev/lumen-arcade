@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5P4A6B56HPFT8BKMSAJ22JFWBZ",
+  "slug": "thali-thali",
+  "title": "Thali Thali",
+  "subtitle": "Share the sweets equally",
+  "summary": "A sharing game. Divide the sweets equally between the plates and choose how many go on each plate.",
+  "category": "puzzle",
+  "tags": ["indian", "pattern", "short-session", "single-player", "relaxing", "casual"],
+  "genre": "bharat-games",
+  "mechanics": ["numbers", "share"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Share the sweets equally and tap the number that goes on each plate. Three lives and a short timer."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/thali-thali.avif",
+    "webp": "/thumbs/thali-thali.webp",
+    "jpeg": "/thumbs/thali-thali.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Thali Thali game card with numbers artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T10:54:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "652d0aca93482dff6675ca1b0663c4cc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49845, "totalGzipBytes": 49845 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "e36bed53d824"
+  }
+}

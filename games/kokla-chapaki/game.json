@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "5PW854AB9Q58V59G994A8TW6QB",
+  "slug": "kokla-chapaki",
+  "title": "Kokla Chapaki",
+  "subtitle": "The Punjabi chain-tag game",
+  "summary": "A Punjabi playground chain-tag game. Dodge the chaser, switch lanes, and keep the chain from catching you.",
+  "category": "action",
+  "tags": ["indian", "traditional", "street", "action", "reflex", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["street", "chase"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Use the left and right arrow keys, or tap the left and right sides of the field, to switch lanes. Avoid the chaser and stay on the field. You have three lives."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/kokla-chapaki.avif",
+    "webp": "/thumbs/kokla-chapaki.webp",
+    "jpeg": "/thumbs/kokla-chapaki.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Kokla Chapaki game card with chase artwork, Punjab colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T17:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "36312b0a8b04ac530ea5e91b4421d58c",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49853, "totalGzipBytes": 49853 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "8fe1db25b60a"
+  }
+}

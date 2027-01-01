@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "7Q5FRZHPXCZW01Q8PN7Q5EM0QP",
+  "slug": "kancha",
+  "title": "Kancha",
+  "subtitle": "Marbles in the dust",
+  "summary": "The street game of marbles, also called kancha. Flick your marble from the ring and knock the target marbles out to score.",
+  "category": "arcade",
+  "tags": ["indian", "traditional", "street", "physics", "pointer", "score-chase"],
+  "genre": "bharat-games",
+  "mechanics": ["flick", "marbles"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Drag from your marble toward a target and release to flick. Knock target marbles out of the ring with your limited shots."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 2,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/kancha.avif",
+    "webp": "/thumbs/kancha.webp",
+    "jpeg": "/thumbs/kancha.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Kancha game card with marbles artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T18:48:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "32312fc98a8410ff1ef54d8bc561c0ac",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49842, "totalGzipBytes": 49842 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "4224739e6a1b"
+  }
+}

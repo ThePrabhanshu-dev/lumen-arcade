@@ -1,0 +1,112 @@
+title: Aadu Puli Attam
+gameId: aadu-puli-attam
+pitch: 'Aadu Puli Attam (Tamil Nadu) — Tigers and goats on a Tamil board. A
+  compact digital version of the Tamil Nadu strategy game. Place fifteen goats,
+  then move them to block three tigers before five goats are captured. Rules:
+  tigers=3, goats=15, need=5 in Tamil Nadu.'
+playerVerb: 'Aadu Puli Attam: Tigers and goats on a Tamil board. Players tigers
+  and goats on a tamil board in a tiger-and-goat board game built for phones and
+  computers.'
+coreLoop: 'A compact digital version of the Tamil Nadu strategy game. Place
+  fifteen goats, then move them to block three tigers before five goats are
+  captured. How Aadu Puli Attam plays: Tap an empty point to place a goat. After
+  all goats are placed, tap a goat and then a neighbouring empty point. Tigers
+  move after you and can jump over a goat. Lose five goats and the tigers win;
+  trap the tigers to win. Rules: tigers=3, goats=15, need=5 in Tamil Nadu.'
+controls:
+  keyboard: 'Aadu Puli Attam keyboard controls: Tap an empty point to place a
+    goat. After all goats are placed, tap a goat and then a neighbouring empty
+    point. Tigers move after you and can jump over a goat. Lose five goats and
+    the tigers win; trap the tigers to win.'
+  pointer: 'Aadu Puli Attam pointer controls: Tigers and goats on a Tamil board.
+    Click, drag, or tap the active area.'
+  touch: 'Aadu Puli Attam touch controls: Tigers and goats on a Tamil board. Large
+    targets fit a 320 pixel wide screen.'
+  gamepad: Gamepad is not supported in Aadu Puli Attam.
+winCondition: 'Aadu Puli Attam from Tamil Nadu: trap every tiger before five
+  goats are captured. Rules: tigers=3, goats=15, need=5 in Tamil Nadu.'
+failConditions:
+  - Aadu Puli Attam ends when its lives run out or its timer reaches zero.
+  - 'Aadu Puli Attam: Tigers and goats on a Tamil board; a wrong move costs a
+    life or a turn where the rules allow.'
+  - Restart resets Aadu Puli Attam (three-tigers) in under two seconds.
+scoring: Aadu Puli Attam points grow with each good move or correct answer. A
+  compact digital version of the Tamil Nadu strategy game. Place fifteen goats,
+  then move them to block three tigers before five goats are captured. The local
+  best for Aadu Puli Attam is kept on this device.
+difficultyCurve:
+  - level: 1
+    second: 18
+    change: 'Aadu Puli Attam · three-tigers · step 1: The opening gives a clear
+      first action, a visible target, and a gentle pace.'
+  - level: 2
+    second: 36
+    change: 'Aadu Puli Attam · three-tigers · step 2: A second choice appears and
+      the player starts to plan one step ahead.'
+  - level: 3
+    second: 54
+    change: 'Aadu Puli Attam · three-tigers · step 3: The pace rises and small
+      mistakes begin to cost points or a life.'
+  - level: 4
+    second: 72
+    change: 'Aadu Puli Attam · three-tigers · step 4: The board or the field becomes
+      busier, so the best move is less obvious.'
+  - level: 5
+    second: 90
+    change: 'Aadu Puli Attam · three-tigers · step 5: The player must balance speed
+      with accuracy to keep the score moving.'
+  - level: 6
+    second: 108
+    change: 'Aadu Puli Attam · three-tigers · step 6: The middle stage asks for a
+      clean run and punishes rushed inputs.'
+  - level: 7
+    second: 126
+    change: 'Aadu Puli Attam · three-tigers · step 7: The pressure grows and the
+      game rewards a calm, repeated rhythm.'
+  - level: 8
+    second: 144
+    change: 'Aadu Puli Attam · three-tigers · step 8: Only a careful plan keeps the
+      score climbing at this stage.'
+  - level: 9
+    second: 162
+    change: 'Aadu Puli Attam · three-tigers · step 9: One mistake can end a good
+      run, so focus matters more than speed.'
+  - level: 10
+    second: 180
+    change: 'Aadu Puli Attam · three-tigers · step 10: The final stage closes the
+      session and compares the score with the local best.'
+sessionLengthSeconds: 180
+firstMinuteHook: 'Aadu Puli Attam opens with “Tigers and goats on a Tamil
+  board”. Tap an empty point to place a goat. After all goats are placed, tap a
+  goat and then a neighbouring empty point. Tigers move after you and can jump
+  over a goat. Lose five goats and the tigers win; trap the tigers to win.
+  Rules: tigers=3, goats=15, need=5 in Tamil Nadu.'
+uniqueMechanic: 'Aadu Puli Attam is a tiger-and-goat board game in Tamil Nadu
+  using three-tigers rules (tigers=3, goats=15, need=5). Rules: tigers=3,
+  goats=15, need=5 in Tamil Nadu.'
+theme: 'Aadu Puli Attam: Tamil Nadu; tiger motif; Tigers and goats on a Tamil
+  board; strategy; tags indian, traditional, board, strategy, challenging,
+  single-player.'
+renderer:
+  primary: canvas2d
+  reason: Aadu Puli Attam uses HTML5 Canvas 2D and DOM controls, so it opens fast
+    without a WebGL2 requirement.
+  fallback: No WebGL2 is needed. Any current phone or computer browser can run the game.
+shaders: []
+gpuBudget:
+  maxRenderScale: 1
+  targetDrawCalls: 30
+  maxShaderPasses: 0
+accessibility:
+  - Aadu Puli Attam uses native buttons for its main actions and works with a
+    keyboard.
+  - The HUD in Aadu Puli Attam has visible Pause, Sound, and Restart buttons.
+  - A polite live region reports the result of each important action in Aadu
+    Puli Attam.
+  - Pausing freezes the timer, and reduced-motion settings remove decorative
+    animation in Aadu Puli Attam.
+originalAssets:
+  - All code, text, and vector art for Aadu Puli Attam are original and live in
+    this repository.
+  - No third-party images, fonts, audio, or trademarks are loaded by this game.
+ads: false

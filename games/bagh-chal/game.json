@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "2CRVBWG2S8P3FJJCY1V4CJCM0A",
+  "slug": "bagh-chal",
+  "title": "Bagh Chal",
+  "subtitle": "The Himalayan tiger trap",
+  "summary": "Played in Sikkim and across the Himalayan foothills. Four cornered tigers face twenty goats in a race between capture and containment.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "challenging", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["tiger-goats", "four-tigers"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Tap an empty point to place a goat. After all goats are placed, tap a goat and then a neighbouring empty point. Tigers move after you and can jump over a goat. Lose five goats and the tigers win; trap the tigers to win."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 4,
+  "estimatedSessionMinutes": 5,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/bagh-chal.avif",
+    "webp": "/thumbs/bagh-chal.webp",
+    "jpeg": "/thumbs/bagh-chal.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Bagh Chal game card with tiger artwork, Sikkim colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 7, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T21:12:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "76632b9a92e2ba1fef63cf198403d4bc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49849, "totalGzipBytes": 49849 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "296cef851c14"
+  }
+}

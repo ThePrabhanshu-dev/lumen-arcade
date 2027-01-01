@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "65MGQ8T6TAR54ZZNVMJX78SWXR",
+  "slug": "pachisi-dash",
+  "title": "Pachisi Dash",
+  "subtitle": "A quick 24-step Pachisi sprint",
+  "summary": "A short Pachisi variant for a coffee break. Twenty-four steps, one rival, and every roll counts.",
+  "category": "strategy",
+  "tags": ["indian", "traditional", "board", "strategy", "short-session", "single-player"],
+  "genre": "bharat-games",
+  "mechanics": ["race", "pachisi-dash"],
+  "renderer": "canvas2d",
+  "webgl2Required": false,
+  "fallback": "No WebGL2 is needed. The game runs with HTML5 Canvas 2D and DOM controls in any current browser.",
+  "shaders": [],
+  "controls": {
+    "keyboard": true,
+    "pointer": true,
+    "touch": true,
+    "gamepad": false,
+    "text": "Press Roll or Space to roll the die. Move around the cross track, send a rival back by landing on it, and reach home first."
+  },
+  "orientation": "any",
+  "minViewport": { "width": 320, "height": 480 },
+  "difficulty": 1,
+  "estimatedSessionMinutes": 2,
+  "gpuBudget": { "maxRenderScale": 1, "targetDrawCalls": 30, "maxShaderPasses": 0 },
+  "entry": "index.html",
+  "thumbnail": {
+    "avif": "/thumbs/pachisi-dash.avif",
+    "webp": "/thumbs/pachisi-dash.webp",
+    "jpeg": "/thumbs/pachisi-dash.jpg",
+    "width": 1280,
+    "height": 800,
+    "alt": "Pachisi Dash game card with race artwork, India colours, and the title in pixel letters."
+  },
+  "license": { "spdx": "MIT", "assetAttributions": [] },
+  "rating": { "scheme": "self-declared", "minimumAge": 3, "descriptors": [] },
+  "createdAt": "2026-12-31T00:00:00+05:30",
+  "publishAt": "2026-12-31T19:06:00+05:30",
+  "status": "published",
+  "featured": false,
+  "originalityHash": "24710b8a8a04180f8f61db0f8421d4fc",
+  "audit": {
+    "bundleSizes": { "initialGzipBytes": 49850, "totalGzipBytes": 49850 },
+    "shaderCompileMs": null,
+    "lighthouse": {
+      "performance": null,
+      "accessibility": null,
+      "bestPractices": null,
+      "seo": null
+    },
+    "testRunId": "desi-generator",
+    "buildHash": "8fdff0a91d44"
+  }
+}
