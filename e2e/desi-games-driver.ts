@@ -12,7 +12,7 @@ function playBase() {
   );
 }
 
-const gameUrl = (slug: string) =>
+export const gameUrl = (slug: string) =>
   `${playBase()}/${slug}/0.1.0/${process.env.LUMEN_E2E_BUILD_HASH ?? '000000000000'}/index.html`;
 
 export function installRandomSeed() {

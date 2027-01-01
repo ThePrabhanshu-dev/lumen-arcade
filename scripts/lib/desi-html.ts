@@ -200,6 +200,29 @@ button:focus-visible { outline: 3px solid var(--accent2, #55d6c2); outline-offse
 .memory-symbol { font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1; color: var(--accent); }
 .memory-card strong { font-size: clamp(0.58rem, 1.6vw, 0.74rem); line-height: 1.15; text-align: center; }
 .memory-back { font-family: Georgia, serif; font-size: clamp(1.5rem, 5vw, 2.2rem); color: rgba(246, 240, 228, 0.45); }
+.stage:focus { outline: none; }
+html.desi-text-large { font-size: 112.5%; }
+html.desi-text-xlarge { font-size: 125%; }
+html.desi-contrast body { color: #fff; background: #000; }
+html.desi-contrast #app { --accent: #ffd400; --accent2: #4fc3ff; background: #000; }
+html.desi-contrast .topbar { background: #000; border-color: #fff; }
+html.desi-contrast .stat, html.desi-contrast .hud button, html.desi-contrast .btn, html.desi-contrast .side-panel, html.desi-contrast .mancala-wrap, html.desi-contrast .sq-board, html.desi-contrast .word-card, html.desi-contrast .street-card, html.desi-contrast .festival-card, html.desi-contrast .pad-board, html.desi-contrast .track-strip, html.desi-contrast .quiz-feedback, html.desi-contrast .choice-btn { color: #fff; background: #000; border-color: #fff; }
+html.desi-contrast .stat b, html.desi-contrast .hint, html.desi-contrast .overlay-text, html.desi-contrast .mini, html.desi-contrast .status, html.desi-contrast .stat, html.desi-contrast .lane-label, html.desi-contrast .quiz-feedback p { color: #fff; }
+html.desi-contrast .overlay { background: rgba(0, 0, 0, 0.94); }
+html.desi-contrast .overlay-card { background: #000; border-color: #fff; }
+html.desi-contrast .brand, html.desi-contrast .brand .game-name, html.desi-contrast .kicker { color: #ffd400; }
+html.desi-contrast .btn-primary { color: #000; background: #ffd400; border-color: #fff; box-shadow: none; }
+html.desi-contrast .btn-primary:hover { background: #ffe14d; }
+html.desi-contrast .btn-ghost { color: #fff; background: #000; border-color: #fff; }
+html.desi-contrast .choice-btn.is-right { color: #000; background: #4fc3ff; border-color: #fff; }
+html.desi-contrast .choice-btn.is-wrong { color: #000; background: #ffb000; border-color: #fff; }
+html.desi-contrast .tg-point { color: #fff; background: #000; border-color: #fff; }
+html.desi-contrast .tg-point.is-tiger { color: #000; background: #ffb000; }
+html.desi-contrast .tg-point.is-goat { color: #000; background: #4fc3ff; }
+html.desi-contrast .morris-point.p1, html.desi-contrast .runner-you, html.desi-contrast .token-you { color: #000; background: #4fc3ff; }
+html.desi-contrast .morris-point.p2, html.desi-contrast .runner-rival, html.desi-contrast .token-ai { color: #000; background: #ffb000; }
+html.desi-contrast .pit-ai .stones { color: #ffd400; }
+html.desi-contrast .sq.goal, html.desi-contrast .track-sq.goal { color: #000; background: #ffd400; }
 @media (max-width: 700px) {
   .tg-layout, .morris-layout { grid-template-columns: 1fr; max-width: 520px; }
   .side-panel { padding: 0.7rem 0.9rem; }
@@ -248,10 +271,12 @@ export function buildGameHtml(slug: string, title: string): string {
           <span class="stat">Score <b id="score">0</b></span>
           <button type="button" id="pauseBtn">Pause</button>
           <button type="button" id="muteBtn" aria-pressed="false">Sound on</button>
+          <button type="button" id="textSizeBtn">Text 100%</button>
+          <button type="button" id="contrastBtn" aria-pressed="false">High contrast</button>
           <button type="button" id="restartBtn">Restart</button>
         </div>
       </header>
-      <main id="stage" class="stage"></main>
+      <main id="stage" class="stage" tabindex="-1"></main>
       <p id="status" class="status" role="status" aria-live="polite"></p>
     </div>
     <div id="overlay" class="overlay hidden"></div>

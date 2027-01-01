@@ -15,11 +15,7 @@ async function runEngine(page: Page, engine: DesiEngine) {
 }
 
 test.describe('Bharat Games deep gameplay', () => {
-  test.beforeEach(async ({ page, browserName }) => {
-    test.skip(
-      browserName !== 'chromium',
-      'Deep gameplay checks run in Chromium; the portal suite covers all browsers.',
-    );
+  test.beforeEach(async ({ page }) => {
     test.setTimeout(300_000);
     await page.clock.install();
     await page.addInitScript(installRandomSeed);

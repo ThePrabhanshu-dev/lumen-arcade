@@ -20,6 +20,8 @@
   const timerLabelEl = $('#timerLabel');
   const pauseBtn = $('#pauseBtn');
   const muteBtn = $('#muteBtn');
+  const textSizeBtn = $('#textSizeBtn');
+  const contrastBtn = $('#contrastBtn');
   const restartBtn = $('#restartBtn');
 
   let engine = null;
@@ -36,11 +38,49 @@
   const keys = new Set();
 
   const storageKey = 'lumen:desi:' + game.slug + ':best';
+  const prefsKey = 'lumen:desi:prefs';
+  const prefs = { text: 1, contrast: false };
   let best = 0;
   try {
     best = Number(window.localStorage.getItem(storageKey) || 0) || 0;
   } catch {
     best = 0;
+  }
+  try {
+    const saved = JSON.parse(window.localStorage.getItem(prefsKey) || '{}');
+    if (saved && [1, 2, 3].includes(saved.text)) prefs.text = saved.text;
+    prefs.contrast = Boolean(saved && saved.contrast);
+  } catch {
+    /* ignore */
+  }
+
+  function applyPrefs() {
+    const root = document.documentElement;
+    if (!root) return;
+    root.classList.toggle('desi-text-large', prefs.text === 2);
+    root.classList.toggle('desi-text-xlarge', prefs.text === 3);
+    root.classList.toggle('desi-contrast', prefs.contrast);
+    if (textSizeBtn) {
+      const pct = prefs.text === 3 ? 130 : prefs.text === 2 ? 115 : 100;
+      const label = `Text ${pct}%`;
+      textSizeBtn.textContent = label;
+      textSizeBtn.setAttribute('aria-label', `${label}. Change text size`);
+    }
+    if (contrastBtn) {
+      const label = prefs.contrast ? 'High contrast on' : 'High contrast';
+      contrastBtn.textContent = label;
+      contrastBtn.setAttribute('aria-pressed', String(prefs.contrast));
+      contrastBtn.setAttribute('aria-label', `${label}. Colourblind-safe colours`);
+    }
+  }
+
+  function savePrefs() {
+    try {
+      window.localStorage.setItem(prefsKey, JSON.stringify(prefs));
+    } catch {
+      /* ignore */
+    }
+    applyPrefs();
   }
 
   const num = (name, fallback) => {
@@ -141,7 +181,10 @@
     if (timerLabelEl) timerLabelEl.textContent = 'Time';
   }
 
+  let focusBeforeOverlay = null;
+
   function overlayCard(kicker, title, body, buttons) {
+    if (overlay.classList.contains('hidden')) focusBeforeOverlay = document.activeElement;
     overlay.innerHTML = `<div class="overlay-card" role="dialog" aria-modal="true" aria-label="${esc(title)}">
       <p class="kicker">${esc(kicker)}</p>
       <h2>${esc(title)}</h2>
@@ -161,11 +204,25 @@
         if (button && button.action) button.action();
       });
     });
+    const focusTarget = overlay.querySelector('.btn-primary') || overlay.querySelector('button');
+    if (focusTarget && typeof focusTarget.focus === 'function') {
+      focusTarget.focus({ preventScroll: true });
+    }
   }
 
   function hideOverlay() {
+    const hadFocus = overlay.contains(document.activeElement);
     overlay.classList.add('hidden');
     overlay.innerHTML = '';
+    if (hadFocus) {
+      const target =
+        focusBeforeOverlay &&
+        focusBeforeOverlay !== document.body &&
+        document.contains(focusBeforeOverlay)
+          ? focusBeforeOverlay
+          : stage;
+      if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+    }
   }
 
   function startRun() {
@@ -251,18 +308,55 @@
     else pauseGame();
   });
   restartBtn.addEventListener('click', startRun);
-  muteBtn.addEventListener('click', () => {
+  function toggleMute() {
     muted = !muted;
     muteBtn.textContent = muted ? 'Sound off' : 'Sound on';
     muteBtn.setAttribute('aria-pressed', String(muted));
     if (!muted) tone(520, 0.05, 'sine', 0.03);
-  });
+  }
+  muteBtn.addEventListener('click', toggleMute);
+  if (textSizeBtn) {
+    textSizeBtn.addEventListener('click', () => {
+      prefs.text = prefs.text >= 3 ? 1 : prefs.text + 1;
+      savePrefs();
+    });
+  }
+  if (contrastBtn) {
+    contrastBtn.addEventListener('click', () => {
+      prefs.contrast = !prefs.contrast;
+      savePrefs();
+    });
+  }
   document.addEventListener('keydown', (event) => {
     keys.add(event.code);
     if (['Space', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.code)) {
-      if (running && !over) event.preventDefault();
+      if (running && !paused && !over) event.preventDefault();
     }
     if (event.repeat) return;
+    if (!overlay.classList.contains('hidden')) {
+      if (event.key === 'Escape' && paused) {
+        resumeGame();
+        return;
+      }
+      if (event.key === 'Tab') {
+        const focusable = Array.from(overlay.querySelectorAll('button:not(:disabled)'));
+        if (focusable.length > 0) {
+          const first = focusable[0];
+          const last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+          }
+        }
+      }
+    }
+    if (event.code === 'KeyM') {
+      toggleMute();
+      return;
+    }
     if (event.code === 'KeyP' && running && !over) {
       if (paused) resumeGame();
       else pauseGame();
@@ -4582,15 +4676,19 @@
   // __ENGINE_FUNCTIONS__
 
   describeTime();
+  applyPrefs();
   app.style.setProperty('--accent', P[1]);
   app.style.setProperty('--accent2', P[2]);
   engine = createEngine();
   setScoreSilent(0);
   updateTimer();
   if (engine) engine.reset();
-  overlayCard('Bharat Games', game.title, `${game.subtitle}. ${game.howTo}`, [
-    { label: 'Start game', primary: true, action: startRun },
-  ]);
+  overlayCard(
+    'Bharat Games',
+    game.title,
+    `${game.subtitle}. ${game.howTo} Keyboard: P pauses, M mutes.`,
+    [{ label: 'Start game', primary: true, action: startRun }],
+  );
   post('ready', { gameId: game.slug });
   window.setTimeout(() => post('ready', { gameId: game.slug }), 150);
   window.addEventListener('load', () => {

@@ -68,7 +68,7 @@ games/
 scripts/                  Gates: validate, originality, shaders, bundle audit, portal audit, headers, daily dry-run
   build-desi-games.ts     Generates Bharat Games bundles, manifests, specs, and thumbnails
   lib/desi-*.ts|js        Bharat Games catalog, content, shared runtime, pixel-art thumbnails, HTML shell
-e2e/                      Playwright portal smoke, axe checks, deferred iframe test, and deep Bharat Games gameplay checks
+e2e/                      Playwright portal smoke, axe checks, deferred iframe test, deep Bharat Games gameplay checks, and Bharat Games accessibility checks
 docs/decisions/           Architecture decision records
 docs/runbooks/            Rollback, takedown, incident, publishing
 .github/workflows/        ci, preview, daily-publish, nightly-audit, dependency-review
@@ -121,7 +121,9 @@ reproductions of every regional version.
 - Thumbnails in `apps/portal/public/thumbs/` are original 1280x800 SVGs rendered to AVIF, WebP, and
   JPEG. Each thumbnail draws the game title in a 5x7 pixel font so players can identify the game.
 - All 108 games use HTML5 Canvas 2D and DOM controls (`renderer: canvas2d`, `webgl2Required: false`,
-  no shaders), keyboard, pointer, and touch input, pause, mute, restart, and a local best score.
+  no shaders), keyboard, pointer, and touch input, pause, mute, restart, a local best score,
+  adjustable text size (100/115/130%), and a high-contrast colourblind-safe DOM theme. P pauses, M
+  mutes, and Escape resumes from pause.
 - Generated manifests, specs, and thumbnails are committed. `dist/` is ignored and rebuilt.
 - The play-origin workflow must run `pnpm build:desi` before it copies bundles.
 

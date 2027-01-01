@@ -4,6 +4,10 @@ All notable changes use Conventional Commits and are listed newest first.
 
 ## 2027-01-01
 
+- **test(games):** run the deep Bharat Games gameplay suite in Firefox and WebKit as well as Chromium.
+- **feat(games):** add persisted text size (100/115/130%) and high-contrast colourblind-safe DOM theme controls to Bharat Games, focus-managed dialogs, Escape to resume from pause, and M to mute.
+- **test(games):** add `e2e/desi-games-a11y.spec.ts` with axe and keyboard-only checks for all 108 games in Chromium and one game per engine in every browser.
+
 - **test(e2e):** add deep Bharat Games browser gameplay checks in `e2e/desi-games.spec.ts` and `e2e/desi-games-driver.ts`. Every one of the 108 games is played through its engine main action to a game-over or round-complete overlay in Chromium. The Playwright config now builds the desi bundles and starts the local play origin for the suite.
 - **fix(games):** fix the Bharat Games word language mode so options show the word text instead of `[object Object]` and correct answers score. Fix coconut shy ballistics so an aimed coconut throw can hit a target. Enable keyboard aim with the arrow keys and Space for all flick games. Use the correct number of Mancala pit columns for five- and six-pit variants, and clean up window pointer listeners when street raid and kite rounds restart.
 

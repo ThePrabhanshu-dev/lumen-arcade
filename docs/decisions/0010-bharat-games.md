@@ -53,7 +53,11 @@ reproduction of every regional version. The catalog and README files say this pl
   hash and requires a new play-origin upload for those games.
 - These games use HTML5 Canvas 2D and DOM controls, not WebGL2. The schema still requires a
   renderer value, so they declare `canvas2d` with `webgl2Required: false` and no shaders.
-- Each new game has a generator check and a deep Chromium Playwright gameplay check in
+- Each new game has a generator check and a deep Playwright gameplay check in
   `e2e/desi-games.spec.ts`. The suite plays every game through its engine main action to a
-  game-over or round-complete overlay. Firefox and WebKit deep runs remain open and are tracked
-  in `KNOWN_GAPS.md`.
+  game-over or round-complete overlay in Chromium, Firefox, and WebKit.
+- `e2e/desi-games-a11y.spec.ts` runs axe and keyboard-only checks. It sweeps all 108 games in
+  Chromium and checks one game per engine in every browser. Game pages have text size
+  (100/115/130%) and high-contrast colourblind-safe DOM palette controls stored in local storage,
+  focus-managed dialogs, Escape to resume from pause, and M to mute. Canvas artwork keeps its game
+  palette when the high-contrast setting is on.
