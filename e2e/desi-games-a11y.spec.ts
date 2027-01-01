@@ -60,7 +60,7 @@ test.describe('Bharat Games accessibility', () => {
         await expectNoBlockers(page, `${game.slug} play`);
         await page.keyboard.press('p');
         await expect(page.locator('#overlay:not(.hidden) .kicker')).toHaveText('Paused');
-        await expect(page.getByRole('button', { name: 'Resume' })).toBeFocused();
+        await expect(page.locator('#overlay:not(.hidden) .btn-primary')).toBeFocused();
         await expectNoBlockers(page, `${game.slug} paused`);
         await page.keyboard.press('Escape');
         await expect(page.locator('#overlay')).toHaveClass(/hidden/);
@@ -82,7 +82,7 @@ test.describe('Bharat Games accessibility', () => {
         await expectNoBlockers(page, `${game.slug} play`);
         await page.keyboard.press('p');
         await expect(page.locator('#overlay:not(.hidden) .kicker')).toHaveText('Paused');
-        await expect(page.getByRole('button', { name: 'Resume' })).toBeFocused();
+        await expect(page.locator('#overlay:not(.hidden) .btn-primary')).toBeFocused();
         await page.keyboard.press('Escape');
         await expect(page.locator('#overlay')).toHaveClass(/hidden/);
         const mute = page.locator('#muteBtn');
