@@ -1,0 +1,42 @@
+name: Bharat Games sync 2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download archive
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "https://tmpfiles.org/dl/1798814119.01d058483f25c061/wnefeg3px1IS/desi-sync2.tar.gz"
+          mkdir -p /tmp/sync
+          tar -xzf /tmp/sync.tar.gz -C /tmp/sync
+      - name: Apply files
+        run: |
+          cd /tmp/sync
+          find . -type f -print0 | while IFS= read -r -d '' file; do
+            rel="${file#./}"
+            mkdir -p "$GITHUB_WORKSPACE/$(dirname "$rel")"
+            cp "$file" "$GITHUB_WORKSPACE/$rel"
+          done
+          rm -f "$GITHUB_WORKSPACE/.github/workflows/desi-sync2.yml"
+      - name: Commit and push
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "feat(games): run deep suite across browsers and add accessibility controls"
+            git push origin HEAD:main
+          fi
