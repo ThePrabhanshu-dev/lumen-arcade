@@ -3,13 +3,14 @@ gameId: memory-instruments
 pitch: 'Instrument Pairs (India) — Match the sounds of India. A memory-pairs
   game with six Indian instruments: sitar, tabla, mridangam, bansuri, sarangi,
   and dholak. Pairs: ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦ Sarangi, ◈
-  Dholak.'
+  Dholak, ◍ Shehnai, ♩ Ghatam.'
 playerVerb: 'Instrument Pairs: Match the sounds of India. Players match the
   sounds of india in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory-pairs game with six Indian instruments: sitar, tabla,
   mridangam, bansuri, sarangi, and dholak. How Instrument Pairs plays: Tap two
   cards to turn them over. Match every pair with as few moves as you can. Pairs:
-  ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak.'
+  ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak, ◍ Shehnai, ♩
+  Ghatam.'
 controls:
   keyboard: 'Instrument Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -20,7 +21,7 @@ controls:
   gamepad: Gamepad is not supported in Instrument Pairs.
 winCondition: 'Instrument Pairs from India: match every pair on the board with
   as few moves as possible. Pairs: ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦
-  Sarangi, ◈ Dholak.'
+  Sarangi, ◈ Dholak, ◍ Shehnai, ♩ Ghatam.'
 failConditions:
   - Instrument Pairs ends when its lives run out or its timer reaches zero.
   - 'Instrument Pairs: Match the sounds of India; a wrong move costs a life or a
@@ -74,10 +75,11 @@ difficultyCurve:
 sessionLengthSeconds: 210
 firstMinuteHook: 'Instrument Pairs opens with “Match the sounds of India”. Tap
   two cards to turn them over. Match every pair with as few moves as you can.
-  Pairs: ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak.'
+  Pairs: ♪ Sitar, ◉ Tabla, ▣ Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak, ◍
+  Shehnai, ♩ Ghatam.'
 uniqueMechanic: 'Instrument Pairs is a memory-pairs game in India using
   instruments rules (Default rules and controls.). Pairs: ♪ Sitar, ◉ Tabla, ▣
-  Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak.'
+  Mridangam, ▬ Bansuri, ✦ Sarangi, ◈ Dholak, ◍ Shehnai, ♩ Ghatam.'
 theme: 'Instrument Pairs: India; memory motif; Match the sounds of India;
   puzzle; tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -93,11 +95,16 @@ gpuBudget:
 accessibility:
   - Instrument Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Instrument Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Instrument Pairs has visible Pause, Sound, How to play, Text
+    size, High contrast, and Restart buttons.
+  - Instrument Pairs has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in
     Instrument Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Instrument Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Instrument Pairs.
 originalAssets:
   - All code, text, and vector art for Instrument Pairs are original and live in
     this repository.

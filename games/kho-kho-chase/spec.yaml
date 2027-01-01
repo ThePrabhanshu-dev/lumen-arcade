@@ -94,11 +94,16 @@ gpuBudget:
 accessibility:
   - Kho Kho Chase uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Kho Kho Chase has visible Pause, Sound, and Restart buttons.
+  - The HUD in Kho Kho Chase has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Kho Kho Chase has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Kho Kho
     Chase.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Kho Kho Chase.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Kho Kho Chase.
 originalAssets:
   - All code, text, and vector art for Kho Kho Chase are original and live in
     this repository.

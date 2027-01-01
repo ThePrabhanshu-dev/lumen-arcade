@@ -100,11 +100,16 @@ gpuBudget:
 accessibility:
   - Geography of India uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Geography of India has visible Pause, Sound, and Restart buttons.
+  - The HUD in Geography of India has visible Pause, Sound, How to play, Text
+    size, High contrast, and Restart buttons.
+  - Geography of India has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in
     Geography of India.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Geography of India.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Geography of India.
 originalAssets:
   - All code, text, and vector art for Geography of India are original and live
     in this repository.

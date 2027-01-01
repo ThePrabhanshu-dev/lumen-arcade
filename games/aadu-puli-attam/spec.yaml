@@ -100,11 +100,16 @@ gpuBudget:
 accessibility:
   - Aadu Puli Attam uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Aadu Puli Attam has visible Pause, Sound, and Restart buttons.
+  - The HUD in Aadu Puli Attam has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Aadu Puli Attam has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Aadu
     Puli Attam.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Aadu Puli Attam.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Aadu Puli Attam.
 originalAssets:
   - All code, text, and vector art for Aadu Puli Attam are original and live in
     this repository.

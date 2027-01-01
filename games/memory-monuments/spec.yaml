@@ -3,14 +3,14 @@ gameId: memory-monuments
 pitch: 'Monument Pairs (India) — Match India’s heritage sites. A memory-pairs
   game with six Indian monuments: Taj Mahal, Hampi, Konark, Charminar, Qutub
   Minar, and Red Fort. Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣
-  Qutub Minar, ■ Red Fort.'
+  Qutub Minar, ■ Red Fort, ♜ Gateway of India, ⌘ Meenakshi Temple.'
 playerVerb: 'Monument Pairs: Match India’s heritage sites. Players match india’s
   heritage sites in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory-pairs game with six Indian monuments: Taj Mahal, Hampi,
   Konark, Charminar, Qutub Minar, and Red Fort. How Monument Pairs plays: Tap
   two cards to turn them over. Match every pair with as few moves as you can.
-  Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣ Qutub Minar, ■ Red
-  Fort.'
+  Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣ Qutub Minar, ■ Red Fort,
+  ♜ Gateway of India, ⌘ Meenakshi Temple.'
 controls:
   keyboard: 'Monument Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -21,7 +21,7 @@ controls:
   gamepad: Gamepad is not supported in Monument Pairs.
 winCondition: 'Monument Pairs from India: match every pair on the board with as
   few moves as possible. Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣
-  Qutub Minar, ■ Red Fort.'
+  Qutub Minar, ■ Red Fort, ♜ Gateway of India, ⌘ Meenakshi Temple.'
 failConditions:
   - Monument Pairs ends when its lives run out or its timer reaches zero.
   - 'Monument Pairs: Match India’s heritage sites; a wrong move costs a life or
@@ -75,11 +75,11 @@ difficultyCurve:
 sessionLengthSeconds: 300
 firstMinuteHook: 'Monument Pairs opens with “Match India’s heritage sites”. Tap
   two cards to turn them over. Match every pair with as few moves as you can.
-  Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣ Qutub Minar, ■ Red
-  Fort.'
+  Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚ Charminar, ▣ Qutub Minar, ■ Red Fort,
+  ♜ Gateway of India, ⌘ Meenakshi Temple.'
 uniqueMechanic: 'Monument Pairs is a memory-pairs game in India using monuments
   rules (Default rules and controls.). Pairs: ◈ Taj Mahal, ✦ Hampi, ☀ Konark, ✚
-  Charminar, ▣ Qutub Minar, ■ Red Fort.'
+  Charminar, ▣ Qutub Minar, ■ Red Fort, ♜ Gateway of India, ⌘ Meenakshi Temple.'
 theme: 'Monument Pairs: India; memory motif; Match India’s heritage sites;
   puzzle; tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -95,11 +95,16 @@ gpuBudget:
 accessibility:
   - Monument Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Monument Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Monument Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Monument Pairs has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Monument
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Monument Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Monument Pairs.
 originalAssets:
   - All code, text, and vector art for Monument Pairs are original and live in
     this repository.

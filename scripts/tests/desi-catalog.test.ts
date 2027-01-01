@@ -8,6 +8,7 @@ import { simHashSpecification } from '@lumen/catalog';
 
 import { DESI_GAMES } from '../lib/desi-catalog';
 import { DESI_CONTENT } from '../lib/desi-content';
+import { buildGameHelp } from '../lib/desi-help';
 import { GAMES_ROOT, ROOT } from '../lib/project';
 
 const ENGINE_COUNTS = {
@@ -51,7 +52,7 @@ describe('Bharat Games collection', () => {
   it('has complete quiz, language, chain, and memory content', () => {
     expect(Object.keys(DESI_CONTENT.languages)).toHaveLength(10);
     for (const language of Object.values(DESI_CONTENT.languages)) {
-      expect(language.words.length).toBeGreaterThanOrEqual(12);
+      expect(language.words.length).toBeGreaterThanOrEqual(20);
       expect(new Set(language.words.map((item) => item.word)).size).toBe(language.words.length);
       for (const word of language.words) {
         expect(word.roman.length).toBeGreaterThan(0);
@@ -67,7 +68,7 @@ describe('Bharat Games collection', () => {
 
     expect(Object.keys(DESI_CONTENT.quizzes)).toHaveLength(14);
     for (const questions of Object.values(DESI_CONTENT.quizzes)) {
-      expect(questions).toHaveLength(6);
+      expect(questions).toHaveLength(10);
       for (const question of questions) {
         expect(question.options).toHaveLength(4);
         expect(new Set(question.options).size).toBe(4);
@@ -79,8 +80,19 @@ describe('Bharat Games collection', () => {
 
     expect(Object.keys(DESI_CONTENT.memories)).toHaveLength(12);
     for (const pairs of Object.values(DESI_CONTENT.memories)) {
-      expect(pairs).toHaveLength(6);
-      expect(new Set(pairs.map((pair) => pair.label)).size).toBe(6);
+      expect(pairs).toHaveLength(8);
+      expect(new Set(pairs.map((pair) => pair.label)).size).toBe(8);
+    }
+  });
+
+  it('gives every game a four-part How to play panel', () => {
+    for (const game of DESI_GAMES) {
+      const help = buildGameHelp(game, DESI_CONTENT);
+      for (const field of [help.goal, help.controls, help.scoring, help.ending]) {
+        expect(field.length).toBeGreaterThan(20);
+        expect(field).not.toMatch(/undefined|\[object Object\]/);
+      }
+      expect(help.goal).not.toEqual(game.howTo);
     }
   });
 

@@ -92,11 +92,16 @@ gpuBudget:
 accessibility:
   - Cricket Runs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Cricket Runs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Cricket Runs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Cricket Runs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Cricket
     Runs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Cricket Runs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Cricket Runs.
 originalAssets:
   - All code, text, and vector art for Cricket Runs are original and live in
     this repository.

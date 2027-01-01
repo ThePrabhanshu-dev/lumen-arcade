@@ -93,11 +93,16 @@ gpuBudget:
 accessibility:
   - Ludo India uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Ludo India has visible Pause, Sound, and Restart buttons.
+  - The HUD in Ludo India has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Ludo India has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Ludo
     India.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Ludo India.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Ludo India.
 originalAssets:
   - All code, text, and vector art for Ludo India are original and live in this
     repository.

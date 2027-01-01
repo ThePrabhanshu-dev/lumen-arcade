@@ -2,13 +2,14 @@ title: Flower Pairs
 gameId: memory-flowers
 pitch: 'Flower Pairs (India) — Match the flowers of India. A memory game with
   six flowers: lotus, marigold, jasmine, hibiscus, orchid, and sunflower. Pairs:
-  ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower.'
+  ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower, ❃ Kadamba,
+  ✼ Lily.'
 playerVerb: 'Flower Pairs: Match the flowers of India. Players match the flowers
   of india in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory game with six flowers: lotus, marigold, jasmine, hibiscus,
   orchid, and sunflower. How Flower Pairs plays: Tap two cards to turn them
   over. Match every pair with as few moves as you can. Pairs: ✿ Lotus, ❁
-  Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower.'
+  Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower, ❃ Kadamba, ✼ Lily.'
 controls:
   keyboard: 'Flower Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -19,7 +20,7 @@ controls:
   gamepad: Gamepad is not supported in Flower Pairs.
 winCondition: 'Flower Pairs from India: match every pair on the board with as
   few moves as possible. Pairs: ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹ Hibiscus, ❀
-  Orchid, ✻ Sunflower.'
+  Orchid, ✻ Sunflower, ❃ Kadamba, ✼ Lily.'
 failConditions:
   - Flower Pairs ends when its lives run out or its timer reaches zero.
   - 'Flower Pairs: Match the flowers of India; a wrong move costs a life or a
@@ -72,10 +73,11 @@ difficultyCurve:
 sessionLengthSeconds: 300
 firstMinuteHook: 'Flower Pairs opens with “Match the flowers of India”. Tap two
   cards to turn them over. Match every pair with as few moves as you can. Pairs:
-  ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower.'
+  ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹ Hibiscus, ❀ Orchid, ✻ Sunflower, ❃ Kadamba,
+  ✼ Lily.'
 uniqueMechanic: 'Flower Pairs is a memory-pairs game in India using flowers
   rules (Default rules and controls.). Pairs: ✿ Lotus, ❁ Marigold, ✾ Jasmine, ✹
-  Hibiscus, ❀ Orchid, ✻ Sunflower.'
+  Hibiscus, ❀ Orchid, ✻ Sunflower, ❃ Kadamba, ✼ Lily.'
 theme: 'Flower Pairs: India; memory motif; Match the flowers of India; puzzle;
   tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -91,11 +93,16 @@ gpuBudget:
 accessibility:
   - Flower Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Flower Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Flower Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Flower Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Flower
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Flower Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Flower Pairs.
 originalAssets:
   - All code, text, and vector art for Flower Pairs are original and live in
     this repository.

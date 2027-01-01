@@ -92,10 +92,15 @@ gpuBudget:
   maxShaderPasses: 0
 accessibility:
   - Pachisi uses native buttons for its main actions and works with a keyboard.
-  - The HUD in Pachisi has visible Pause, Sound, and Restart buttons.
+  - The HUD in Pachisi has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Pachisi has a How to play panel with Goal, Controls, Scoring, and Game over
+    sections.
   - A polite live region reports the result of each important action in Pachisi.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Pachisi.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Pachisi.
 originalAssets:
   - All code, text, and vector art for Pachisi are original and live in this
     repository.

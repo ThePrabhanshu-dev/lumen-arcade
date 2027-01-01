@@ -106,11 +106,16 @@ gpuBudget:
 accessibility:
   - Nine Men’s Morris uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Nine Men’s Morris has visible Pause, Sound, and Restart buttons.
+  - The HUD in Nine Men’s Morris has visible Pause, Sound, How to play, Text
+    size, High contrast, and Restart buttons.
+  - Nine Men’s Morris has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Nine
     Men’s Morris.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Nine Men’s Morris.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Nine Men’s Morris.
 originalAssets:
   - All code, text, and vector art for Nine Men’s Morris are original and live
     in this repository.

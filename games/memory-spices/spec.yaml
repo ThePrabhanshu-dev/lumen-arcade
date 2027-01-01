@@ -2,14 +2,15 @@ title: Spice Pairs
 gameId: memory-spices
 pitch: 'Spice Pairs (India) — Match the spices of an Indian kitchen. A memory
   game with six kitchen spices: haldi, mirchi, elaichi, laung, dalchini, and
-  jeera. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera.'
+  jeera. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera, ❋
+  Kalonji, ❖ Saunf.'
 playerVerb: 'Spice Pairs: Match the spices of an Indian kitchen. Players match
   the spices of an indian kitchen in a memory-pairs game built for phones and
   computers.'
 coreLoop: 'A memory game with six kitchen spices: haldi, mirchi, elaichi, laung,
   dalchini, and jeera. How Spice Pairs plays: Tap two cards to turn them over.
   Match every pair with as few moves as you can. Pairs: ✹ Haldi, ◈ Mirchi, ✦
-  Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera.'
+  Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera, ❋ Kalonji, ❖ Saunf.'
 controls:
   keyboard: 'Spice Pairs keyboard controls: Tap two cards to turn them over. Match
     every pair with as few moves as you can.'
@@ -20,7 +21,7 @@ controls:
   gamepad: Gamepad is not supported in Spice Pairs.
 winCondition: 'Spice Pairs from India: match every pair on the board with as few
   moves as possible. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳
-  Jeera.'
+  Jeera, ❋ Kalonji, ❖ Saunf.'
 failConditions:
   - Spice Pairs ends when its lives run out or its timer reaches zero.
   - 'Spice Pairs: Match the spices of an Indian kitchen; a wrong move costs a
@@ -73,11 +74,11 @@ difficultyCurve:
 sessionLengthSeconds: 270
 firstMinuteHook: 'Spice Pairs opens with “Match the spices of an Indian
   kitchen”. Tap two cards to turn them over. Match every pair with as few moves
-  as you can. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳
-  Jeera.'
+  as you can. Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬ Dalchini, ✳ Jeera,
+  ❋ Kalonji, ❖ Saunf.'
 uniqueMechanic: 'Spice Pairs is a memory-pairs game in India using spices rules
   (Default rules and controls.). Pairs: ✹ Haldi, ◈ Mirchi, ✦ Elaichi, ✚ Laung, ▬
-  Dalchini, ✳ Jeera.'
+  Dalchini, ✳ Jeera, ❋ Kalonji, ❖ Saunf.'
 theme: 'Spice Pairs: India; memory motif; Match the spices of an Indian kitchen;
   puzzle; tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -93,11 +94,16 @@ gpuBudget:
 accessibility:
   - Spice Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Spice Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Spice Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Spice Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Spice
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Spice Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Spice Pairs.
 originalAssets:
   - All code, text, and vector art for Spice Pairs are original and live in this
     repository.

@@ -97,11 +97,16 @@ gpuBudget:
 accessibility:
   - Bornomala Bengali uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Bornomala Bengali has visible Pause, Sound, and Restart buttons.
+  - The HUD in Bornomala Bengali has visible Pause, Sound, How to play, Text
+    size, High contrast, and Restart buttons.
+  - Bornomala Bengali has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in
     Bornomala Bengali.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Bornomala Bengali.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Bornomala Bengali.
 originalAssets:
   - All code, text, and vector art for Bornomala Bengali are original and live
     in this repository.

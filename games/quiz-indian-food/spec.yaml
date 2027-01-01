@@ -96,11 +96,16 @@ gpuBudget:
 accessibility:
   - Indian Food uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Indian Food has visible Pause, Sound, and Restart buttons.
+  - The HUD in Indian Food has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Indian Food has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Indian
     Food.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Indian Food.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Indian Food.
 originalAssets:
   - All code, text, and vector art for Indian Food are original and live in this
     repository.

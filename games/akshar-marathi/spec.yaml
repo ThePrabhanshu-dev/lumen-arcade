@@ -98,11 +98,16 @@ gpuBudget:
 accessibility:
   - Akshar Marathi uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Akshar Marathi has visible Pause, Sound, and Restart buttons.
+  - The HUD in Akshar Marathi has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Akshar Marathi has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Akshar
     Marathi.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Akshar Marathi.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Akshar Marathi.
 originalAssets:
   - All code, text, and vector art for Akshar Marathi are original and live in
     this repository.

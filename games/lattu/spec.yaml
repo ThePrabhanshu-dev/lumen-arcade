@@ -93,10 +93,15 @@ gpuBudget:
   maxShaderPasses: 0
 accessibility:
   - Lattu uses native buttons for its main actions and works with a keyboard.
-  - The HUD in Lattu has visible Pause, Sound, and Restart buttons.
+  - The HUD in Lattu has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Lattu has a How to play panel with Goal, Controls, Scoring, and Game over
+    sections.
   - A polite live region reports the result of each important action in Lattu.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Lattu.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Lattu.
 originalAssets:
   - All code, text, and vector art for Lattu are original and live in this
     repository.

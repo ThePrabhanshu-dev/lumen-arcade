@@ -20,6 +20,8 @@
   const timerLabelEl = $('#timerLabel');
   const pauseBtn = $('#pauseBtn');
   const muteBtn = $('#muteBtn');
+  const helpBtn = $('#helpBtn');
+  const levelBtn = $('#levelBtn');
   const textSizeBtn = $('#textSizeBtn');
   const contrastBtn = $('#contrastBtn');
   const restartBtn = $('#restartBtn');
@@ -39,7 +41,9 @@
 
   const storageKey = 'lumen:desi:' + game.slug + ':best';
   const prefsKey = 'lumen:desi:prefs';
-  const prefs = { text: 1, contrast: false };
+  const prefs = { text: 1, contrast: false, level: 1 };
+  const LEVEL_NAMES = ['Easy', 'Normal', 'Hard'];
+  const LEVEL_ENGINES = ['tiger-goats', 'mancala', 'morris'];
   let best = 0;
   try {
     best = Number(window.localStorage.getItem(storageKey) || 0) || 0;
@@ -50,6 +54,7 @@
     const saved = JSON.parse(window.localStorage.getItem(prefsKey) || '{}');
     if (saved && [1, 2, 3].includes(saved.text)) prefs.text = saved.text;
     prefs.contrast = Boolean(saved && saved.contrast);
+    if (saved && [0, 1, 2].includes(saved.level)) prefs.level = saved.level;
   } catch {
     /* ignore */
   }
@@ -72,6 +77,20 @@
       contrastBtn.setAttribute('aria-pressed', String(prefs.contrast));
       contrastBtn.setAttribute('aria-label', `${label}. Colourblind-safe colours`);
     }
+    if (levelBtn) {
+      const showLevel = LEVEL_ENGINES.includes(game.engine);
+      levelBtn.hidden = !showLevel;
+      const levelName = LEVEL_NAMES[prefs.level] || 'Normal';
+      levelBtn.textContent = `Level: ${levelName}`;
+      levelBtn.setAttribute('aria-label', `Computer difficulty: ${levelName}. Change difficulty`);
+    }
+    if (engine && typeof engine.render === 'function') {
+      try {
+        engine.render();
+      } catch {
+        /* ignore */
+      }
+    }
   }
 
   function savePrefs() {
@@ -81,6 +100,125 @@
       /* ignore */
     }
     applyPrefs();
+  }
+
+  const CONTRAST_PAINT = {
+    '#0b1b22': '#000000',
+    '#0b1f2e': '#000000',
+    '#0c1524': '#000000',
+    '#0c1c2e': '#000000',
+    '#0f3040': '#000000',
+    '#120d1b': '#000000',
+    '#128080': '#000000',
+    '#152f45': '#000000',
+    '#163a33': '#000000',
+    '#1a1226': '#000000',
+    '#1b1009': '#000000',
+    '#231630': '#000000',
+    '#29213a': '#000000',
+    '#2a1a0d': '#000000',
+    '#2a1f4a': '#4fc3ff',
+    '#3a1622': '#000000',
+    '#3a2414': '#000000',
+    '#3a6ea5': '#000000',
+    '#3c2414': '#000000',
+    '#47203c': '#000000',
+    '#55d6c2': '#4fc3ff',
+    '#5a3200': '#000000',
+    '#6b4226': '#ffb000',
+    '#7a4a0b': '#ffffff',
+    '#8b1e2d': '#000000',
+    '#8b5a1e': '#ffffff',
+    '#8b7cc9': '#ffffff',
+    '#a8683a': '#ffb000',
+    '#b9202f': '#ffb000',
+    '#b98a4d': '#ffffff',
+    '#c99a5b': '#ffffff',
+    '#d9ceff': '#000000',
+    '#e45b4e': '#ffb000',
+    '#e88b55': '#000000',
+    '#f2dfbd': '#000000',
+    '#f4c46a': '#000000',
+    '#f4d58d': '#ffd400',
+    '#f5f0e6': '#ffd400',
+    '#f7ead0': '#ffffff',
+    '#ffc857': '#ffd400',
+    '#ffe7c2': '#000000',
+    '#ffe8db': '#ffffff',
+    '#fff3df': '#ffffff',
+    '#fff6c8': '#ffd400',
+    '#fff8ea': '#ffffff',
+  };
+
+  const CONTRAST_RGBA = {
+    'rgba(0,0,0,0.22)': '#000000',
+    'rgba(0,0,0,0.25)': '#000000',
+    'rgba(122,82,42,0.4)': '#ffffff',
+    'rgba(185,32,47,0.55)': '#ffb000',
+    'rgba(228,91,78,0.9)': '#ffb000',
+    'rgba(255,200,87,0.08)': '#000000',
+    'rgba(255,200,87,0.15)': 'rgba(79,195,255,0.35)',
+    'rgba(255,200,87,0.25)': '#ffd400',
+    'rgba(255,200,87,0.8)': '#ffd400',
+    'rgba(255,200,87,0.95)': '#ffd400',
+    'rgba(255,232,190,0.25)': '#ffffff',
+    'rgba(255,232,190,0.85)': '#ffffff',
+    'rgba(255,238,210,0.07)': '#000000',
+    'rgba(255,238,210,0.16)': '#ffffff',
+    'rgba(255,238,210,0.4)': '#ffffff',
+    'rgba(255,238,210,0.55)': '#ffffff',
+    'rgba(255,244,214,0.08)': '#000000',
+    'rgba(255,244,214,0.2)': '#ffffff',
+    'rgba(255,244,214,0.95)': '#ffffff',
+    'rgba(255,248,234,0.75)': '#ffd400',
+    'rgba(255,255,255,0.5)': '#ffffff',
+    'rgba(60,35,10,0.55)': '#000000',
+    'rgba(8,17,31,0.72)': '#000000',
+    'rgba(8,17,31,0.6)': '#000000',
+    'rgba(8,17,31,0.65)': '#000000',
+    'rgba(85,214,194,0.4)': '#4fc3ff',
+  };
+
+  function contrastPaint(value) {
+    if (!prefs.contrast || typeof value !== 'string') return value;
+    const key = value.replace(/\s+/g, '').toLowerCase();
+    if (CONTRAST_PAINT[key]) return CONTRAST_PAINT[key];
+    if (CONTRAST_RGBA[key]) return CONTRAST_RGBA[key];
+    if (key.startsWith('rgba(255,214,127,')) return '#ffffff';
+    const rgb = key.match(/^rgba?\((\d+),(\d+),(\d+)/);
+    if (rgb) {
+      const lum = 0.2126 * Number(rgb[1]) + 0.7152 * Number(rgb[2]) + 0.0722 * Number(rgb[3]);
+      return lum > 150 ? '#ffffff' : '#000000';
+    }
+    return value;
+  }
+
+  function getDesiContext(canvas) {
+    const raw = canvas.getContext('2d');
+    if (!raw) return raw;
+    const wrapGradient = (gradient) => {
+      if (!gradient || typeof gradient.addColorStop !== 'function') return gradient;
+      const addColorStop = gradient.addColorStop.bind(gradient);
+      gradient.addColorStop = (offset, color) => addColorStop(offset, contrastPaint(color));
+      return gradient;
+    };
+    return new Proxy(raw, {
+      get(target, prop) {
+        if (prop === 'createLinearGradient' || prop === 'createRadialGradient') {
+          return (...args) => wrapGradient(target[prop](...args));
+        }
+        const value = Reflect.get(target, prop);
+        return typeof value === 'function' ? value.bind(target) : value;
+      },
+      set(target, prop, value) {
+        if (prop === 'fillStyle' || prop === 'strokeStyle') {
+          target[prop] = contrastPaint(value);
+          return true;
+        }
+        target[prop] = value;
+        return true;
+      },
+    });
   }
 
   const num = (name, fallback) => {
@@ -183,12 +321,13 @@
 
   let focusBeforeOverlay = null;
 
-  function overlayCard(kicker, title, body, buttons) {
+  function overlayCard(kicker, title, body, buttons, bodyIsHtml = false) {
     if (overlay.classList.contains('hidden')) focusBeforeOverlay = document.activeElement;
+    overlay.dataset.mode = '';
     overlay.innerHTML = `<div class="overlay-card" role="dialog" aria-modal="true" aria-label="${esc(title)}">
       <p class="kicker">${esc(kicker)}</p>
       <h2>${esc(title)}</h2>
-      <p class="overlay-text">${esc(body)}</p>
+      ${bodyIsHtml ? body : `<p class="overlay-text">${esc(body)}</p>`}
       <div class="overlay-actions">${buttons
         .map(
           (button, index) =>
@@ -212,6 +351,7 @@
 
   function hideOverlay() {
     const hadFocus = overlay.contains(document.activeElement);
+    overlay.dataset.mode = '';
     overlay.classList.add('hidden');
     overlay.innerHTML = '';
     if (hadFocus) {
@@ -222,6 +362,67 @@
           ? focusBeforeOverlay
           : stage;
       if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+    }
+  }
+
+  let helpReturn = null;
+
+  function showStartOverlay() {
+    overlayCard(
+      'Bharat Games',
+      game.title,
+      `${game.subtitle}. ${game.howTo} Keyboard: P pauses, M mutes.`,
+      [
+        { label: 'Start game', primary: true, action: startRun },
+        { label: 'How to play', action: showHelp },
+      ],
+    );
+  }
+
+  function showHelp() {
+    const help = game.help || {};
+    const fields = [
+      ['Goal', help.goal || game.howTo],
+      [
+        'Controls',
+        help.controls ||
+          'Tap or click the active area. Use the Pause button to stop the timer and the arrow keys where the game asks for them.',
+      ],
+      ['Scoring', help.scoring || 'Good moves add points. Your best score is kept on this device.'],
+      [
+        'Game over',
+        help.ending ||
+          'The round ends when the timer reaches zero, when your lives run out, or when the game reaches its end.',
+      ],
+    ];
+    const wasRunning = running && !paused && !over;
+    if (wasRunning) {
+      paused = true;
+      if (pauseBtn) pauseBtn.textContent = 'Resume';
+      post('pause', {});
+    }
+    helpReturn = wasRunning ? 'play' : 'start';
+    const body = `<div class="help-grid">${fields
+      .map(([heading, text]) => `<section><h3>${esc(heading)}</h3><p>${esc(text)}</p></section>`)
+      .join('')}</div>`;
+    overlayCard(
+      'How to play',
+      game.title,
+      body,
+      [{ label: wasRunning ? 'Back to game' : 'Back', primary: true, action: closeHelp }],
+      true,
+    );
+    overlay.dataset.mode = 'help';
+  }
+
+  function closeHelp() {
+    overlay.dataset.mode = '';
+    if (helpReturn === 'play') {
+      resumeGame();
+    } else if (helpReturn === 'start') {
+      showStartOverlay();
+    } else {
+      hideOverlay();
     }
   }
 
@@ -308,6 +509,7 @@
     else pauseGame();
   });
   restartBtn.addEventListener('click', startRun);
+  if (helpBtn) helpBtn.addEventListener('click', showHelp);
   function toggleMute() {
     muted = !muted;
     muteBtn.textContent = muted ? 'Sound off' : 'Sound on';
@@ -327,6 +529,13 @@
       savePrefs();
     });
   }
+  if (levelBtn) {
+    levelBtn.addEventListener('click', () => {
+      prefs.level = (prefs.level + 1) % LEVEL_NAMES.length;
+      savePrefs();
+      say(`Computer difficulty set to ${LEVEL_NAMES[prefs.level]}.`);
+    });
+  }
   document.addEventListener('keydown', (event) => {
     keys.add(event.code);
     if (['Space', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.code)) {
@@ -334,6 +543,10 @@
     }
     if (event.repeat) return;
     if (!overlay.classList.contains('hidden')) {
+      if (event.key === 'Escape' && overlay.dataset.mode === 'help') {
+        closeHelp();
+        return;
+      }
       if (event.key === 'Escape' && paused) {
         resumeGame();
         return;
@@ -516,8 +729,54 @@
 
     const runAI = () => {
       const caps = capturesFor();
+      const aiLevel = prefs.level;
       if (caps.length > 0) {
-        const move = pick(caps);
+        let move = pick(caps);
+        if (aiLevel === 0) {
+          const quiet = tigerMoves();
+          if (quiet.length > 0 && Math.random() >= 0.5) {
+            move = pick(quiet);
+            state.tigers.delete(move.tiger);
+            state.tigers.add(move.target);
+            state.last = `Tiger moved to ${pos(move.target)}.`;
+            state.turn = 'goat';
+            state.aiTimer = 0;
+            render();
+            return;
+          }
+          move = pick(caps);
+        } else if (aiLevel === 2 && caps.length > 1) {
+          let bestValue = -Infinity;
+          for (const option of caps) {
+            const nextGoats = new Set(state.goats);
+            nextGoats.delete(option.mid);
+            const nextTigers = new Set(state.tigers);
+            nextTigers.delete(option.tiger);
+            nextTigers.add(option.land);
+            let followUps = 0;
+            for (const tiger of nextTigers) {
+              for (const mid of adj[tiger]) {
+                if (!nextGoats.has(mid)) continue;
+                const [tr, tc] = rc(tiger);
+                const [mr, mc] = rc(mid);
+                const lr = mr + (mr - tr);
+                const lc = mc + (mc - tc);
+                if (lr < 0 || lr >= N || lc < 0 || lc >= N) continue;
+                const land = at(lr, lc);
+                if (nextGoats.has(land) || nextTigers.has(land)) continue;
+                if (adj[mid].has(land)) followUps += 1;
+              }
+            }
+            const trapped = [...nextTigers].filter((tiger) =>
+              adj[tiger].every((n) => nextGoats.has(n) || nextTigers.has(n)),
+            ).length;
+            const value = followUps * 3 - trapped * 4 + Math.random() * 0.2;
+            if (value > bestValue) {
+              bestValue = value;
+              move = option;
+            }
+          }
+        }
         state.goats.delete(move.mid);
         state.tigers.delete(move.tiger);
         state.tigers.add(move.land);
@@ -540,14 +799,24 @@
           return;
         }
         let bestMove = moves[0];
-        let bestValue = -1;
-        for (const move of moves) {
-          let value = Math.random();
-          for (const neighbor of adj[move.target]) if (state.goats.has(neighbor)) value += 2;
-          if (adj[move.target].has(state.selected == null ? -1 : state.selected)) value += 0.1;
-          if (value > bestValue) {
-            bestValue = value;
-            bestMove = move;
+        if (aiLevel === 0) {
+          bestMove = pick(moves);
+        } else {
+          let bestValue = -1;
+          for (const move of moves) {
+            let value = Math.random();
+            for (const neighbor of adj[move.target]) if (state.goats.has(neighbor)) value += 2;
+            if (adj[move.target].has(state.selected == null ? -1 : state.selected)) value += 0.1;
+            if (aiLevel === 2) {
+              const escape = adj[move.target].filter(
+                (n) => !state.goats.has(n) && (!state.tigers.has(n) || n === move.tiger),
+              ).length;
+              value += escape * 0.7;
+            }
+            if (value > bestValue) {
+              bestValue = value;
+              bestMove = move;
+            }
           }
         }
         state.tigers.delete(bestMove.tiger);
@@ -726,17 +995,33 @@
         return;
       }
       let bestMove = moves[0];
-      let bestValue = -Infinity;
-      for (const index of moves) {
-        const result = applyMove(state.board, index);
-        if (!result) continue;
-        let value = sumAI(result.board) + sumPlayer(result.board) * -0.15;
-        if (result.owner === 'ai') value += result.captured * 2;
-        if (result.owner === 'player') value -= result.captured * 2;
-        value += Math.random() * 0.05;
-        if (value > bestValue) {
-          bestValue = value;
-          bestMove = index;
+      if (prefs.level === 0) {
+        bestMove = pick(moves);
+      } else {
+        let bestValue = -Infinity;
+        for (const index of moves) {
+          const result = applyMove(state.board, index);
+          if (!result) continue;
+          let value = sumAI(result.board) + sumPlayer(result.board) * -0.15;
+          if (result.owner === 'ai') value += result.captured * 2;
+          if (result.owner === 'player') value -= result.captured * 2;
+          if (prefs.level === 2) {
+            let bestReply = 0;
+            for (let i = 0; i < pits; i += 1) {
+              if (result.board[i] <= 0) continue;
+              const reply = applyMove(result.board, i);
+              if (!reply) continue;
+              const replyValue =
+                (reply.owner === 'player' ? reply.captured * 2 : 0) + sumPlayer(reply.board) * 0.1;
+              if (replyValue > bestReply) bestReply = replyValue;
+            }
+            value -= bestReply * 1.6;
+          }
+          value += Math.random() * 0.05;
+          if (value > bestValue) {
+            bestValue = value;
+            bestMove = index;
+          }
         }
       }
       const result = applyMove(state.board, bestMove);
@@ -1141,32 +1426,32 @@
 
     const scoreNow = () => countOf(1) * 10 + (state.removing ? 0 : 0);
 
+    const placementDone = () => state.toPlaceP === 0 && state.toPlaceAI === 0;
+
     const checkWinAfterAI = () => {
+      if (!placementDone()) return false;
       if (countOf(1) < 3) {
         finish(countOf(1) * 10, 'The computer has taken you down to two pieces.', false);
         return true;
       }
-      if (state.toPlaceP === 0 && state.toPlaceAI === 0) {
-        const pMoves = legalMoves(1, countOf(1) === 3);
-        if (pMoves.length === 0) {
-          finish(countOf(1) * 10, 'You have no legal move left.', false);
-          return true;
-        }
+      const pMoves = legalMoves(1, countOf(1) === 3);
+      if (pMoves.length === 0) {
+        finish(countOf(1) * 10, 'You have no legal move left.', false);
+        return true;
       }
       return false;
     };
 
     const checkWinAfterHuman = () => {
+      if (!placementDone()) return false;
       if (countOf(2) < 3) {
         finish(500 + countOf(1) * 20, 'You reduced the computer to two pieces. You win!', true);
         return true;
       }
-      if (state.toPlaceP === 0 && state.toPlaceAI === 0) {
-        const aMoves = legalMoves(2, countOf(2) === 3);
-        if (aMoves.length === 0) {
-          finish(500 + countOf(1) * 20, 'The computer has no legal move. You win!', true);
-          return true;
-        }
+      const aMoves = legalMoves(2, countOf(2) === 3);
+      if (aMoves.length === 0) {
+        finish(500 + countOf(1) * 20, 'The computer has no legal move. You win!', true);
+        return true;
       }
       if (state.noCapture >= 80) {
         finish(200 + countOf(1) * 10, 'Eighty quiet moves. The game is a draw.', false);
@@ -1192,19 +1477,28 @@
       let captured = false;
       if (state.toPlaceAI > 0) {
         let bestPoint = -1;
-        let bestValue = -Infinity;
-        for (let i = 0; i < 24; i += 1) {
-          if (board[i] !== 0) continue;
-          board[i] = 2;
-          const mill = formsMill(board, i, 2);
-          board[i] = 0;
-          let value = mill ? 100 : 0;
-          for (const n of adj[i]) if (board[n] === 2) value += 2;
-          if (i === 12 || i === 3 || i === 5 || i === 19 || i === 21) value += 1;
-          value += Math.random();
-          if (value > bestValue) {
-            bestValue = value;
-            bestPoint = i;
+        if (prefs.level === 0) {
+          const empty = [];
+          for (let i = 0; i < 24; i += 1) if (board[i] === 0) empty.push(i);
+          bestPoint = pick(empty);
+        } else {
+          let bestValue = -Infinity;
+          for (let i = 0; i < 24; i += 1) {
+            if (board[i] !== 0) continue;
+            board[i] = 2;
+            const mill = formsMill(board, i, 2);
+            board[i] = 0;
+            let value = mill ? 100 : 0;
+            for (const n of adj[i]) if (board[n] === 2) value += 2;
+            if (i === 12 || i === 3 || i === 5 || i === 19 || i === 21) value += 1;
+            if (prefs.level === 2) {
+              for (const n of adj[i]) if (board[n] === 1) value += 1.5;
+            }
+            value += Math.random();
+            if (value > bestValue) {
+              bestValue = value;
+              bestPoint = i;
+            }
           }
         }
         board[bestPoint] = 2;
@@ -1237,20 +1531,29 @@
           return;
         }
         let bestMove = moves[0];
-        let bestValue = -Infinity;
-        for (const move of moves) {
-          board[move.from] = 0;
-          board[move.to] = 2;
-          const mill = formsMill(board, move.to, 2);
-          board[move.to] = 0;
-          board[move.from] = 2;
-          let value = mill ? 100 : 0;
-          for (const n of adj[move.to]) if (board[n] === 2) value += 2;
-          for (const n of adj[move.to]) if (board[n] === 1) value += 0.5;
-          value += Math.random();
-          if (value > bestValue) {
-            bestValue = value;
-            bestMove = move;
+        if (prefs.level === 0) {
+          bestMove = pick(moves);
+        } else {
+          let bestValue = -Infinity;
+          for (const move of moves) {
+            board[move.from] = 0;
+            board[move.to] = 2;
+            const mill = formsMill(board, move.to, 2);
+            board[move.to] = 0;
+            board[move.from] = 2;
+            let value = mill ? 100 : 0;
+            for (const n of adj[move.to]) if (board[n] === 2) value += 2;
+            for (const n of adj[move.to]) if (board[n] === 1) value += 0.5;
+            if (prefs.level === 2) {
+              for (const n of adj[move.to]) if (board[n] === 1) value += 1;
+              const exits = adj[move.to].filter((n) => board[n] === 0 || n === move.from).length;
+              value += exits * 0.4;
+            }
+            value += Math.random();
+            if (value > bestValue) {
+              bestValue = value;
+              bestMove = move;
+            }
           }
         }
         board[bestMove.from] = 0;
@@ -1259,7 +1562,17 @@
           const targets = [];
           for (let i = 0; i < 24; i += 1) if (canRemove(board, i, 1)) targets.push(i);
           if (targets.length > 0) {
-            const target = targets[Math.floor(Math.random() * targets.length)];
+            let target = targets[Math.floor(Math.random() * targets.length)];
+            if (prefs.level === 2) {
+              let bestAllies = -1;
+              for (const i of targets) {
+                const allies = adj[i].filter((n) => board[n] === 1).length;
+                if (allies > bestAllies) {
+                  bestAllies = allies;
+                  target = i;
+                }
+              }
+            }
             board[target] = 0;
             captured = true;
             state.last = 'Computer formed a mill and removed one of your pieces.';
@@ -2330,7 +2643,7 @@
         if (current && current.cleanup) current.cleanup();
         stage.innerHTML = `<div class="canvas-wrap"><canvas id="gameCanvas" width="640" height="640" aria-label="${esc(game.title)} play field"></canvas></div><p class="hint" id="flickHint"></p>`;
         canvas = $('#gameCanvas');
-        ctx = canvas.getContext('2d');
+        ctx = getDesiContext(canvas);
         hintEl = $('#flickHint');
         canvas.style.touchAction = 'none';
         if (mode === 'carrom') current = setupCarrom();
@@ -2501,7 +2814,7 @@
       if (handler) handler();
       stage.innerHTML = `<div class="canvas-wrap"><canvas id="gameCanvas" width="640" height="560" aria-label="Kabaddi raid field"></canvas></div><p class="hint" id="hint"></p>`;
       canvas = $('#gameCanvas');
-      ctx = canvas.getContext('2d');
+      ctx = getDesiContext(canvas);
       hint = $('#hint');
       canvas.style.touchAction = 'none';
       state = {
@@ -2685,7 +2998,7 @@
       if (handler) handler();
       stage.innerHTML = `<div class="canvas-wrap"><canvas id="gameCanvas" width="640" height="520" aria-label="Kho Kho chase lane"></canvas></div><p class="hint" id="hint"></p>`;
       canvas = $('#gameCanvas');
-      ctx = canvas.getContext('2d');
+      ctx = getDesiContext(canvas);
       hint = $('#hint');
       canvas.style.touchAction = 'none';
       state = {
@@ -3415,7 +3728,7 @@
       if (handler) handler();
       stage.innerHTML = `<div class="canvas-wrap"><canvas id="gameCanvas" width="640" height="560" aria-label="Kite flying sky"></canvas></div><p class="hint" id="hint"></p>`;
       canvas = $('#gameCanvas');
-      ctx = canvas.getContext('2d');
+      ctx = getDesiContext(canvas);
       hint = $('#hint');
       canvas.style.touchAction = 'none';
       state = {
@@ -4051,7 +4364,7 @@
       if (handler) handler();
       stage.innerHTML = `<div class="canvas-wrap"><canvas id="gameCanvas" width="640" height="560" aria-label="${esc(game.title)} catching game"></canvas></div><p class="hint" id="hint"></p>`;
       canvas = $('#gameCanvas');
-      ctx = canvas.getContext('2d');
+      ctx = getDesiContext(canvas);
       hint = $('#hint');
       canvas.style.touchAction = 'none';
       const good = text('good', 'diya');
@@ -4683,12 +4996,7 @@
   setScoreSilent(0);
   updateTimer();
   if (engine) engine.reset();
-  overlayCard(
-    'Bharat Games',
-    game.title,
-    `${game.subtitle}. ${game.howTo} Keyboard: P pauses, M mutes.`,
-    [{ label: 'Start game', primary: true, action: startRun }],
-  );
+  showStartOverlay();
   post('ready', { gameId: game.slug });
   window.setTimeout(() => post('ready', { gameId: game.slug }), 150);
   window.addEventListener('load', () => {

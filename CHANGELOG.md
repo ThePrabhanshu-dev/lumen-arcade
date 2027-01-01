@@ -4,6 +4,12 @@ All notable changes use Conventional Commits and are listed newest first.
 
 ## 2027-01-01
 
+- **feat(games):** add a four-part How to play panel (Goal, Controls, Scoring, Game over) to all 108 Bharat Games, reachable from the start screen and the in-game How to play button. Opening it during play pauses the timer and Escape returns to the game.
+- **fix(games):** make phone layouts fit a 360 px wide screen and a small landscape phone at 130% text, with 44 px controls, safe-area padding, a scrollable HUD on narrow screens, and no page-level horizontal overflow. Add phone layout checks to the mobile suite.
+- **feat(games):** switch canvas artwork in every canvas engine to a colourblind-safe high-contrast palette when High contrast is on, with a browser pixel check for each canvas engine.
+- **feat(games):** add Easy, Normal, and Hard computer levels to Tiger and Goats, Mancala, and Morris. Hard adds deeper traps and reply search, and the setting persists on the device.
+- **fix(games):** fix Morris so a win is not awarded during placement before both sides finish placing pieces and have at least three pieces on the board.
+- **feat(content):** expand Bharat Games banks to 10 quiz questions per topic (140 total), 8 memory pairs per topic (96 total), and 20 to 36 words per Indian language.
 - **test(games):** add phone-viewport touch gameplay checks for all 108 Bharat Games in `e2e/desi-games-mobile.spec.ts`. The `mobile-chromium` project uses a Pixel 7 profile and plays every game through its engine main action to a game-over or round-complete overlay with touch taps and touch drags.
 
 - **test(games):** run the deep Bharat Games gameplay suite in Firefox and WebKit as well as Chromium.

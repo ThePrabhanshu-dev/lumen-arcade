@@ -95,11 +95,16 @@ gpuBudget:
 accessibility:
   - Pallanguzhi Five uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Pallanguzhi Five has visible Pause, Sound, and Restart buttons.
+  - The HUD in Pallanguzhi Five has visible Pause, Sound, How to play, Text
+    size, High contrast, and Restart buttons.
+  - Pallanguzhi Five has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in
     Pallanguzhi Five.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Pallanguzhi Five.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Pallanguzhi Five.
 originalAssets:
   - All code, text, and vector art for Pallanguzhi Five are original and live in
     this repository.

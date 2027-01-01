@@ -122,8 +122,12 @@ reproductions of every regional version.
   JPEG. Each thumbnail draws the game title in a 5x7 pixel font so players can identify the game.
 - All 108 games use HTML5 Canvas 2D and DOM controls (`renderer: canvas2d`, `webgl2Required: false`,
   no shaders), keyboard, pointer, and touch input, pause, mute, restart, a local best score,
-  adjustable text size (100/115/130%), and a high-contrast colourblind-safe DOM theme. P pauses, M
-  mutes, and Escape resumes from pause.
+  adjustable text size (100/115/130%), and a high-contrast colourblind-safe theme. High contrast
+  applies to both the page and the canvas artwork. Each game has a four-part How to play panel
+  (Goal, Controls, Scoring, Game over). Layouts fit a 360 px wide phone and a small landscape phone
+  with 44 px controls. Tiger and Goats, Mancala, and Morris have Easy, Normal, and Hard computer
+  levels. Content banks hold 10 quiz questions per topic, 8 memory pairs per topic, and 20 to 36
+  words per language. P pauses, M mutes, and Escape resumes from pause or closes How to play.
 - Generated manifests, specs, and thumbnails are committed. `dist/` is ignored and rebuilt.
 - The play-origin workflow must run `pnpm build:desi` before it copies bundles.
 

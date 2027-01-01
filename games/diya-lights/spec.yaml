@@ -95,11 +95,16 @@ gpuBudget:
 accessibility:
   - Diya Lights uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Diya Lights has visible Pause, Sound, and Restart buttons.
+  - The HUD in Diya Lights has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Diya Lights has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Diya
     Lights.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Diya Lights.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Diya Lights.
 originalAssets:
   - All code, text, and vector art for Diya Lights are original and live in this
     repository.

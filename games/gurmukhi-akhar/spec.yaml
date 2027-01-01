@@ -95,11 +95,16 @@ gpuBudget:
 accessibility:
   - Gurmukhi Akhar uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Gurmukhi Akhar has visible Pause, Sound, and Restart buttons.
+  - The HUD in Gurmukhi Akhar has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Gurmukhi Akhar has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Gurmukhi
     Akhar.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Gurmukhi Akhar.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Gurmukhi Akhar.
 originalAssets:
   - All code, text, and vector art for Gurmukhi Akhar are original and live in
     this repository.

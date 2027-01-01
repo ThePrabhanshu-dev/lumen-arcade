@@ -96,11 +96,16 @@ gpuBudget:
 accessibility:
   - Atya Patya uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Atya Patya has visible Pause, Sound, and Restart buttons.
+  - The HUD in Atya Patya has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Atya Patya has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Atya
     Patya.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Atya Patya.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Atya Patya.
 originalAssets:
   - All code, text, and vector art for Atya Patya are original and live in this
     repository.

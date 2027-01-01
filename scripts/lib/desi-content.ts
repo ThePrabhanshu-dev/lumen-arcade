@@ -24,7 +24,9 @@ export interface DesiContent {
   memories: Record<string, DesiMemoryItem[]>;
 }
 
-export const DESI_CONTENT: DesiContent = {
+import { DESI_CONTENT_EXTRA } from './desi-content-extra';
+
+const BASE_CONTENT: DesiContent = {
   languages: {
     hi: {
       name: 'Hindi',
@@ -1050,4 +1052,33 @@ export const DESI_CONTENT: DesiContent = {
       { symbol: '★', label: 'Trophy' },
     ],
   },
+};
+
+function appendLists<T>(
+  base: Record<string, T[]>,
+  extra: Record<string, T[]>,
+): Record<string, T[]> {
+  const merged: Record<string, T[]> = {};
+  for (const [key, list] of Object.entries(base)) {
+    merged[key] = [...list, ...(extra[key] ?? [])];
+  }
+  for (const [key, list] of Object.entries(extra)) {
+    if (!merged[key]) merged[key] = [...list];
+  }
+  return merged;
+}
+
+export const DESI_CONTENT: DesiContent = {
+  languages: Object.fromEntries(
+    Object.entries(BASE_CONTENT.languages).map(([key, language]) => [
+      key,
+      {
+        name: language.name,
+        words: [...language.words, ...(DESI_CONTENT_EXTRA.languages[key] ?? [])],
+      },
+    ]),
+  ),
+  chains: BASE_CONTENT.chains,
+  quizzes: appendLists(BASE_CONTENT.quizzes, DESI_CONTENT_EXTRA.quizzes),
+  memories: appendLists(BASE_CONTENT.memories, DESI_CONTENT_EXTRA.memories),
 };

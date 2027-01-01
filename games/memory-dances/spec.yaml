@@ -2,14 +2,15 @@ title: Dance Pairs
 gameId: memory-dances
 pitch: 'Dance Pairs (India) — Match the classical dances. A memory game with six
   Indian dances: Bharatanatyam, Kathak, Kathakali, Odissi, Kuchipudi, and Garba.
-  Pairs: ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫
-  Garba.'
+  Pairs: ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫ Garba,
+  ✺ Mohiniyattam, ❉ Manipuri.'
 playerVerb: 'Dance Pairs: Match the classical dances. Players match the
   classical dances in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory game with six Indian dances: Bharatanatyam, Kathak,
   Kathakali, Odissi, Kuchipudi, and Garba. How Dance Pairs plays: Tap two cards
   to turn them over. Match every pair with as few moves as you can. Pairs: ✦
-  Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫ Garba.'
+  Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫ Garba, ✺
+  Mohiniyattam, ❉ Manipuri.'
 controls:
   keyboard: 'Dance Pairs keyboard controls: Tap two cards to turn them over. Match
     every pair with as few moves as you can.'
@@ -20,7 +21,7 @@ controls:
   gamepad: Gamepad is not supported in Dance Pairs.
 winCondition: 'Dance Pairs from India: match every pair on the board with as few
   moves as possible. Pairs: ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚
-  Kuchipudi, ♫ Garba.'
+  Kuchipudi, ♫ Garba, ✺ Mohiniyattam, ❉ Manipuri.'
 failConditions:
   - Dance Pairs ends when its lives run out or its timer reaches zero.
   - 'Dance Pairs: Match the classical dances; a wrong move costs a life or a
@@ -73,10 +74,11 @@ difficultyCurve:
 sessionLengthSeconds: 180
 firstMinuteHook: 'Dance Pairs opens with “Match the classical dances”. Tap two
   cards to turn them over. Match every pair with as few moves as you can. Pairs:
-  ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫ Garba.'
+  ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali, ✿ Odissi, ✚ Kuchipudi, ♫ Garba, ✺
+  Mohiniyattam, ❉ Manipuri.'
 uniqueMechanic: 'Dance Pairs is a memory-pairs game in India using dances rules
   (Default rules and controls.). Pairs: ✦ Bharatanatyam, ☾ Kathak, ◈ Kathakali,
-  ✿ Odissi, ✚ Kuchipudi, ♫ Garba.'
+  ✿ Odissi, ✚ Kuchipudi, ♫ Garba, ✺ Mohiniyattam, ❉ Manipuri.'
 theme: 'Dance Pairs: India; memory motif; Match the classical dances; puzzle;
   tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -92,11 +94,16 @@ gpuBudget:
 accessibility:
   - Dance Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Dance Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Dance Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Dance Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Dance
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Dance Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Dance Pairs.
 originalAssets:
   - All code, text, and vector art for Dance Pairs are original and live in this
     repository.

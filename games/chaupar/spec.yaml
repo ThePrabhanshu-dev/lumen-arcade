@@ -92,10 +92,15 @@ gpuBudget:
   maxShaderPasses: 0
 accessibility:
   - Chaupar uses native buttons for its main actions and works with a keyboard.
-  - The HUD in Chaupar has visible Pause, Sound, and Restart buttons.
+  - The HUD in Chaupar has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Chaupar has a How to play panel with Goal, Controls, Scoring, and Game over
+    sections.
   - A polite live region reports the result of each important action in Chaupar.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Chaupar.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Chaupar.
 originalAssets:
   - All code, text, and vector art for Chaupar are original and live in this
     repository.

@@ -2,13 +2,13 @@ title: Food Pairs
 gameId: memory-foods
 pitch: 'Food Pairs (India) — Match the flavours of India. A memory-pairs game
   with six Indian foods: idli, dosa, samosa, laddoo, jalebi, and poha. Pairs: ○
-  Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha.'
+  Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha, ◍ Dhokla, ✿ Biryani.'
 playerVerb: 'Food Pairs: Match the flavours of India. Players match the flavours
   of india in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory-pairs game with six Indian foods: idli, dosa, samosa,
   laddoo, jalebi, and poha. How Food Pairs plays: Tap two cards to turn them
   over. Match every pair with as few moves as you can. Pairs: ○ Idli, ◐ Dosa, △
-  Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha.'
+  Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha, ◍ Dhokla, ✿ Biryani.'
 controls:
   keyboard: 'Food Pairs keyboard controls: Tap two cards to turn them over. Match
     every pair with as few moves as you can.'
@@ -19,7 +19,7 @@ controls:
   gamepad: Gamepad is not supported in Food Pairs.
 winCondition: 'Food Pairs from India: match every pair on the board with as few
   moves as possible. Pairs: ○ Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎ Jalebi, ✦
-  Poha.'
+  Poha, ◍ Dhokla, ✿ Biryani.'
 failConditions:
   - Food Pairs ends when its lives run out or its timer reaches zero.
   - 'Food Pairs: Match the flavours of India; a wrong move costs a life or a
@@ -72,10 +72,10 @@ difficultyCurve:
 sessionLengthSeconds: 270
 firstMinuteHook: 'Food Pairs opens with “Match the flavours of India”. Tap two
   cards to turn them over. Match every pair with as few moves as you can. Pairs:
-  ○ Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha.'
+  ○ Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎ Jalebi, ✦ Poha, ◍ Dhokla, ✿ Biryani.'
 uniqueMechanic: 'Food Pairs is a memory-pairs game in India using foods rules
   (Default rules and controls.). Pairs: ○ Idli, ◐ Dosa, △ Samosa, ● Laddoo, ◎
-  Jalebi, ✦ Poha.'
+  Jalebi, ✦ Poha, ◍ Dhokla, ✿ Biryani.'
 theme: 'Food Pairs: India; memory motif; Match the flavours of India; puzzle;
   tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -91,11 +91,16 @@ gpuBudget:
 accessibility:
   - Food Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Food Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Food Pairs has visible Pause, Sound, How to play, Text size, High
+    contrast, and Restart buttons.
+  - Food Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Food
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Food Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Food Pairs.
 originalAssets:
   - All code, text, and vector art for Food Pairs are original and live in this
     repository.

@@ -32,9 +32,14 @@ reproduction of every regional version. The catalog and README files say this pl
 ## How it is built
 
 - `scripts/lib/desi-catalog.ts` holds all 108 game definitions. `scripts/lib/desi-content.ts`
-  holds language word banks, two word chains, 84 quiz questions, and 72 memory pairs.
+  merges the base banks with `scripts/lib/desi-content-extra.ts` to hold 20 to 36 words for each of
+  ten Indian languages, two word chains, 140 quiz questions (10 per topic), and 96 memory pairs
+  (8 per topic). `scripts/lib/desi-help.ts` builds a Goal, Controls, Scoring, and Game over panel
+  for every game from its engine, variant, and parameters.
 - `scripts/lib/desi-runtime.js` is the shared client runtime with all twelve engines, keyboard,
-  pointer, and touch input, pause, mute, restart, local best scores, and `postMessage` events.
+  pointer, and touch input, pause, mute, restart, local best scores, and `postMessage` events. It
+  also has an in-game How to play panel, canvas and DOM high-contrast palettes, and persisted Easy,
+  Normal, and Hard computer levels for Tiger and Goats, Mancala, and Morris.
 - `scripts/build-desi-games.ts` (`pnpm build:desi`) writes each `games/<slug>/dist/` bundle
   (`index.html` plus one minified `app.js` with the shared runtime and embedded data), computes
   the same build hash as the bundle audit, and writes `game.json`, `spec.yaml`, `README.md`, and
@@ -61,6 +66,9 @@ reproduction of every regional version. The catalog and README files say this pl
   to a game-over or round-complete overlay.
 - `e2e/desi-games-a11y.spec.ts` runs axe and keyboard-only checks. It sweeps all 108 games in
   Chromium and checks one game per engine in every browser. Game pages have text size
-  (100/115/130%) and high-contrast colourblind-safe DOM palette controls stored in local storage,
-  focus-managed dialogs, Escape to resume from pause, and M to mute. Canvas artwork keeps its game
-  palette when the high-contrast setting is on.
+  (100/115/130%) and high-contrast colourblind-safe palette controls stored in local storage,
+  focus-managed dialogs, Escape to resume from pause or close How to play, and M to mute. High
+  contrast switches both the DOM theme and the canvas artwork to a colourblind-safe palette.
+- Phone layouts use safe-area padding, 44 px controls, a scrollable HUD on narrow screens, and a
+  compact landscape layout. `e2e/desi-games-mobile.spec.ts` checks all 108 games at 360x640 with
+  130% text for overflow and touch-target size, and checks one game per engine in landscape.

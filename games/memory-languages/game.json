@@ -40,9 +40,9 @@
   "publishAt": "2026-12-31T11:48:00+05:30",
   "status": "published",
   "featured": false,
-  "originalityHash": "5239abd89a801afd86e4791955c898ec",
+  "originalityHash": "52392bd89a001aff86e4791955c89cec",
   "audit": {
-    "bundleSizes": { "initialGzipBytes": 51066, "totalGzipBytes": 51066 },
+    "bundleSizes": { "initialGzipBytes": 60622, "totalGzipBytes": 60622 },
     "shaderCompileMs": null,
     "lighthouse": {
       "performance": null,
@@ -51,6 +51,6 @@
       "seo": null
     },
     "testRunId": "desi-generator",
-    "buildHash": "7891b2b63901"
+    "buildHash": "83e47869c66f"
   }
 }

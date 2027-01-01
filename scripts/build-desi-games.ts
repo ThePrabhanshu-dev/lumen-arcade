@@ -13,6 +13,7 @@ import { simHashSpecification } from '@lumen/catalog';
 import { thumbnailSvg, type Palette } from './lib/desi-art';
 import { DESI_GAMES, type DesiEngine, type DesiGame } from './lib/desi-catalog';
 import { DESI_CONTENT } from './lib/desi-content';
+import { buildGameHelp } from './lib/desi-help';
 import { buildGameHtml } from './lib/desi-html';
 import { GAMES_ROOT, ROOT } from './lib/project';
 
@@ -202,9 +203,11 @@ function buildSpec(game: DesiGame, index: number) {
     gpuBudget: { maxRenderScale: 1, targetDrawCalls: 30, maxShaderPasses: 0 },
     accessibility: [
       `${game.title} uses native buttons for its main actions and works with a keyboard.`,
-      `The HUD in ${game.title} has visible Pause, Sound, and Restart buttons.`,
+      `The HUD in ${game.title} has visible Pause, Sound, How to play, Text size, High contrast, and Restart buttons.`,
+      `${game.title} has a How to play panel with Goal, Controls, Scoring, and Game over sections.`,
       `A polite live region reports the result of each important action in ${game.title}.`,
       `Pausing freezes the timer, and reduced-motion settings remove decorative animation in ${game.title}.`,
+      `High contrast mode switches both the page and the canvas artwork to a colourblind-safe palette in ${game.title}.`,
     ],
     originalAssets: [
       `All code, text, and vector art for ${game.title} are original and live in this repository.`,
@@ -247,6 +250,7 @@ async function main(): Promise<void> {
   const dataGames = DESI_GAMES.map((game, index) => ({
     ...game,
     palette: PALETTES[(game.tone + index) % PALETTES.length],
+    help: buildGameHelp(game, DESI_CONTENT),
   }));
   const data = { games: dataGames, content: DESI_CONTENT };
   const appJs = `window.__DESI_DATA__=${JSON.stringify(data)};\n${runtimeBuilt.code}\n`;

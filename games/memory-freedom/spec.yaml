@@ -3,14 +3,15 @@ gameId: memory-freedom
 pitch: 'Freedom Pairs (India) — Match the symbols of the freedom struggle. A
   memory game with six freedom-struggle symbols: charkha, patang, lotus, diya,
   dhol, and Dandi March. Pairs: ✳ Charkha, ◈ Patang, ✿ Lotus, ✦ Diya, ♫ Dhol, ➤
-  Dandi March.'
+  Dandi March, ☸ Ashoka Chakra, ✹ Swaraj Flag.'
 playerVerb: 'Freedom Pairs: Match the symbols of the freedom struggle. Players
   match the symbols of the freedom struggle in a memory-pairs game built for
   phones and computers.'
 coreLoop: 'A memory game with six freedom-struggle symbols: charkha, patang,
   lotus, diya, dhol, and Dandi March. How Freedom Pairs plays: Tap two cards to
   turn them over. Match every pair with as few moves as you can. Pairs: ✳
-  Charkha, ◈ Patang, ✿ Lotus, ✦ Diya, ♫ Dhol, ➤ Dandi March.'
+  Charkha, ◈ Patang, ✿ Lotus, ✦ Diya, ♫ Dhol, ➤ Dandi March, ☸ Ashoka Chakra, ✹
+  Swaraj Flag.'
 controls:
   keyboard: 'Freedom Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -21,7 +22,7 @@ controls:
   gamepad: Gamepad is not supported in Freedom Pairs.
 winCondition: 'Freedom Pairs from India: match every pair on the board with as
   few moves as possible. Pairs: ✳ Charkha, ◈ Patang, ✿ Lotus, ✦ Diya, ♫ Dhol, ➤
-  Dandi March.'
+  Dandi March, ☸ Ashoka Chakra, ✹ Swaraj Flag.'
 failConditions:
   - Freedom Pairs ends when its lives run out or its timer reaches zero.
   - 'Freedom Pairs: Match the symbols of the freedom struggle; a wrong move
@@ -76,10 +77,10 @@ sessionLengthSeconds: 210
 firstMinuteHook: 'Freedom Pairs opens with “Match the symbols of the freedom
   struggle”. Tap two cards to turn them over. Match every pair with as few moves
   as you can. Pairs: ✳ Charkha, ◈ Patang, ✿ Lotus, ✦ Diya, ♫ Dhol, ➤ Dandi
-  March.'
+  March, ☸ Ashoka Chakra, ✹ Swaraj Flag.'
 uniqueMechanic: 'Freedom Pairs is a memory-pairs game in India using freedom
   rules (Default rules and controls.). Pairs: ✳ Charkha, ◈ Patang, ✿ Lotus, ✦
-  Diya, ♫ Dhol, ➤ Dandi March.'
+  Diya, ♫ Dhol, ➤ Dandi March, ☸ Ashoka Chakra, ✹ Swaraj Flag.'
 theme: 'Freedom Pairs: India; memory motif; Match the symbols of the freedom
   struggle; puzzle; tags indian, memory, pattern, relaxing, short-session,
   single-player.'
@@ -96,11 +97,16 @@ gpuBudget:
 accessibility:
   - Freedom Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Freedom Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Freedom Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Freedom Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Freedom
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Freedom Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Freedom Pairs.
 originalAssets:
   - All code, text, and vector art for Freedom Pairs are original and live in
     this repository.

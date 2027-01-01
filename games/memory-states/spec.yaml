@@ -3,14 +3,15 @@ gameId: memory-states
 pitch: 'State Pairs (India) — Match the symbols of Indian states. A memory game
   with six Indian states: Kerala, Punjab, Gujarat, Assam, Tamil Nadu, and
   Rajasthan. Pairs: ✿ Kerala, ✦ Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil Nadu, ◆
-  Rajasthan.'
+  Rajasthan, ✚ West Bengal, ❖ Maharashtra.'
 playerVerb: 'State Pairs: Match the symbols of Indian states. Players match the
   symbols of indian states in a memory-pairs game built for phones and
   computers.'
 coreLoop: 'A memory game with six Indian states: Kerala, Punjab, Gujarat, Assam,
   Tamil Nadu, and Rajasthan. How State Pairs plays: Tap two cards to turn them
   over. Match every pair with as few moves as you can. Pairs: ✿ Kerala, ✦
-  Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil Nadu, ◆ Rajasthan.'
+  Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil Nadu, ◆ Rajasthan, ✚ West Bengal, ❖
+  Maharashtra.'
 controls:
   keyboard: 'State Pairs keyboard controls: Tap two cards to turn them over. Match
     every pair with as few moves as you can.'
@@ -21,7 +22,7 @@ controls:
   gamepad: Gamepad is not supported in State Pairs.
 winCondition: 'State Pairs from India: match every pair on the board with as few
   moves as possible. Pairs: ✿ Kerala, ✦ Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil
-  Nadu, ◆ Rajasthan.'
+  Nadu, ◆ Rajasthan, ✚ West Bengal, ❖ Maharashtra.'
 failConditions:
   - State Pairs ends when its lives run out or its timer reaches zero.
   - 'State Pairs: Match the symbols of Indian states; a wrong move costs a life
@@ -74,11 +75,11 @@ difficultyCurve:
 sessionLengthSeconds: 240
 firstMinuteHook: 'State Pairs opens with “Match the symbols of Indian states”.
   Tap two cards to turn them over. Match every pair with as few moves as you
-  can. Pairs: ✿ Kerala, ✦ Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil Nadu, ◆
-  Rajasthan.'
+  can. Pairs: ✿ Kerala, ✦ Punjab, ◈ Gujarat, ☘ Assam, ☀ Tamil Nadu, ◆ Rajasthan,
+  ✚ West Bengal, ❖ Maharashtra.'
 uniqueMechanic: 'State Pairs is a memory-pairs game in India using states rules
   (Default rules and controls.). Pairs: ✿ Kerala, ✦ Punjab, ◈ Gujarat, ☘ Assam,
-  ☀ Tamil Nadu, ◆ Rajasthan.'
+  ☀ Tamil Nadu, ◆ Rajasthan, ✚ West Bengal, ❖ Maharashtra.'
 theme: 'State Pairs: India; memory motif; Match the symbols of Indian states;
   puzzle; tags indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -94,11 +95,16 @@ gpuBudget:
 accessibility:
   - State Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in State Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in State Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - State Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in State
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in State Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in State Pairs.
 originalAssets:
   - All code, text, and vector art for State Pairs are original and live in this
     repository.

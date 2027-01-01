@@ -2,13 +2,13 @@ title: Cricket Pairs
 gameId: memory-cricket
 pitch: 'Cricket Pairs (India) — Match the cricket kit. A memory game with six
   cricket symbols: bat, ball, wicket, helmet, gloves, and trophy. Pairs: ▬ Bat,
-  ● Ball, ▮ Wicket, ▲ Helmet, ◆ Gloves, ★ Trophy.'
+  ● Ball, ▮ Wicket, ▲ Helmet, ◆ Gloves, ★ Trophy, ◧ Pads, ⌂ Stadium.'
 playerVerb: 'Cricket Pairs: Match the cricket kit. Players match the cricket kit
   in a memory-pairs game built for phones and computers.'
 coreLoop: 'A memory game with six cricket symbols: bat, ball, wicket, helmet,
   gloves, and trophy. How Cricket Pairs plays: Tap two cards to turn them over.
   Match every pair with as few moves as you can. Pairs: ▬ Bat, ● Ball, ▮ Wicket,
-  ▲ Helmet, ◆ Gloves, ★ Trophy.'
+  ▲ Helmet, ◆ Gloves, ★ Trophy, ◧ Pads, ⌂ Stadium.'
 controls:
   keyboard: 'Cricket Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -19,7 +19,7 @@ controls:
   gamepad: Gamepad is not supported in Cricket Pairs.
 winCondition: 'Cricket Pairs from India: match every pair on the board with as
   few moves as possible. Pairs: ▬ Bat, ● Ball, ▮ Wicket, ▲ Helmet, ◆ Gloves, ★
-  Trophy.'
+  Trophy, ◧ Pads, ⌂ Stadium.'
 failConditions:
   - Cricket Pairs ends when its lives run out or its timer reaches zero.
   - 'Cricket Pairs: Match the cricket kit; a wrong move costs a life or a turn
@@ -72,10 +72,10 @@ difficultyCurve:
 sessionLengthSeconds: 270
 firstMinuteHook: 'Cricket Pairs opens with “Match the cricket kit”. Tap two
   cards to turn them over. Match every pair with as few moves as you can. Pairs:
-  ▬ Bat, ● Ball, ▮ Wicket, ▲ Helmet, ◆ Gloves, ★ Trophy.'
+  ▬ Bat, ● Ball, ▮ Wicket, ▲ Helmet, ◆ Gloves, ★ Trophy, ◧ Pads, ⌂ Stadium.'
 uniqueMechanic: 'Cricket Pairs is a memory-pairs game in India using cricket
   rules (Default rules and controls.). Pairs: ▬ Bat, ● Ball, ▮ Wicket, ▲ Helmet,
-  ◆ Gloves, ★ Trophy.'
+  ◆ Gloves, ★ Trophy, ◧ Pads, ⌂ Stadium.'
 theme: 'Cricket Pairs: India; memory motif; Match the cricket kit; puzzle; tags
   indian, memory, pattern, relaxing, short-session, single-player.'
 renderer:
@@ -91,11 +91,16 @@ gpuBudget:
 accessibility:
   - Cricket Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Cricket Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Cricket Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Cricket Pairs has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in Cricket
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Cricket Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Cricket Pairs.
 originalAssets:
   - All code, text, and vector art for Cricket Pairs are original and live in
     this repository.

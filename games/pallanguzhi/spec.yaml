@@ -97,11 +97,16 @@ gpuBudget:
 accessibility:
   - Pallanguzhi uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Pallanguzhi has visible Pause, Sound, and Restart buttons.
+  - The HUD in Pallanguzhi has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Pallanguzhi has a How to play panel with Goal, Controls, Scoring, and Game
+    over sections.
   - A polite live region reports the result of each important action in
     Pallanguzhi.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Pallanguzhi.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Pallanguzhi.
 originalAssets:
   - All code, text, and vector art for Pallanguzhi are original and live in this
     repository.

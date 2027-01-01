@@ -2,14 +2,15 @@ title: Festival Pairs
 gameId: memory-festivals
 pitch: 'Festival Pairs (India) — Match the symbols of Indian festivals. A
   memory-pairs game with festival symbols: diya, rangoli, patang, dhol, laddoo,
-  and sooraj. Pairs: ✦ Diya, ✿ Rangoli, ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀ Sooraj.'
+  and sooraj. Pairs: ✦ Diya, ✿ Rangoli, ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀ Sooraj, ✷
+  Gulal, ⁂ Rakhi.'
 playerVerb: 'Festival Pairs: Match the symbols of Indian festivals. Players
   match the symbols of indian festivals in a memory-pairs game built for phones
   and computers.'
 coreLoop: 'A memory-pairs game with festival symbols: diya, rangoli, patang,
   dhol, laddoo, and sooraj. How Festival Pairs plays: Tap two cards to turn them
   over. Match every pair with as few moves as you can. Pairs: ✦ Diya, ✿ Rangoli,
-  ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀ Sooraj.'
+  ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀ Sooraj, ✷ Gulal, ⁂ Rakhi.'
 controls:
   keyboard: 'Festival Pairs keyboard controls: Tap two cards to turn them over.
     Match every pair with as few moves as you can.'
@@ -20,7 +21,7 @@ controls:
   gamepad: Gamepad is not supported in Festival Pairs.
 winCondition: 'Festival Pairs from India: match every pair on the board with as
   few moves as possible. Pairs: ✦ Diya, ✿ Rangoli, ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀
-  Sooraj.'
+  Sooraj, ✷ Gulal, ⁂ Rakhi.'
 failConditions:
   - Festival Pairs ends when its lives run out or its timer reaches zero.
   - 'Festival Pairs: Match the symbols of Indian festivals; a wrong move costs a
@@ -74,10 +75,10 @@ sessionLengthSeconds: 240
 firstMinuteHook: 'Festival Pairs opens with “Match the symbols of Indian
   festivals”. Tap two cards to turn them over. Match every pair with as few
   moves as you can. Pairs: ✦ Diya, ✿ Rangoli, ◈ Patang, ♫ Dhol, ❖ Laddoo, ☀
-  Sooraj.'
+  Sooraj, ✷ Gulal, ⁂ Rakhi.'
 uniqueMechanic: 'Festival Pairs is a memory-pairs game in India using festivals
   rules (Default rules and controls.). Pairs: ✦ Diya, ✿ Rangoli, ◈ Patang, ♫
-  Dhol, ❖ Laddoo, ☀ Sooraj.'
+  Dhol, ❖ Laddoo, ☀ Sooraj, ✷ Gulal, ⁂ Rakhi.'
 theme: 'Festival Pairs: India; memory motif; Match the symbols of Indian
   festivals; puzzle; tags indian, festival, memory, pattern, relaxing,
   short-session.'
@@ -94,11 +95,16 @@ gpuBudget:
 accessibility:
   - Festival Pairs uses native buttons for its main actions and works with a
     keyboard.
-  - The HUD in Festival Pairs has visible Pause, Sound, and Restart buttons.
+  - The HUD in Festival Pairs has visible Pause, Sound, How to play, Text size,
+    High contrast, and Restart buttons.
+  - Festival Pairs has a How to play panel with Goal, Controls, Scoring, and
+    Game over sections.
   - A polite live region reports the result of each important action in Festival
     Pairs.
   - Pausing freezes the timer, and reduced-motion settings remove decorative
     animation in Festival Pairs.
+  - High contrast mode switches both the page and the canvas artwork to a
+    colourblind-safe palette in Festival Pairs.
 originalAssets:
   - All code, text, and vector art for Festival Pairs are original and live in
     this repository.
