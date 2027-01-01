@@ -40,7 +40,7 @@ jobs:
       LUMEN_HUMAN_APPROVAL: ${{ vars.LUMEN_HUMAN_APPROVAL || 'true' }}
       LUMEN_NOTIFY_WEBHOOK: ${{ secrets.LUMEN_NOTIFY_WEBHOOK }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: pnpm/action-setup@v4
         with:
