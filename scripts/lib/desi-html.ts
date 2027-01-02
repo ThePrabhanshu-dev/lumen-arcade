@@ -1,5 +1,5 @@
 const CSS = `
-:root { color-scheme: dark; }
+:root { color-scheme: dark; --accent: #ffc857; --accent2: #55d6c2; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; min-height: 100%; }
 body {
@@ -12,8 +12,6 @@ button { font: inherit; color: inherit; }
 button[hidden] { display: none !important; }
 button:focus-visible { outline: 3px solid var(--accent2, #55d6c2); outline-offset: 3px; }
 #app {
-  --accent: #ffc857;
-  --accent2: #55d6c2;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -111,7 +109,7 @@ button:focus-visible { outline: 3px solid var(--accent2, #55d6c2); outline-offse
 .tg-board svg line, .morris-board svg line { stroke: rgba(246, 240, 228, 0.32); stroke-width: 1.4; }
 .tg-grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, 1fr); }
 .tg-point { width: 74%; min-width: 2.75rem; min-height: 2.75rem; max-width: 3.1rem; aspect-ratio: 1; align-self: center; justify-self: center; display: grid; place-items: center; padding: 0; font-size: clamp(0.7rem, 2vw, 1rem); font-weight: 850; cursor: pointer; color: #fff8ea; background: rgba(8, 17, 31, 0.7); border: 2px solid rgba(246, 240, 228, 0.28); border-radius: 50%; }
-.tg-point.is-tiger { color: #fff8ea; background: #e45b4e; border-color: #fff3df; }
+.tg-point.is-tiger { color: #101a2c; background: #e45b4e; border-color: #fff3df; }
 .tg-point.is-goat { color: #2a1a0d; background: #f4d58d; border-color: #fff8ea; }
 .tg-point.is-selected { outline: 4px solid var(--accent2); outline-offset: 3px; transform: scale(1.06); }
 .side-panel { padding: 0.9rem; background: rgba(12, 24, 42, 0.66); border: 1px solid rgba(246, 240, 228, 0.14); border-radius: 1.1rem; }
@@ -213,7 +211,8 @@ button:focus-visible { outline: 3px solid var(--accent2, #55d6c2); outline-offse
 html.desi-text-large { font-size: 112.5%; }
 html.desi-text-xlarge { font-size: 125%; }
 html.desi-contrast body { color: #fff; background: #000; }
-html.desi-contrast #app { --accent: #ffd400; --accent2: #4fc3ff; background: #000; }
+html.desi-contrast { --accent: #ffd400; --accent2: #4fc3ff; }
+html.desi-contrast #app { background: #000; }
 html.desi-contrast .topbar { background: #000; border-color: #fff; }
 html.desi-contrast .stat, html.desi-contrast .hud button, html.desi-contrast .btn, html.desi-contrast .side-panel, html.desi-contrast .mancala-wrap, html.desi-contrast .sq-board, html.desi-contrast .word-card, html.desi-contrast .street-card, html.desi-contrast .festival-card, html.desi-contrast .pad-board, html.desi-contrast .track-strip, html.desi-contrast .quiz-feedback, html.desi-contrast .choice-btn, html.desi-contrast .help-grid section { color: #fff; background: #000; border-color: #fff; }
 html.desi-contrast .help-grid p { color: #fff; }
@@ -313,8 +312,8 @@ export function buildGameHtml(slug: string, title: string): string {
       </header>
       <main id="stage" class="stage" tabindex="-1"></main>
       <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div id="overlay" class="overlay hidden"></div>
     </div>
-    <div id="overlay" class="overlay hidden"></div>
     <script src="./app.js" defer></script>
   </body>
 </html>
