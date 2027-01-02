@@ -1,302 +1,102 @@
-=== failing lines ===
-2787:2027-01-01T17:57:11.4042827Z   ✓  40 [firefox] › e2e/desi-games.spec.ts:48:3 › Bharat Games deep gameplay › street: play each variant and end the round (20.7s)
-2788:2027-01-01T17:57:13.0142997Z   ✓  41 [chromium] › e2e/desi-games.spec.ts:68:3 › Bharat Games deep gameplay › numbers: answer all eight questions (8.4s)
-3054:2027-01-01T17:57:21.4344664Z   ✓  43 [firefox] › e2e/portal.spec.ts:5:3 › Lumen Arcade portal › home, catalog, and game page defer the iframe until Play (7.5s)
-3155:2027-01-01T17:57:23.1904367Z   ✓  42 [firefox] › e2e/desi-games.spec.ts:52:3 › Bharat Games deep gameplay › word: answer correctly and lose three lives (11.8s)
-3278:2027-01-01T17:57:24.1240362Z   ✓  44 [firefox] › e2e/portal.spec.ts:47:3 › Lumen Arcade portal › search filters in the browser and shows an empty state (2.7s)
-3325:2027-01-01T17:57:26.5935951Z   ✓  46 [firefox] › e2e/portal.spec.ts:60:3 › Lumen Arcade portal › category route, about page, feed, sitemap, and robots are available (2.5s)
-3326:2027-01-01T17:57:27.4515683Z   ✓  47 [firefox] › e2e/portal.spec.ts:85:3 › Lumen Arcade portal › unknown routes show the custom 404 page (850ms)
-3591:2027-01-01T17:57:35.3503760Z   ✓  45 [firefox] › e2e/desi-games.spec.ts:56:3 › Bharat Games deep gameplay › quiz: answer one question and lose three lives (12.1s)
-3814:2027-01-01T17:57:45.7004430Z   ✓  48 [firefox] › e2e/portal.spec.ts:94:3 › Lumen Arcade portal › key portal pages have no serious or critical axe violations (18.2s)
-3815:2027-01-01T17:57:47.9980410Z   -  50 [webkit] › e2e/desi-games-a11y.spec.ts:42:3 › Bharat Games accessibility › every game is keyboard operable and has no serious axe violations
-3816:2027-01-01T17:57:50.5430192Z   ✘  51 [webkit] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser (2.2s)
-3817:2027-01-01T17:57:53.8852413Z   ✘  52 [webkit] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser (retry #1) (2.3s)
-3818:2027-01-01T17:57:59.4183002Z   ✓  53 [webkit] › e2e/desi-games-a11y.spec.ts:112:3 › Bharat Games accessibility › help panel pauses play, traps focus, closes with Escape, and passes axe (5.0s)
-3819:2027-01-01T17:58:04.0027560Z   ✓  49 [firefox] › e2e/desi-games.spec.ts:60:3 › Bharat Games deep gameplay › festival: catch, copy, keep the beat, and stop the pot (28.6s)
-3820:2027-01-01T17:58:10.0130138Z   ✓  54 [webkit] › e2e/desi-games-a11y.spec.ts:142:3 › Bharat Games accessibility › high contrast recolours canvas artwork in every canvas engine (10.6s)
-3821:2027-01-01T17:58:12.3312264Z   ✓  56 [webkit] › e2e/desi-games-a11y.spec.ts:195:3 › Bharat Games accessibility › difficulty cycles, persists, and is hidden on games without a computer opponent (2.3s)
-3822:2027-01-01T17:58:14.5435910Z   ✘  57 [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games (2.0s)
-3823:2027-01-01T17:58:17.2150120Z   ✘  58 [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games (retry #1) (1.9s)
-3824:2027-01-01T17:58:25.8463400Z   ✓  59 [webkit] › e2e/desi-games.spec.ts:24:3 › Bharat Games deep gameplay › tiger-goats: place goats and get caught (8.1s)
-3825:2027-01-01T17:58:43.2411472Z   ✓  60 [webkit] › e2e/desi-games.spec.ts:28:3 › Bharat Games deep gameplay › mancala: sow a pit and reach the timer (17.4s)
-3826:2027-01-01T17:58:51.6167913Z   ✓  61 [webkit] › e2e/desi-games.spec.ts:32:3 › Bharat Games deep gameplay › snakes: roll the die and reach the goal (8.4s)
-3827:2027-01-01T17:58:53.2097683Z   ✓  55 [firefox] › e2e/desi-games.spec.ts:64:3 › Bharat Games deep gameplay › memory: match every pair (49.2s)
-3828:2027-01-01T17:59:06.3783136Z   ✓  62 [webkit] › e2e/desi-games.spec.ts:36:3 › Bharat Games deep gameplay › morris: place, move, and finish the board (14.8s)
-3829:2027-01-01T17:59:06.5911860Z   ✓  63 [firefox] › e2e/desi-games.spec.ts:68:3 › Bharat Games deep gameplay › numbers: answer all eight questions (13.3s)
-4052:2027-01-01T17:59:14.4419187Z   ✓  64 [webkit] › e2e/desi-games.spec.ts:40:3 › Bharat Games deep gameplay › race: roll the die and reach home (8.1s)
-4054:2027-01-01T17:59:16.5108168Z   ✓  65 [webkit] › e2e/portal.spec.ts:5:3 › Lumen Arcade portal › home, catalog, and game page defer the iframe until Play (9.1s)
-4277:2027-01-01T17:59:20.4972354Z   ✓  67 [webkit] › e2e/portal.spec.ts:47:3 › Lumen Arcade portal › search filters in the browser and shows an empty state (4.0s)
-4278:2027-01-01T17:59:24.4232992Z   ✓  68 [webkit] › e2e/portal.spec.ts:60:3 › Lumen Arcade portal › category route, about page, feed, sitemap, and robots are available (3.9s)
-4279:2027-01-01T17:59:25.8849082Z   ✓  69 [webkit] › e2e/portal.spec.ts:85:3 › Lumen Arcade portal › unknown routes show the custom 404 page (1.5s)
-4766:2027-01-01T17:59:47.3319658Z   ✓  70 [webkit] › e2e/portal.spec.ts:94:3 › Lumen Arcade portal › key portal pages have no serious or critical axe violations (21.4s)
-4767:2027-01-01T17:59:53.3691536Z   ✓  71 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:83:3 › Bharat Games mobile touch gameplay › tiger-goats: tap goats and get caught (4.9s)
-4768:2027-01-01T17:59:54.4020268Z   ✓  66 [webkit] › e2e/desi-games.spec.ts:44:3 › Bharat Games deep gameplay › flick: shoot and finish the round (40.0s)
-4769:2027-01-01T18:00:03.5039787Z   ✓  72 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:87:3 › Bharat Games mobile touch gameplay › mancala: tap a pit and reach the timer (10.1s)
-4770:2027-01-01T18:00:13.0190743Z   ✓  74 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:91:3 › Bharat Games mobile touch gameplay › snakes: tap roll and reach the goal (9.5s)
-4771:2027-01-01T18:00:21.6406559Z   ✓  75 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:95:3 › Bharat Games mobile touch gameplay › morris: tap to place, move, and finish the board (8.6s)
-4772:2027-01-01T18:00:29.2272025Z   ✓  76 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:99:3 › Bharat Games mobile touch gameplay › race: tap roll and reach home (7.6s)
-4773:2027-01-01T18:00:39.0609176Z   ✓  73 [webkit] › e2e/desi-games.spec.ts:48:3 › Bharat Games deep gameplay › street: play each variant and end the round (44.7s)
-4774:2027-01-01T18:00:44.7012652Z   ✓  77 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:103:3 › Bharat Games mobile touch gameplay › flick: touch drag to shoot and finish the round (15.5s)
-4775:2027-01-01T18:00:56.3245044Z   ✓  78 [webkit] › e2e/desi-games.spec.ts:52:3 › Bharat Games deep gameplay › word: answer correctly and lose three lives (17.3s)
-4776:2027-01-01T18:01:12.6972885Z   ✓  79 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:107:3 › Bharat Games mobile touch gameplay › street: tap and touch drag each variant and end the round (28.0s)
-4777:2027-01-01T18:01:20.2457140Z   ✓  80 [webkit] › e2e/desi-games.spec.ts:56:3 › Bharat Games deep gameplay › quiz: answer one question and lose three lives (23.9s)
-4778:2027-01-01T18:01:21.0319697Z   ✓  81 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:111:3 › Bharat Games mobile touch gameplay › word: tap the right answer and lose three lives (8.3s)
-4779:2027-01-01T18:01:31.7583536Z   ✓  83 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:115:3 › Bharat Games mobile touch gameplay › quiz: tap one answer and lose three lives (10.7s)
-4780:2027-01-01T18:02:02.6964498Z   ✓  82 [webkit] › e2e/desi-games.spec.ts:60:3 › Bharat Games deep gameplay › festival: catch, copy, keep the beat, and stop the pot (42.4s)
-4781:2027-01-01T18:02:05.2832404Z   ✓  84 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:119:3 › Bharat Games mobile touch gameplay › festival: tap and touch drag through catch, pattern, rhythm, and pot (33.5s)
-4782:2027-01-01T18:02:40.2291756Z   ✓  86 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:123:3 › Bharat Games mobile touch gameplay › memory: tap every pair (34.9s)
-4783:2027-01-01T18:02:52.7350733Z   ✓  87 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:127:3 › Bharat Games mobile touch gameplay › numbers: tap all eight answers (12.5s)
-4784:2027-01-01T18:03:22.4994912Z   ✓  88 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:131:3 › Bharat Games mobile touch gameplay › all games fit a 360x640 phone at 130% text with 44px controls (29.8s)
-4785:2027-01-01T18:03:25.0748216Z   ✓  85 [webkit] › e2e/desi-games.spec.ts:64:3 › Bharat Games deep gameplay › memory: match every pair (1.4m)
-4786:2027-01-01T18:03:26.0760405Z   ✓  89 [mobile-chromium] › e2e/desi-games-mobile.spec.ts:154:3 › Bharat Games mobile touch gameplay › each engine fits a small landscape phone at 130% text (3.6s)
-4787:2027-01-01T18:03:45.0257340Z   ✓  90 [webkit] › e2e/desi-games.spec.ts:68:3 › Bharat Games deep gameplay › numbers: answer all eight questions (19.9s)
-4790:2027-01-01T18:03:45.2591166Z   1) [chromium] › e2e/desi-games-a11y.spec.ts:42:3 › Bharat Games accessibility › every game is keyboard operable and has no serious axe violations › Aadu Puli Attam 
+=== first failure detail ===
 4792:2027-01-01T18:03:45.2592219Z     Error: axe violations on aadu-puli-attam start
-4794:2027-01-01T18:03:45.2592787Z     expect(received).toEqual(expected) // deep equality
-4806:2027-01-01T18:03:45.2596391Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-4811:2027-01-01T18:03:45.2598526Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-4812:2027-01-01T18:03:45.2599359Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:57:9
-4813:2027-01-01T18:03:45.2600038Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:52:7
-4816:2027-01-01T18:03:45.2601358Z     test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium/test-failed-1.png
+4793-2027-01-01T18:03:45.2592510Z 
+4794-2027-01-01T18:03:45.2592787Z     expect(received).toEqual(expected) // deep equality
+4795-2027-01-01T18:03:45.2593076Z 
+4796-2027-01-01T18:03:45.2593207Z     - Expected  - 1
+4797-2027-01-01T18:03:45.2593496Z     + Received  + 3
+4798-2027-01-01T18:03:45.2593656Z 
+4799-2027-01-01T18:03:45.2593771Z     - Array []
+4800-2027-01-01T18:03:45.2594051Z     + Array [
+4801-2027-01-01T18:03:45.2594387Z     +   "label-content-name-mismatch: #levelBtn",
+4802-2027-01-01T18:03:45.2594761Z     + ]
+4803-2027-01-01T18:03:45.2594890Z 
+4804-2027-01-01T18:03:45.2595182Z       15 | async function expectNoBlockers(page: Page, label: string) {
+4805-2027-01-01T18:03:45.2595772Z       16 |   const results = await new AxeBuilder({ page }).analyze();
+4806-2027-01-01T18:03:45.2596391Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
+4807-2027-01-01T18:03:45.2596914Z          |                                                           ^
+4808-2027-01-01T18:03:45.2597231Z       18 | }
+4809-2027-01-01T18:03:45.2597453Z       19 |
+4810-2027-01-01T18:03:45.2597727Z       20 | const ENGINES: DesiEngine[] = [
+4811-2027-01-01T18:03:45.2598526Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
+4812-2027-01-01T18:03:45.2599359Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:57:9
+4813-2027-01-01T18:03:45.2600038Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:52:7
+4814-2027-01-01T18:03:45.2600356Z 
+4815-2027-01-01T18:03:45.2600768Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+4816-2027-01-01T18:03:45.2601358Z     test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium/test-failed-1.png
+4817-2027-01-01T18:03:45.2602151Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+4818-2027-01-01T18:03:45.2602496Z 
+4819-2027-01-01T18:03:45.2603075Z     Error Context: test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium/error-context.md
+4820-2027-01-01T18:03:45.2603741Z 
+4821-2027-01-01T18:03:45.2604781Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+4822-2027-01-01T18:03:45.2605673Z     test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium/trace.zip
+4823-2027-01-01T18:03:45.2606308Z     Usage:
+4824-2027-01-01T18:03:45.2606646Z 
+4825-2027-01-01T18:03:45.2607288Z         pnpm exec playwright show-trace test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium/trace.zip
+4826-2027-01-01T18:03:45.2608088Z 
+4827-2027-01-01T18:03:45.2608545Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+4828-2027-01-01T18:03:45.2608887Z 
+4829-2027-01-01T18:03:45.2609340Z     Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+4830-2027-01-01T18:03:45.2609698Z 
 4831:2027-01-01T18:03:45.2609901Z     Error: axe violations on aadu-puli-attam start
-4833:2027-01-01T18:03:45.2610404Z     expect(received).toEqual(expected) // deep equality
-4845:2027-01-01T18:03:45.2614032Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-4850:2027-01-01T18:03:45.2615512Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-4851:2027-01-01T18:03:45.2616062Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:57:9
-4852:2027-01-01T18:03:45.2616524Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:52:7
-4855:2027-01-01T18:03:45.2618006Z     test-results/desi-games-a11y-Bharat-Gam-418cd-s-no-serious-axe-violations-chromium-retry1/test-failed-1.png
-4868:2027-01-01T18:03:45.2626603Z   2) [chromium] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser › Aadu Puli Attam 
-4870:2027-01-01T18:03:45.2627613Z     Error: axe violations on aadu-puli-attam play
-4872:2027-01-01T18:03:45.2628513Z     expect(received).toEqual(expected) // deep equality
-4884:2027-01-01T18:03:45.2632071Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-4889:2027-01-01T18:03:45.2634266Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-4890:2027-01-01T18:03:45.2635012Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-4891:2027-01-01T18:03:45.2635585Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-4894:2027-01-01T18:03:45.2637135Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-chromium/test-failed-1.png
-4909:2027-01-01T18:03:45.2644191Z     Error: axe violations on aadu-puli-attam play
-4911:2027-01-01T18:03:45.2644515Z     expect(received).toEqual(expected) // deep equality
-4923:2027-01-01T18:03:45.2647212Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-4928:2027-01-01T18:03:45.2648872Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-4929:2027-01-01T18:03:45.2649398Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-4930:2027-01-01T18:03:45.2649866Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-4933:2027-01-01T18:03:45.2651044Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-chromium-retry1/test-failed-1.png
-4946:2027-01-01T18:03:45.2655900Z   3) [chromium] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
+4832-2027-01-01T18:03:45.2610180Z 
+4833-2027-01-01T18:03:45.2610404Z     expect(received).toEqual(expected) // deep equality
+4834-2027-01-01T18:03:45.2610711Z 
+4835-2027-01-01T18:03:45.2610837Z     - Expected  - 1
+4836-2027-01-01T18:03:45.2611113Z     + Received  + 3
+4837-2027-01-01T18:03:45.2611274Z 
+4838-2027-01-01T18:03:45.2611385Z     - Array []
+4839-2027-01-01T18:03:45.2611636Z     + Array [
+4840-2027-01-01T18:03:45.2611971Z     +   "label-content-name-mismatch: #levelBtn",
+4841-2027-01-01T18:03:45.2612365Z     + ]
+4842-2027-01-01T18:03:45.2612494Z 
+4843-2027-01-01T18:03:45.2612778Z       15 | async function expectNoBlockers(page: Page, label: string) {
+4844-2027-01-01T18:03:45.2613424Z       16 |   const results = await new AxeBuilder({ page }).analyze();
+4845-2027-01-01T18:03:45.2614032Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
+4846-2027-01-01T18:03:45.2614401Z          |                                                           ^
+4847-2027-01-01T18:03:45.2614654Z       18 | }
+4848-2027-01-01T18:03:45.2614834Z       19 |
+4849-2027-01-01T18:03:45.2615046Z       20 | const ENGINES: DesiEngine[] = [
+4850-2027-01-01T18:03:45.2615512Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
+4851-2027-01-01T18:03:45.2616062Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:57:9
+=== high contrast detail ===
 4948:2027-01-01T18:03:45.2656470Z     Error: axe violations on aadu-puli-attam high contrast
-4950:2027-01-01T18:03:45.2656806Z     expect(received).toEqual(expected) // deep equality
-4962:2027-01-01T18:03:45.2659548Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-4967:2027-01-01T18:03:45.2660963Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-4968:2027-01-01T18:03:45.2661491Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-4971:2027-01-01T18:03:45.2662652Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-chromium/test-failed-1.png
+4949-2027-01-01T18:03:45.2656663Z 
+4950-2027-01-01T18:03:45.2656806Z     expect(received).toEqual(expected) // deep equality
+4951-2027-01-01T18:03:45.2656984Z 
+4952-2027-01-01T18:03:45.2657218Z     - Expected  - 1
+4953-2027-01-01T18:03:45.2657408Z     + Received  + 3
+4954-2027-01-01T18:03:45.2657514Z 
+4955-2027-01-01T18:03:45.2657593Z     - Array []
+4956-2027-01-01T18:03:45.2657912Z     + Array [
+4957-2027-01-01T18:03:45.2658146Z     +   "label-content-name-mismatch: #levelBtn",
+4958-2027-01-01T18:03:45.2658513Z     + ]
+4959-2027-01-01T18:03:45.2658609Z 
+4960-2027-01-01T18:03:45.2658791Z       15 | async function expectNoBlockers(page: Page, label: string) {
+4961-2027-01-01T18:03:45.2659163Z       16 |   const results = await new AxeBuilder({ page }).analyze();
+4962-2027-01-01T18:03:45.2659548Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
+4963-2027-01-01T18:03:45.2659906Z          |                                                           ^
+4964-2027-01-01T18:03:45.2660149Z       18 | }
+4965-2027-01-01T18:03:45.2660314Z       19 |
+4966-2027-01-01T18:03:45.2660517Z       20 | const ENGINES: DesiEngine[] = [
+4967-2027-01-01T18:03:45.2660963Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
+4968-2027-01-01T18:03:45.2661491Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
+4969-2027-01-01T18:03:45.2661742Z 
+4970-2027-01-01T18:03:45.2662074Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+4971-2027-01-01T18:03:45.2662652Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-chromium/test-failed-1.png
+4972-2027-01-01T18:03:45.2663270Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+4973-2027-01-01T18:03:45.2663485Z 
+4974-2027-01-01T18:03:45.2663833Z     Error Context: test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-chromium/error-context.md
+4975-2027-01-01T18:03:45.2664201Z 
+4976-2027-01-01T18:03:45.2664505Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+4977-2027-01-01T18:03:45.2665050Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-chromium/trace.zip
+4978-2027-01-01T18:03:45.2665428Z     Usage:
+--
 4986:2027-01-01T18:03:45.2667425Z     Error: axe violations on aadu-puli-attam high contrast
-4988:2027-01-01T18:03:45.2667906Z     expect(received).toEqual(expected) // deep equality
-5000:2027-01-01T18:03:45.2670550Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5005:2027-01-01T18:03:45.2671960Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5006:2027-01-01T18:03:45.2672475Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-5009:2027-01-01T18:03:45.2673704Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-chromium-retry1/test-failed-1.png
-5022:2027-01-01T18:03:45.2678775Z   4) [firefox] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser › Aadu Puli Attam 
-5024:2027-01-01T18:03:45.2679390Z     Error: axe violations on aadu-puli-attam play
-5026:2027-01-01T18:03:45.2679706Z     expect(received).toEqual(expected) // deep equality
-5038:2027-01-01T18:03:45.2682010Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5043:2027-01-01T18:03:45.2683553Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5044:2027-01-01T18:03:45.2684063Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-5045:2027-01-01T18:03:45.2684512Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-5048:2027-01-01T18:03:45.2685732Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-firefox/test-failed-1.png
-5063:2027-01-01T18:03:45.2690772Z     Error: axe violations on aadu-puli-attam play
-5065:2027-01-01T18:03:45.2691089Z     expect(received).toEqual(expected) // deep equality
-5077:2027-01-01T18:03:45.2693396Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5082:2027-01-01T18:03:45.2694801Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5083:2027-01-01T18:03:45.2695314Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-5084:2027-01-01T18:03:45.2695775Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-5087:2027-01-01T18:03:45.2697122Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-firefox-retry1/test-failed-1.png
-5100:2027-01-01T18:03:45.2702312Z   5) [firefox] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-5102:2027-01-01T18:03:45.2702894Z     Error: axe violations on aadu-puli-attam high contrast
-5104:2027-01-01T18:03:45.2703224Z     expect(received).toEqual(expected) // deep equality
-5116:2027-01-01T18:03:45.2705503Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5121:2027-01-01T18:03:45.2706895Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5122:2027-01-01T18:03:45.2707407Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-5125:2027-01-01T18:03:45.2708815Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-firefox/test-failed-1.png
-5140:2027-01-01T18:03:45.2713707Z     Error: axe violations on aadu-puli-attam high contrast
-5142:2027-01-01T18:03:45.2714041Z     expect(received).toEqual(expected) // deep equality
-5154:2027-01-01T18:03:45.2716376Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5159:2027-01-01T18:03:45.2717911Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5160:2027-01-01T18:03:45.2718445Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-5163:2027-01-01T18:03:45.2719615Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-firefox-retry1/test-failed-1.png
-5176:2027-01-01T18:03:45.2724792Z   6) [webkit] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser › Aadu Puli Attam 
-5178:2027-01-01T18:03:45.2725447Z     Error: axe violations on aadu-puli-attam play
-5180:2027-01-01T18:03:45.2725758Z     expect(received).toEqual(expected) // deep equality
-5192:2027-01-01T18:03:45.2728852Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5197:2027-01-01T18:03:45.2730293Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5198:2027-01-01T18:03:45.2730810Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-5199:2027-01-01T18:03:45.2731258Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-5202:2027-01-01T18:03:45.2732400Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit/test-failed-1.png
-5217:2027-01-01T18:03:45.2737671Z     Error: axe violations on aadu-puli-attam play
-5219:2027-01-01T18:03:45.2738142Z     expect(received).toEqual(expected) // deep equality
-5231:2027-01-01T18:03:45.2740443Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5236:2027-01-01T18:03:45.2741865Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5237:2027-01-01T18:03:45.2742385Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-5238:2027-01-01T18:03:45.2742838Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-5241:2027-01-01T18:03:45.2744006Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit-retry1/test-failed-1.png
-5254:2027-01-01T18:03:45.2749231Z   7) [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-5256:2027-01-01T18:03:45.2749795Z     Error: axe violations on aadu-puli-attam high contrast
-5258:2027-01-01T18:03:45.2750128Z     expect(received).toEqual(expected) // deep equality
-5270:2027-01-01T18:03:45.2752422Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5275:2027-01-01T18:03:45.2753831Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5276:2027-01-01T18:03:45.2754366Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-5279:2027-01-01T18:03:45.2755493Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit/test-failed-1.png
-5294:2027-01-01T18:03:45.2760417Z     Error: axe violations on aadu-puli-attam high contrast
-5296:2027-01-01T18:03:45.2760888Z     expect(received).toEqual(expected) // deep equality
-5308:2027-01-01T18:03:45.2763303Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-5313:2027-01-01T18:03:45.2764693Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-5314:2027-01-01T18:03:45.2765210Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-5317:2027-01-01T18:03:45.2766385Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit-retry1/test-failed-1.png
-5330:2027-01-01T18:03:45.2771074Z   Slow test file: [webkit] › e2e/desi-games.spec.ts (5.5m)
-5332:2027-01-01T18:03:45.2771889Z   7 failed
-5333:2027-01-01T18:03:45.2772455Z     [chromium] › e2e/desi-games-a11y.spec.ts:42:3 › Bharat Games accessibility › every game is keyboard operable and has no serious axe violations 
-5334:2027-01-01T18:03:45.2773480Z     [chromium] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-5335:2027-01-01T18:03:45.2774381Z     [chromium] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-5336:2027-01-01T18:03:45.2775382Z     [firefox] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-5337:2027-01-01T18:03:45.2776265Z     [firefox] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-5338:2027-01-01T18:03:45.2777144Z     [webkit] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-5339:2027-01-01T18:03:45.2778182Z     [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-5342:2027-01-01T18:03:45.2817939Z [ELIFECYCLE] Command failed with exit code 1.
-=== tail ===
-2027-01-01T18:03:45.2738613Z     + Received  + 3
-2027-01-01T18:03:45.2738715Z 
-2027-01-01T18:03:45.2738789Z     - Array []
-2027-01-01T18:03:45.2738965Z     + Array [
-2027-01-01T18:03:45.2739188Z     +   "label-content-name-mismatch: #levelBtn",
-2027-01-01T18:03:45.2739423Z     + ]
-2027-01-01T18:03:45.2739518Z 
-2027-01-01T18:03:45.2739697Z       15 | async function expectNoBlockers(page: Page, label: string) {
-2027-01-01T18:03:45.2740067Z       16 |   const results = await new AxeBuilder({ page }).analyze();
-2027-01-01T18:03:45.2740443Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-2027-01-01T18:03:45.2740808Z          |                                                           ^
-2027-01-01T18:03:45.2741047Z       18 | }
-2027-01-01T18:03:45.2741213Z       19 |
-2027-01-01T18:03:45.2741427Z       20 | const ENGINES: DesiEngine[] = [
-2027-01-01T18:03:45.2741865Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-2027-01-01T18:03:45.2742385Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:96:9
-2027-01-01T18:03:45.2742838Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:90:7
-2027-01-01T18:03:45.2743082Z 
-2027-01-01T18:03:45.2743400Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2744006Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit-retry1/test-failed-1.png
-2027-01-01T18:03:45.2744635Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2744853Z 
-2027-01-01T18:03:45.2745226Z     Error Context: test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit-retry1/error-context.md
-2027-01-01T18:03:45.2745615Z 
-2027-01-01T18:03:45.2745920Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2746608Z     test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit-retry1/trace.zip
-2027-01-01T18:03:45.2747016Z     Usage:
-2027-01-01T18:03:45.2747107Z 
-2027-01-01T18:03:45.2747518Z         pnpm exec playwright show-trace test-results/desi-games-a11y-Bharat-Gam-2a717-n-game-axe-in-every-browser-webkit-retry1/trace.zip
-2027-01-01T18:03:45.2748103Z 
-2027-01-01T18:03:45.2748373Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2748600Z 
-2027-01-01T18:03:45.2749231Z   7) [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-2027-01-01T18:03:45.2749646Z 
-2027-01-01T18:03:45.2749795Z     Error: axe violations on aadu-puli-attam high contrast
-2027-01-01T18:03:45.2749988Z 
-2027-01-01T18:03:45.2750128Z     expect(received).toEqual(expected) // deep equality
-2027-01-01T18:03:45.2750300Z 
-2027-01-01T18:03:45.2750400Z     - Expected  - 1
-2027-01-01T18:03:45.2750583Z     + Received  + 3
-2027-01-01T18:03:45.2750690Z 
-2027-01-01T18:03:45.2750769Z     - Array []
-2027-01-01T18:03:45.2750941Z     + Array [
-2027-01-01T18:03:45.2751160Z     +   "label-content-name-mismatch: #levelBtn",
-2027-01-01T18:03:45.2751401Z     + ]
-2027-01-01T18:03:45.2751488Z 
-2027-01-01T18:03:45.2751668Z       15 | async function expectNoBlockers(page: Page, label: string) {
-2027-01-01T18:03:45.2752035Z       16 |   const results = await new AxeBuilder({ page }).analyze();
-2027-01-01T18:03:45.2752422Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-2027-01-01T18:03:45.2752780Z          |                                                           ^
-2027-01-01T18:03:45.2753019Z       18 | }
-2027-01-01T18:03:45.2753193Z       19 |
-2027-01-01T18:03:45.2753396Z       20 | const ENGINES: DesiEngine[] = [
-2027-01-01T18:03:45.2753831Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-2027-01-01T18:03:45.2754366Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-2027-01-01T18:03:45.2754614Z 
-2027-01-01T18:03:45.2754929Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2755493Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit/test-failed-1.png
-2027-01-01T18:03:45.2756101Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2756322Z 
-2027-01-01T18:03:45.2756667Z     Error Context: test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit/error-context.md
-2027-01-01T18:03:45.2757032Z 
-2027-01-01T18:03:45.2757336Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2758016Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit/trace.zip
-2027-01-01T18:03:45.2758412Z     Usage:
-2027-01-01T18:03:45.2758512Z 
-2027-01-01T18:03:45.2758884Z         pnpm exec playwright show-trace test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit/trace.zip
-2027-01-01T18:03:45.2759270Z 
-2027-01-01T18:03:45.2759543Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2759764Z 
-2027-01-01T18:03:45.2760040Z     Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2760258Z 
-2027-01-01T18:03:45.2760417Z     Error: axe violations on aadu-puli-attam high contrast
-2027-01-01T18:03:45.2760607Z 
-2027-01-01T18:03:45.2760888Z     expect(received).toEqual(expected) // deep equality
-2027-01-01T18:03:45.2761070Z 
-2027-01-01T18:03:45.2761154Z     - Expected  - 1
-2027-01-01T18:03:45.2761343Z     + Received  + 3
-2027-01-01T18:03:45.2761447Z 
-2027-01-01T18:03:45.2761525Z     - Array []
-2027-01-01T18:03:45.2761698Z     + Array [
-2027-01-01T18:03:45.2762027Z     +   "label-content-name-mismatch: #levelBtn",
-2027-01-01T18:03:45.2762268Z     + ]
-2027-01-01T18:03:45.2762368Z 
-2027-01-01T18:03:45.2762549Z       15 | async function expectNoBlockers(page: Page, label: string) {
-2027-01-01T18:03:45.2762920Z       16 |   const results = await new AxeBuilder({ page }).analyze();
-2027-01-01T18:03:45.2763303Z     > 17 |   expect(blockers(results), `axe violations on ${label}`).toEqual([]);
-2027-01-01T18:03:45.2763664Z          |                                                           ^
-2027-01-01T18:03:45.2763894Z       18 | }
-2027-01-01T18:03:45.2764055Z       19 |
-2027-01-01T18:03:45.2764257Z       20 | const ENGINES: DesiEngine[] = [
-2027-01-01T18:03:45.2764693Z         at expectNoBlockers (/home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:17:59)
-2027-01-01T18:03:45.2765210Z         at /home/runner/work/lumen-arcade/lumen-arcade/e2e/desi-games-a11y.spec.ts:242:5
-2027-01-01T18:03:45.2765469Z 
-2027-01-01T18:03:45.2765787Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2766385Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit-retry1/test-failed-1.png
-2027-01-01T18:03:45.2767010Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2767221Z 
-2027-01-01T18:03:45.2767591Z     Error Context: test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit-retry1/error-context.md
-2027-01-01T18:03:45.2768136Z 
-2027-01-01T18:03:45.2768443Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2769004Z     test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit-retry1/trace.zip
-2027-01-01T18:03:45.2769396Z     Usage:
-2027-01-01T18:03:45.2769491Z 
-2027-01-01T18:03:45.2769892Z         pnpm exec playwright show-trace test-results/desi-games-a11y-Bharat-Gam-88913-st-across-reloads-and-games-webkit-retry1/trace.zip
-2027-01-01T18:03:45.2770314Z 
-2027-01-01T18:03:45.2770637Z     ────────────────────────────────────────────────────────────────────────────────────────────────
-2027-01-01T18:03:45.2770867Z 
-2027-01-01T18:03:45.2771074Z   Slow test file: [webkit] › e2e/desi-games.spec.ts (5.5m)
-2027-01-01T18:03:45.2771531Z   Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
-2027-01-01T18:03:45.2771889Z   7 failed
-2027-01-01T18:03:45.2772455Z     [chromium] › e2e/desi-games-a11y.spec.ts:42:3 › Bharat Games accessibility › every game is keyboard operable and has no serious axe violations 
-2027-01-01T18:03:45.2773480Z     [chromium] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-2027-01-01T18:03:45.2774381Z     [chromium] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-2027-01-01T18:03:45.2775382Z     [firefox] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-2027-01-01T18:03:45.2776265Z     [firefox] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-2027-01-01T18:03:45.2777144Z     [webkit] › e2e/desi-games-a11y.spec.ts:85:3 › Bharat Games accessibility › each engine supports keyboard-only controls and in-game axe in every browser 
-2027-01-01T18:03:45.2778182Z     [webkit] › e2e/desi-games-a11y.spec.ts:220:3 › Bharat Games accessibility › text size and high contrast preferences persist across reloads and games 
-2027-01-01T18:03:45.2778666Z   2 skipped
-2027-01-01T18:03:45.2778845Z   74 passed (9.2m)
-2027-01-01T18:03:45.2817939Z [ELIFECYCLE] Command failed with exit code 1.
-2027-01-01T18:03:45.2844699Z ##[error]Process completed with exit code 1.
-2027-01-01T18:03:45.2940764Z Post job cleanup.
-2027-01-01T18:03:45.4158559Z Pruning is unnecessary.
-2027-01-01T18:03:45.4290217Z Post job cleanup.
-2027-01-01T18:03:45.5065644Z [command]/usr/bin/git version
-2027-01-01T18:03:45.5104668Z git version 2.56.1
-2027-01-01T18:03:45.5136868Z Temporarily overriding HOME='/home/runner/work/_temp/93092f6c-af98-453a-ba27-e2fd7fc08519' before making global git config changes
-2027-01-01T18:03:45.5138497Z Adding repository directory to the temporary git global config as a safe directory
-2027-01-01T18:03:45.5141863Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lumen-arcade/lumen-arcade
-2027-01-01T18:03:45.5181051Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-2027-01-01T18:03:45.5216064Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-2027-01-01T18:03:45.5534189Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-2027-01-01T18:03:45.5569160Z http.https://github.com/.extraheader
-2027-01-01T18:03:45.5608978Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-2027-01-01T18:03:45.5699607Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-2027-01-01T18:03:45.6148890Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2027-01-01T18:03:45.6185410Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2027-01-01T18:03:45.6625737Z Cleaning up orphan processes
-2027-01-01T18:03:45.6963206Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, pnpm/action-setup@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+4987-2027-01-01T18:03:45.2667611Z 
+4988-2027-01-01T18:03:45.2667906Z     expect(received).toEqual(expected) // deep equality
+4989-2027-01-01T18:03:45.2668122Z 
+4990-2027-01-01T18:03:45.2668211Z     - Expected  - 1
+4991-2027-01-01T18:03:45.2668419Z     + Received  + 3
+4992-2027-01-01T18:03:45.2668525Z 
+4993-2027-01-01T18:03:45.2668598Z     - Array []
