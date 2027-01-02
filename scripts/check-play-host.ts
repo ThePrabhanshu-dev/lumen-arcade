@@ -162,6 +162,9 @@ async function main(): Promise<void> {
       `Play host check failed: ${failures.length} problem(s). The portal will not deploy.`,
     );
     for (const failure of failures) console.error(`- ${failure}`);
+    console.error(
+      'Run build-play.yml in ThePrabhanshu-dev/lumen-arcade-play and wait for it to succeed, then re-run this workflow. See docs/runbooks/release.md.',
+    );
     process.exitCode = 1;
     return;
   }
