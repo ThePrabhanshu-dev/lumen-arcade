@@ -35,7 +35,7 @@ export default async function GamesPage() {
       <section className="mt-8" aria-label="Filter by category">
         <ul className="category-rail">
           <li>
-            <Link href="/games/">
+            <Link href="/games/" aria-current="page">
               All <small>{games.length}</small>
             </Link>
           </li>
