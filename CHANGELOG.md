@@ -2,6 +2,10 @@
 
 All notable changes use Conventional Commits and are listed newest first.
 
+## 2027-01-02
+
+- **ci(deploy):** check every game entry page and linked asset on the play host before the GitHub Pages artifact is uploaded. A missing file fails the build job and blocks the deploy, so the portal cannot point at missing game bundles.
+
 ## 2027-01-01
 
 - **feat(games):** add a four-part How to play panel (Goal, Controls, Scoring, Game over) to all 108 Bharat Games, reachable from the start screen and the in-game How to play button. Opening it during play pauses the timer and Escape returns to the game.
