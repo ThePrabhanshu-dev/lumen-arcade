@@ -49,6 +49,9 @@ jobs:
           NEXT_PUBLIC_PLAY_BASE_URL: ${{ vars.LUMEN_PLAY_BASE_URL || 'https://rawcdn.githack.com/ThePrabhanshu-dev/lumen-arcade-play/main' }}
         run: pnpm --filter @lumen/portal build
 
+      - name: Check every game file exists on the play host
+        run: pnpm exec tsx scripts/check-play-host.ts
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
