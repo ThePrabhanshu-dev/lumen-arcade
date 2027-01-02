@@ -42,7 +42,7 @@
   "featured": false,
   "originalityHash": "76712a5a81003a676ee7cd130525c1bc",
   "audit": {
-    "bundleSizes": { "initialGzipBytes": 60622, "totalGzipBytes": 60622 },
+    "bundleSizes": { "initialGzipBytes": 60619, "totalGzipBytes": 60619 },
     "shaderCompileMs": null,
     "lighthouse": {
       "performance": null,
@@ -51,6 +51,6 @@
       "seo": null
     },
     "testRunId": "desi-generator",
-    "buildHash": "90ffb93000b0"
+    "buildHash": "b91cac75ffef"
   }
 }

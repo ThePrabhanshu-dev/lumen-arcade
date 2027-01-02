@@ -82,7 +82,7 @@
       levelBtn.hidden = !showLevel;
       const levelName = LEVEL_NAMES[prefs.level] || 'Normal';
       levelBtn.textContent = `Level: ${levelName}`;
-      levelBtn.setAttribute('aria-label', `Computer difficulty: ${levelName}. Change difficulty`);
+      levelBtn.setAttribute('aria-label', `Level: ${levelName}. Change computer difficulty`);
     }
     if (engine && typeof engine.render === 'function') {
       try {
