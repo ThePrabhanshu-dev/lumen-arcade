@@ -1,0 +1,22 @@
+name: ci-debug
+on: workflow_dispatch
+permissions:
+  actions: read
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch failed job log excerpt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/ThePrabhanshu-dev/lumen-arcade/actions/jobs/164669702260/logs" -o /tmp/e2e.log || true
+          wc -c /tmp/e2e.log
+          { echo '=== failing lines ==='; grep -nE '✘|Error:|expect\(|failed|FAIL|Timeout|Timed out|Test timeout|spec\.ts' /tmp/e2e.log | tail -160; echo '=== tail ==='; tail -140 /tmp/e2e.log; } > ci-debug.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci-debug.txt
+          git commit -m "chore: add ci debug excerpt"
+          git push
