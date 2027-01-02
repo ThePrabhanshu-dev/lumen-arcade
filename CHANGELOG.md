@@ -4,6 +4,7 @@ All notable changes use Conventional Commits and are listed newest first.
 
 ## 2027-01-02
 
+- **ci(hosting):** make the play host rebuild automatically. `build-play.yml` in `lumen-arcade-play` now runs every 15 minutes, compares `lumen-arcade` `main` with a `.source-sha` marker, and rebuilds the game bundles from that commit when they differ. Add `docs/runbooks/release.md` with the exact manual trigger order for an immediate release.
 - **ci(deploy):** check every game entry page and linked asset on the play host before the GitHub Pages artifact is uploaded. A missing file fails the build job and blocks the deploy, so the portal cannot point at missing game bundles.
 
 ## 2027-01-01
