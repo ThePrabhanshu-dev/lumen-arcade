@@ -8,15 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch failed job log excerpt
+      - name: Fetch failed job log detail
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/ThePrabhanshu-dev/lumen-arcade/actions/jobs/164669702260/logs" -o /tmp/e2e.log || true
-          wc -c /tmp/e2e.log
-          { echo '=== failing lines ==='; grep -nE '✘|Error:|expect\(|failed|FAIL|Timeout|Timed out|Test timeout|spec\.ts' /tmp/e2e.log | tail -160; echo '=== tail ==='; tail -140 /tmp/e2e.log; } > ci-debug.txt
+          { echo '=== first failure detail ==='; grep -n -A 45 'Error: axe violations on aadu-puli-attam start' /tmp/e2e.log | head -60; echo '=== high contrast detail ==='; grep -n -A 30 'Error: axe violations on aadu-puli-attam high contrast' /tmp/e2e.log | head -40; } > ci-debug.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ci-debug.txt
-          git commit -m "chore: add ci debug excerpt"
+          git commit -m "chore: update ci debug excerpt"
           git push
